@@ -1,0 +1,284 @@
+{
+ "reels": {
+  "20261205-204452-A1": {
+   "id": "20261205-204452-A1",
+   "estado": "pendiente",
+   "creado": "2026-12-05T20:45:24-03:00",
+   "programado": "2026-12-05T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "vendedor",
+   "estructura": "A1",
+   "frases": [
+    "as-01",
+    "pi-01",
+    "as-08"
+   ],
+   "variantes": [
+    1,
+    0,
+    0
+   ],
+   "combinacion": "A1:1,0,0",
+   "duracion": 10.72,
+   "estilo": {
+    "tema": "bosque",
+    "anim": "deslizar",
+    "deco": "lineas"
+   },
+   "caption": "Un trabajo que podés empezar desde tu celular 📱\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate?src=w-r261205204452\n💬 O comentá SUMATE y te mando el link por mensaje.\n\nActividad independiente, por comisión · Mayores de 18\n\n#empleo #trabajo #busquedalaboral #argentina #caba",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261205204452",
+   "ciudad": "CABA",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "A1"
+    ],
+    [
+     "gancho",
+     "as-01"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "tema",
+     "bosque"
+    ],
+    [
+     "anim",
+     "deslizar"
+    ],
+    [
+     "deco",
+     "lineas"
+    ],
+    [
+     "variante:as-01",
+     "1"
+    ],
+    [
+     "variante:pi-01",
+     "0"
+    ],
+    [
+     "variante:as-08",
+     "0"
+    ]
+   ],
+   "issue": 1,
+   "asset": "20261205-204452-A1.mp4"
+  }
+ },
+ "brazos": {
+  "hora": {
+   "12:30": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "19:30": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "21:30": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "gancho": {
+   "s4-plataforma": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "s4-cuantoganas": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "as-01": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "as-02": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "as-03": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "as-04": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "s4-experiencia": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   }
+  },
+  "estructura": {
+   "V1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "V2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "V3": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "A2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A3": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A4": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A5": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A6": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A7": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A8": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A9": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A10": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A11": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A12": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A13": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A14": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "A15": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   }
+  },
+  "duracion": {
+   "medio": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "corto": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "tema": {
+   "bosque": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "anim": {
+   "deslizar": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "deco": {
+   "lineas": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "variante:as-01": {
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "variante:pi-01": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "variante:as-08": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  }
+ },
+ "frecuencia": {},
+ "comentarios_respondidos": [],
+ "avisos": []
+}
