@@ -1,0 +1,112 @@
+# NexSal Reels · sistema autónomo
+
+Produce, publica, mide y aprende solo, todos los días, en **GitHub Actions** (gratis). No depende de Claude ni de ninguna suscripción.
+
+## Qué publica
+
+Reels con el estilo de los videos de Sumate, con tu voz, para tres públicos (la mezcla se cambia en `config.json` → `mezcla_publico`):
+
+| Público | Lógica del reel | Cierre |
+|---|---|---|
+| **Asesores** (40 %) | Sumate como asesor de salud en la plataforma de las prepagas → te registrás, te capacitás y salís vendiendo el mismo día → importantes comisiones, libertad horaria y un portal que es tu oficina móvil | ¡Sumate! · link a /sumate |
+| **Embajadores** (30 %) | ¿Sos el compañero que organiza los asados? → en NexSal premiamos tu influencia → comisiones, libertad horaria, oficina móvil | Vendé prepagas en tu tiempo libre · link a /embajadores |
+| **Clientes** (30 %) | ¿Te cansaste de tu obra social? / ¿Tu prepaga te cobra muy caro? → tus aportes pueden cubrir todo o gran parte → la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico | Mandá PREPAGA y te pasamos el enlace |
+
+Cada frase tiene varios diseños y el mismo mensaje se dice con distintas palabras: el sistema aprende qué combinación rinde más.
+Cada reel sale con un tema de color (noche, petróleo, violeta, grafito, océano o bosque), un estilo de animación y un fondo distintos;
+el sistema también aprende cuáles rinden más. Antes de renderizar, revisa cada cuarto de segundo que ninguna pieza se pise con otra:
+si algo se superpone, prueba otro diseño solo.
+Arriba de todo, cada reel muestra siempre de qué se trata (por ejemplo, «NexSal · Asesores de salud»).
+Si alguien manda o comenta PREPAGA, SUMATE o EMBAJADOR, el sistema le responde por mensaje con el enlace.
+
+Los reels venden el **beneficio**: nunca muestran ni explican el portal. Cada link lleva una marca (`utm_campaign`) con el código del reel,
+para que en tus estadísticas de la web sepas qué reel trajo a cada persona.
+
+## Qué hace cada día (hora argentina)
+
+| Hora | Qué pasa |
+|---|---|
+| 03:13 | **Medir y aprender**: lee las métricas de los reels publicados y ajusta qué conviene hacer. |
+| 05:07 | **Producir**: arma los reels del día con tu voz, el estilo NexSal y capturas reales del portal. Te abre un aviso (Issue) por cada uno. |
+| 10:30 · 12:30 · 16:30 · 19:30 · 21:30 | **Publicar**: lee tus respuestas y publica en Instagram y Facebook los aprobados cuya hora llegó. |
+| Cada 3 horas | **Comentarios**: a quien comenta PREPAGA, SUMATE o EMBAJADOR, o pide info ("info", "precio", "cuánto", "me interesa", "link"…), le manda el link por privado y le responde en público. |
+
+## Instalación (una sola vez, unos 15 minutos)
+
+1. **Subir los archivos.** Entrá a github.com/cgarciasagra/nexsal-reels → **uploading an existing file** (o **Add file → Upload files**).
+   Arrastrá **todo el contenido** de `F:\NexSal\reels\sistema` (las carpetas `datos`, `motor`, `musica`, `nx`, `voces`, `INSTALAR` y los archivos sueltos) y tocá **Commit changes**.
+   ⚠️ **No subas `Secrets.txt`**: las claves van en el paso 3, que es un lugar cifrado.
+2. **Crear el "reloj" del sistema.** En el repositorio: **Add file → Create new file**. En el nombre escribí exactamente
+   `.github/workflows/nexsal.yml` (al escribir las barras, GitHub crea las carpetas solo). Abrí `INSTALAR\nexsal.yml` con el Bloc de notas,
+   copiá todo, pegalo en GitHub y tocá **Commit changes**.
+3. **Cargar las claves.** En el repositorio: **Settings → Secrets and variables → Actions → New repository secret**. Creá dos:
+   - `META_APP_SECRET` → la "Clave secreta" de tu Secrets.txt
+   - `META_USER_TOKEN` → el "Token largo" de tu Secrets.txt
+4. **Permitir mensajes en Instagram** (para mandar el link por privado a quien comenta): en la app de Instagram → Configuración → **Mensajes y respuestas a historias** → **Herramientas conectadas** → activá **Permitir acceso a los mensajes**.
+5. **Avisos en el celular.** Instalá la app **GitHub** e iniciá sesión. En el repositorio tocá **Watch → All activity**: cada reel nuevo te llega como notificación.
+6. **Probar.** En el repositorio: **Actions** → si pregunta, **I understand… enable them** → **NexSal Reels** → **Run workflow** → tarea **diagnostico**. Tiene que terminar en verde con "✅ Todo en orden".
+7. **Primer reel de prueba.** **Actions → NexSal Reels → Run workflow** → tarea **producir**, cantidad **1**. En unos 5 minutos aparece un Issue con el video. Respondé `ahora` y después corré la tarea **publicar**.
+
+## Medir ventas reales por reel (una sola vez, 10 minutos)
+
+Cada reel publica sus links con un código propio (`?src=w-r…`). Tu web ya mide todo lo que pasa con ese código
+(cotizador, legajos iniciados y aprobados, cuentas de asesor, altas de Embajador). Para que el sistema aprenda de eso:
+
+1. En `F:\NexSal\reels\instalar_web` están `Web.gs` y `Codigo.gs` con el único cambio necesario (la función `reelsResumen`
+   y una línea que la habilita). Copialos sobre los de `F:\NexSal\1_AppsScript` y publicá el Apps Script como siempre,
+   **como nueva versión de la misma implementación** (así no cambia la dirección).
+   Si tocaste `Codigo.gs` después del 5/12, no lo reemplaces: agregá a mano la línea que dice `reelsResumen` debajo de `webEvento` en `doPost`.
+2. En el Apps Script: **Configuración del proyecto → Propiedades del script → Agregar** `REELS_CLAVE` con una clave larga que inventes.
+3. En GitHub: **Settings → Secrets and variables → Actions → New repository secret** `NEXSAL_REELS_CLAVE` con esa misma clave.
+
+Desde ahí, cada noche el sistema suma a su aprendizaje las afiliaciones aprobadas (vale 8), legajos (4), cuentas de asesor (4),
+altas de Embajador (3), «Afiliarme» (2), contactos en el cotizador (1) y filtros aprobados en /sumate (1).
+Los mismos datos los ves en tu Administrador → Páginas web, con el código de cada reel.
+
+## Cómo aprobar (desde el celular)
+
+Abrí el Issue del reel, mirá el video (**Ver el video**) y respondé con una palabra:
+- `publicar` → sale en su horario
+- `ahora` → sale en la próxima pasada
+- `descartar: motivo` → no sale (el sistema lo toma como mal resultado y lo evita)
+
+## Pasar a automático
+
+Editá `config.json` en GitHub (ícono del lápiz) y cambiá `"modo": "aprobar"` por:
+- `"silencio"` → si no respondés en 4 horas, se publica solo
+- `"automatico"` → se publica sin preguntar (los Issues siguen llegando para que veas qué salió)
+
+Para **frenar todo**: `"pausado": true`.
+
+## Cómo aprende
+
+- **Lo que importa** (aprende fuerte): el gancho (la primera frase), la estructura, la duración (corto/medio/largo) y el horario.
+- **La variedad** (aprende suave): color, animación, fondo y diseño de cada frase.
+- **Puntaje de cada reel**: cada métrica se compara con el historial y se pondera: ventas reales 30 %, pedidos de info (PREPAGA/SUMATE/EMBAJADOR) 15 %,
+  compartidos 15 %, guardados 10 %, tiempo visto 10 %, los que no lo pasaron de largo 10 % y alcance 10 %.
+- **Señal temprana**: aprende un 40 % a las 24 h y el 60 % restante a las 72 h.
+- **Pruebas A/B de ganchos**: cada 2 días, los 2 reels del día son el mismo reel con distinta primera frase, publicados como trial reels
+  (los ve gente que no te sigue). El ganador le enseña al sistema qué frena el dedo.
+- **Primer segundo**: el gancho ya está en pantalla en el primer cuadro y es la portada.
+- Cada 14 días ajusta cuántos reels por día conviene publicar (empieza con 2, entre 1 y 3).
+En una simulación de 45 días, el sistema encontró los ganchos y la duración que mejor funcionaban y los pasó a usar más seguido.
+El resumen en castellano queda en `datos/RESUMEN.md`.
+
+## Sumar voces
+
+Abrí `voces/GUION_VOCES.txt`: son **3 bloques de texto** (clientes, embajadores y asesores) con las pausas ya puestas.
+Grabá cada bloque de una sola vez en ElevenLabs (modelo Multilingual v2, la misma voz de Sumate), descargalo como
+`bloque-clientes.mp3`, `bloque-embajadores.mp3` y `bloque-asesores.mp3`, y subilos a `voces/entrada/`.
+El sistema corta cada frase, le pone su nombre y la empieza a usar en la siguiente producción.
+Si algo no coincide (por ejemplo, salteó una frase), te abre un aviso y no pisa nada.
+
+## Costos
+
+**$0.** GitHub da 2.000 minutos por mes gratis en repositorios privados; este sistema usa unos 600. Las APIs de Meta son gratuitas.
+Podés ver el consumo en GitHub → Settings → Billing.
+
+## Si algo falla
+
+El sistema te abre un Issue con la etiqueta **aviso** explicando qué pasó y cómo arreglarlo.
+Lo más común: Meta invalida el permiso (por ejemplo, si cambiás la contraseña de Facebook). Se arregla generando un token nuevo
+en el Explorador de la API Graph (app Nexsal Reels), extendiéndolo en el Depurador de token y pegándolo en el secret `META_USER_TOKEN`.

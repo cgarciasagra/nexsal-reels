@@ -1,0 +1,215 @@
+# -*- coding: utf-8 -*-
+"""
+Conexión con Meta (Instagram y Facebook) usando la API oficial y gratuita.
+Las claves se leen de los "Secrets" de GitHub (variables de entorno), nunca del código:
+  META_APP_SECRET   clave secreta de la app Nexsal Reels
+  META_USER_TOKEN   token largo (60 días) del Depurador de token
+Con el token largo se obtiene un TOKEN DE PÁGINA que no vence; se guarda cifrado en datos/pagina.token
+para que el sistema siga funcionando aunque el token largo caduque.
+"""
+import os, time, json, base64, hashlib, requests
+from .comun import RAIZ, cfg, log
+
+GRAPH = "https://graph.facebook.com"
+RUPLOAD = "https://rupload.facebook.com"
+TOKEN_FILE = os.path.join(RAIZ, "datos", "pagina.token")
+
+
+class ErrorMeta(Exception):
+    pass
+
+
+def _v():
+    return cfg()["meta"]["version"]
+
+
+def _clave():
+    s = os.environ.get("META_APP_SECRET", "")
+    if not s:
+        raise ErrorMeta("Falta el secret META_APP_SECRET en GitHub")
+    from cryptography.fernet import Fernet
+    return Fernet(base64.urlsafe_b64encode(hashlib.sha256(("nexsal-reels:" + s).encode()).digest()))
+
+
+def _guardar_token_pagina(tok):
+    os.makedirs(os.path.dirname(TOKEN_FILE), exist_ok=True)
+    with open(TOKEN_FILE, "wb") as f:
+        f.write(_clave().encrypt(tok.encode()))
+
+
+def _leer_token_pagina():
+    if not os.path.exists(TOKEN_FILE):
+        return None
+    try:
+        return _clave().decrypt(open(TOKEN_FILE, "rb").read()).decode()
+    except Exception:
+        return None
+
+
+def llamar(metodo, ruta, token, params=None, data=None, json_body=None, intentos=3, base=None):
+    url = ruta if ruta.startswith("http") else "%s/%s/%s" % (base or GRAPH, _v(), ruta.lstrip("/"))
+    params = dict(params or {})
+    params["access_token"] = token
+    ultimo = None
+    for i in range(intentos):
+        try:
+            r = requests.request(metodo, url, params=params, data=data, json=json_body, timeout=120)
+            j = r.json() if r.content else {}
+            if r.status_code < 400 and "error" not in j:
+                return j
+            err = j.get("error", {}) if isinstance(j, dict) else {}
+            ultimo = "%s %s: %s (code %s/%s)" % (metodo, ruta.split("?")[0], err.get("message", r.text[:300]), err.get("code"), err.get("error_subcode"))
+            # errores que no se arreglan reintentando
+            if err.get("code") in (100, 190, 200, 10, 803) or r.status_code in (400, 401, 403):
+                break
+        except requests.RequestException as e:
+            ultimo = str(e)
+        time.sleep(3 * (i + 1))
+    raise ErrorMeta(ultimo)
+
+
+def token_pagina():
+    """Devuelve un token de página válido. Usa el guardado; si no sirve, lo genera con el token largo."""
+    c = cfg()["meta"]
+    tok = _leer_token_pagina()
+    if tok:
+        try:
+            llamar("GET", "me", tok, {"fields": "id"}, intentos=1)
+            return tok
+        except ErrorMeta as e:
+            log("El token de página guardado no sirve:", e)
+    user = os.environ.get("META_USER_TOKEN", "")
+    if not user:
+        raise ErrorMeta("Falta el secret META_USER_TOKEN y no hay token de página guardado")
+    j = llamar("GET", c["pagina_id"], user, {"fields": "access_token,name"})
+    tok = j.get("access_token")
+    if not tok:
+        raise ErrorMeta("Meta no devolvió el token de la página %s. ¿El token tiene pages_show_list?" % c["pagina_id"])
+    _guardar_token_pagina(tok)
+    log("Token de página nuevo guardado (no vence)")
+    return tok
+
+
+# ---------------------------------------------------------------------------
+# PUBLICAR
+# ---------------------------------------------------------------------------
+def publicar_instagram(video, caption, token, trial=False, ia=False, thumb_ms=1500):
+    c = cfg()["meta"]
+    ig = c["instagram_id"]
+    size = os.path.getsize(video)
+    params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
+              "share_to_feed": "true", "thumb_offset": str(int(thumb_ms))}
+    if ia:
+        params["is_ai_generated"] = "true"
+    if trial:
+        params["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
+    try:
+        cont = llamar("POST", "%s/media" % ig, token, params)
+    except ErrorMeta as e:
+        if trial or ia:
+            log("Instagram rechazó una opción (trial/IA), reintento sin ella:", e)
+            params.pop("trial_params", None)
+            if "is_ai_generated" in str(e):
+                params.pop("is_ai_generated", None)
+            cont = llamar("POST", "%s/media" % ig, token, params)
+            trial = False
+        else:
+            raise
+    cid = cont["id"]
+    uri = cont.get("uri") or "%s/ig-api-upload/%s/%s" % (RUPLOAD, _v(), cid)
+    with open(video, "rb") as f:
+        r = requests.post(uri, data=f, timeout=600, headers={"Authorization": "OAuth " + token, "offset": "0", "file_size": str(size)})
+    if r.status_code >= 400:
+        raise ErrorMeta("Subida a Instagram falló: %s" % r.text[:300])
+    # esperar a que Instagram procese el video
+    for _ in range(60):
+        st = llamar("GET", cid, token, {"fields": "status_code,status"})
+        if st.get("status_code") == "FINISHED":
+            break
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise ErrorMeta("Instagram no pudo procesar el video: %s" % st.get("status"))
+        time.sleep(10)
+    else:
+        raise ErrorMeta("Instagram tardó demasiado en procesar el video")
+    pub = llamar("POST", "%s/media_publish" % ig, token, {"creation_id": cid})
+    mid = pub["id"]
+    info = llamar("GET", mid, token, {"fields": "permalink,media_product_type"})
+    return {"id": mid, "permalink": info.get("permalink"), "trial": trial}
+
+
+def publicar_facebook(video, descripcion, token):
+    c = cfg()["meta"]
+    pid = c["pagina_id"]
+    size = os.path.getsize(video)
+    ini = llamar("POST", "%s/video_reels" % pid, token, {"upload_phase": "start"})
+    vid = ini["video_id"]
+    url = ini.get("upload_url") or "%s/video-upload/%s/%s" % (RUPLOAD, _v(), vid)
+    with open(video, "rb") as f:
+        r = requests.post(url, data=f, timeout=600, headers={"Authorization": "OAuth " + token, "offset": "0", "file_size": str(size)})
+    if r.status_code >= 400:
+        raise ErrorMeta("Subida a Facebook falló: %s" % r.text[:300])
+    llamar("POST", "%s/video_reels" % pid, token, {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": descripcion})
+    return {"id": vid}
+
+
+# ---------------------------------------------------------------------------
+# MÉTRICAS Y COMENTARIOS
+# ---------------------------------------------------------------------------
+METRICAS = ["reach", "views", "saved", "shares", "comments", "likes", "total_interactions", "ig_reels_avg_watch_time", "reels_skip_rate"]
+
+
+def metricas(media_id, token):
+    out = {}
+    try:
+        j = llamar("GET", "%s/insights" % media_id, token, {"metric": ",".join(METRICAS)}, intentos=1)
+        for d in j.get("data", []):
+            v = d.get("values", [{}])[0].get("value") if d.get("values") else d.get("total_value", {}).get("value")
+            out[d["name"]] = v
+    except ErrorMeta:
+        # alguna métrica no existe en esta versión: se piden de a una
+        for m in METRICAS:
+            try:
+                j = llamar("GET", "%s/insights" % media_id, token, {"metric": m}, intentos=1)
+                d = j.get("data", [{}])[0]
+                out[m] = d.get("values", [{}])[0].get("value") if d.get("values") else d.get("total_value", {}).get("value")
+            except ErrorMeta:
+                pass
+    return out
+
+
+def comentarios(media_id, token):
+    j = llamar("GET", "%s/comments" % media_id, token, {"fields": "id,text,username,timestamp", "limit": 100})
+    return j.get("data", [])
+
+
+def responder_privado(comment_id, texto, token):
+    """Respuesta privada (mensaje directo) a quien comentó. Instagram permite 1 por comentario, dentro de 7 días."""
+    c = cfg()["meta"]
+    body = {"recipient": {"comment_id": comment_id}, "message": {"text": texto}}
+    try:
+        return llamar("POST", "%s/messages" % c["pagina_id"], token, json_body=body, intentos=1)
+    except ErrorMeta:
+        return llamar("POST", "%s/messages" % c["instagram_id"], token, json_body=body, intentos=1)
+
+
+def responder_publico(comment_id, texto, token):
+    return llamar("POST", "%s/replies" % comment_id, token, {"message": texto}, intentos=1)
+
+
+def limite_publicacion(token):
+    c = cfg()["meta"]
+    return llamar("GET", "%s/content_publishing_limit" % c["instagram_id"], token, {"fields": "quota_usage,config"}, intentos=1)
+
+
+def conversaciones(token):
+    """Mensajes directos recientes de Instagram (necesita 'Permitir acceso a los mensajes' en la app de Instagram)."""
+    c = cfg()["meta"]
+    j = llamar("GET", "%s/conversations" % c["pagina_id"], token,
+               {"platform": "instagram", "fields": "participants,messages.limit(3){id,message,from,created_time}", "limit": 30}, intentos=1)
+    return j.get("data", [])
+
+
+def responder_dm(igsid, texto, token):
+    c = cfg()["meta"]
+    body = {"recipient": {"id": igsid}, "message": {"text": texto}, "messaging_type": "RESPONSE"}
+    return llamar("POST", "%s/messages" % c["pagina_id"], token, json_body=body, intentos=1)

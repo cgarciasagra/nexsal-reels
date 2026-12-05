@@ -1,0 +1,5 @@
+Música de fondo (opcional)
+==========================
+Si ponés acá archivos .mp3 de música libre de derechos (por ejemplo de la Biblioteca de audio de YouTube,
+filtrando "Sin atribución"), el sistema elige uno al azar y lo pone suave debajo de la voz.
+Si la carpeta queda sin mp3, los reels salen solo con la voz.

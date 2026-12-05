@@ -1,0 +1,161 @@
+{
+ "pausado": false,
+ "aprobacion": {
+  "modo": "aprobar",
+  "horas_silencio": 4,
+  "_explicacion": "aprobar = no se publica nada sin tu OK · silencio = si no respondés en 'horas_silencio' horas, se publica solo · automatico = se publica sin preguntar"
+ },
+ "horarios": [
+  "12:30",
+  "19:30",
+  "21:30"
+ ],
+ "frecuencia": {
+  "inicial": 2,
+  "minimo": 1,
+  "maximo": 3,
+  "dias_para_evaluar": 14
+ },
+ "mezcla_publico": {
+  "vendedor": 0.4,
+  "embajador": 0.3,
+  "cliente": 0.3
+ },
+ "meta": {
+  "version": "v27.0",
+  "app_id": "4549308032010602",
+  "pagina_id": "1459279367258574",
+  "instagram_id": "17841475824361173",
+  "instagram_usuario": "nexsal.ok",
+  "publicar_en_facebook": true,
+  "marcar_como_ia": true
+ },
+ "trial_reels": {
+  "activo": true,
+  "proporcion": 0.3
+ },
+ "palabra_cliente": "PREPAGA",
+ "palabra_vendedor": "SUMATE",
+ "palabra_embajador": "EMBAJADOR",
+ "palabras_interes": [
+  "info",
+  "informacion",
+  "precio",
+  "cuanto",
+  "me interesa",
+  "quiero",
+  "link",
+  "como hago",
+  "pasame",
+  "cotiz"
+ ],
+ "link_cliente": "https://nexsal.com.ar/?modo=afiliacion",
+ "link_vendedor": "https://nexsal.com.ar/sumate",
+ "link_embajador": "https://nexsal.com.ar/embajadores",
+ "web_corta_cliente": "nexsal.com.ar",
+ "web_corta_vendedor": "nexsal.com.ar/sumate",
+ "web_corta_embajador": "nexsal.com.ar/embajadores",
+ "mensaje_privado_cliente": "¡Hola! 👋 Gracias por escribirnos. Acá cotizás sin cargo con los aportes de tu recibo y, si te conviene, te afiliás directamente: {link} Si tenés dudas, respondé este mensaje y te ayudamos.",
+ "mensaje_privado_vendedor": "¡Hola! 👋 Gracias por escribir. Acá tenés el link para crear tu cuenta de asesor y empezar la Formación gratis: {link} Cualquier duda, respondé este mensaje.",
+ "mensaje_privado_embajador": "¡Hola! 👋 Gracias por escribir. Acá creás tu panel de Embajador en un minuto, gratis: {link} Cualquier duda, respondé este mensaje.",
+ "kicker_cliente": "Tu recibo de sueldo",
+ "kicker_vendedor": "Asesor en salud",
+ "kicker_embajador": "Programa de Embajadores",
+ "seccion_cliente": "Tu salud",
+ "seccion_vendedor": "Trabajo · Salud",
+ "seccion_embajador": "Recomendá y ganá",
+ "cta_kicker_cliente": "Cotizá <em>sin cargo</em>",
+ "cta_kicker_vendedor": "Sumate <em>hoy</em>",
+ "cta_kicker_embajador": "Sumate <em>hoy</em>",
+ "cta_titulo_cliente": "Tu cotización<br><em>en un minuto</em>",
+ "cta_titulo_vendedor": "Sumate como<br><em>asesor de salud</em>",
+ "cta_titulo_embajador": "Sumate como<br><em>Embajador</em>",
+ "aclaracion_cliente": "Sin cargo y sin compromiso · Con recibo de sueldo",
+ "aclaracion_vendedor": "Actividad independiente, por comisión · Mayores de 18",
+ "aclaracion_embajador": "Participación voluntaria y gratuita · Ver bases y condiciones",
+ "hashtags_cliente": [
+  "#prepaga",
+  "#obrasocial",
+  "#salud",
+  "#recibodesueldo",
+  "#argentina",
+  "#medicinaprepaga",
+  "#aportes"
+ ],
+ "hashtags_vendedor": [
+  "#trabajo",
+  "#empleo",
+  "#ingresoextra",
+  "#asesorcomercial",
+  "#argentina",
+  "#busquedalaboral",
+  "#trabajodesdecasa"
+ ],
+ "hashtags_embajador": [
+  "#ingresoextra",
+  "#recomendaciones",
+  "#trabajo",
+  "#argentina",
+  "#prepaga",
+  "#ganardinero"
+ ],
+ "ciudades": {
+  "Tucumán": "prepaga-san-miguel-de-tucuman",
+  "Salta": "prepaga-salta",
+  "Jujuy": "prepaga-jujuy",
+  "Santiago del Estero": "prepaga-santiago-del-estero",
+  "Catamarca": "prepaga-catamarca",
+  "La Rioja": "prepaga-la-rioja",
+  "Chaco": "prepaga-chaco",
+  "Corrientes": "prepaga-corrientes",
+  "Misiones": "prepaga-misiones",
+  "Córdoba": "prepaga-cordoba",
+  "La Plata": "prepaga-la-plata",
+  "Mar del Plata": "prepaga-mar-del-plata",
+  "CABA": "prepaga-caba"
+ },
+ "respuesta_publica": [
+  "¡Te lo mandé por mensaje! 📩",
+  "¡Listo, revisá tus mensajes! 📩",
+  "¡Te escribí por privado! 🙌"
+ ],
+ "video": {
+  "inicio": 0.25,
+  "pausa_entre_frases": 0.12,
+  "final": 0.9,
+  "musica": true,
+  "musica_lufs": -31
+ },
+ "marca_vendedor": "Asesores de salud",
+ "marca_embajador": "Programa de Embajadores",
+ "marca_cliente": "Tu prepaga con tus aportes",
+ "responder_mensajes_directos": true,
+ "estilos": {
+  "temas": [
+   "noche",
+   "petroleo",
+   "violeta",
+   "grafito",
+   "oceano",
+   "bosque"
+  ],
+  "animaciones": [
+   "suave",
+   "deslizar",
+   "zoom",
+   "nitido"
+  ],
+  "decoraciones": [
+   "puntos",
+   "lineas",
+   "anillos",
+   "rejilla"
+  ]
+ },
+ "ab_ganchos": {
+  "activo": true,
+  "cada_dias": 2,
+  "_explicacion": "cada 2 días, los 2 reels del día son el mismo reel con distinto gancho, publicados como trial reels"
+ },
+ "api_url": "https://script.google.com/macros/s/AKfycbyOZfYAXVnvjNoluhYd8aRA2n-X-pxnuoHd8t64EL3uszM7tJ4WYn8oNfxaJ66BuIL5/exec"
+}

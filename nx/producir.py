@@ -1,0 +1,336 @@
+# -*- coding: utf-8 -*-
+"""
+PRODUCIR · arma los reels del día
+=================================
+1. Decide cuántos reels hacen falta (frecuencia aprendida) y a qué hora va cada uno.
+2. Elige la estructura y las variantes visuales (aprendizaje).
+3. Arma el audio con tus voces, los subtítulos y las escenas.
+4. Renderiza el video 1080×1920 con el motor de NexSal.
+5. Lo deja pendiente de aprobación (o aprobado, si el modo es automático).
+Uso:  python -m nx.producir [cantidad]
+"""
+import os, sys, json, random, subprocess, time, glob
+from .comun import RAIZ, VOCES, MOTOR, SALIDA, cfg, leer_estado, guardar_estado, ahora, iso, desde_iso, duracion, log
+from .banco import BANCO, ESTRUCTURAS
+from . import escenas, aprender, textos
+
+FPS = 30
+
+
+def voces_disponibles():
+    return {k for k, v in BANCO.items() if os.path.exists(os.path.join(VOCES, k + ".mp3"))}
+
+
+def estructuras_disponibles(publico=None):
+    disp = voces_disponibles()
+    out = {}
+    for k, frases in ESTRUCTURAS.items():
+        if all(f in disp for f in frases):
+            pub = BANCO[frases[0]]["publico"]
+            if publico in (None, pub):
+                out[k] = frases
+    return out
+
+
+def elegir_publico(c, est):
+    mezcla = c["mezcla_publico"]
+    hay = {p for p in mezcla if estructuras_disponibles(p)}
+    if not hay:
+        raise SystemExit("No hay ninguna estructura con todas sus voces grabadas.")
+    opciones = [p for p in mezcla if p in hay]
+    pesos = [mezcla[p] for p in opciones]
+    return random.choices(opciones, weights=pesos)[0]
+
+
+def armar_audio(frases, destino, c):
+    """Une las voces con pausas cortas, agrega música de fondo si hay, y normaliza el volumen (-14 LUFS)."""
+    t, ins, flt, tiempos = c["video"]["inicio"], [], [], []
+    gap = c["video"]["pausa_entre_frases"]
+    for i, f in enumerate(frases):
+        a = os.path.join(VOCES, f + ".mp3")
+        d = duracion(a)
+        tiempos.append((t, d))
+        ins += ["-i", a]
+        ms = int(t * 1000)
+        flt.append("[%d:a]aresample=48000,aformat=channel_layouts=mono,adelay=%d|%d[a%d]" % (i, ms, ms, i))
+        t += d + gap
+    fin = t - gap + c["video"]["final"]
+    mezcla = "".join("[a%d]" % i for i in range(len(frases))) + "amix=inputs=%d:normalize=0,apad[voz]" % len(frases)
+    flt.append(mezcla)
+    musicas = glob.glob(os.path.join(RAIZ, "musica", "*.mp3"))
+    if musicas and c["video"]["musica"]:
+        m = random.choice(musicas)
+        largo = duracion(m)
+        desde = random.uniform(3, max(3, largo - fin - 3)) if largo > fin + 8 else 0
+        ins += ["-ss", "%.2f" % desde, "-stream_loop", "-1", "-i", m]
+        k = len(frases)
+        # música: nivelada bien abajo y con "ducking": baja sola cada vez que habla la voz
+        flt.append("[voz]asplit=2[v1][vk]")
+        flt.append("[%d:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=%s:TP=-8:LRA=7,"
+                   "afade=t=in:d=0.6,afade=t=out:st=%.2f:d=1.0[m0]" % (k, c["video"].get("musica_lufs", -29), max(0, fin - 1.1)))
+        flt.append("[m0][vk]sidechaincompress=threshold=0.015:ratio=5:attack=12:release=400:makeup=1[md]")
+        flt.append("[v1]aformat=channel_layouts=stereo[v2]")
+        flt.append("[v2][md]amix=inputs=2:normalize=0:duration=first[mx]")
+        ult = "mx"
+    else:
+        m = None
+        ult = "voz"
+    flt.append("[%s]loudnorm=I=-14:TP=-1.5:LRA=11[o]" % ult)
+    subprocess.run(["ffmpeg", "-v", "error", "-y"] + ins + ["-filter_complex", ";".join(flt), "-map", "[o]", "-t", "%.2f" % fin,
+                    "-ar", "48000", "-c:a", "aac", "-b:a", "160k", destino], check=True)
+    return tiempos, round(fin, 2), (os.path.basename(m) if m else None)
+
+
+def pausas_internas(archivo):
+    """Fracciones (0-1) donde la voz hace pausas dentro de una frase: sirven para sincronizar los subtítulos."""
+    r = subprocess.run(["ffmpeg", "-i", archivo, "-af", "silencedetect=n=-45dB:d=0.07", "-f", "null", "-"], capture_output=True, text=True).stderr
+    import re as _re
+    ini = [float(x) for x in _re.findall(r"silence_start: ([0-9.]+)", r)]
+    fin = [float(x) for x in _re.findall(r"silence_end: ([0-9.]+)", r)]
+    d = duracion(archivo)
+    return [((a + b) / 2) / d for a, b in zip(ini, fin) if 0.15 < a / d and b / d < 0.92]
+
+
+def armar_spec(rid, frases, variantes, tiempos, dur, publico, c, estilo=None):
+    kick = None
+    scenes, caps = [], []
+    for f, vi, (t0, d) in zip(frases, variantes, tiempos):
+        b = BANCO[f]
+        scenes += escenas.construir(b["variantes"][vi], t0, d, c, publico, kick)
+        mp3 = os.path.join(VOCES, f + ".mp3")
+        pz = pausas_internas(mp3) if os.path.exists(mp3) else None
+        caps += escenas.subtitulos(b["texto"], t0, d, cortes=b.get("cortes"), pausas=pz)
+    # PRIMER SEGUNDO: el gancho ya está en pantalla en el cuadro 0 (sin fundido), así nadie pasa de largo
+    s0 = scenes[0]
+    s0["t"] = -1
+    if s0.get("titulo"):
+        s0["titulo"]["at"] = -1
+    for el in s0.get("els", []):
+        if el.get("at", 0) <= tiempos[0][0] + 0.6 * tiempos[0][1]:
+            el["at"] = -1
+        for sub in el.get("nodos", []) + el.get("items", []):
+            if isinstance(sub, dict) and sub.get("at", 0) <= tiempos[0][0] + 0.3:
+                sub["at"] = -1
+    if caps:
+        caps[0][0] = -0.3   # el primer subtítulo también está desde el cuadro 0
+    sp = {"id": rid, "dur": dur, "marca_desde": -1, "caps": caps, "scenes": scenes, "marca": c.get("marca_" + publico, "")}
+    sp.update(estilo or {})
+    return sp
+
+
+class SolapeError(Exception):
+    pass
+
+
+def render(rid, spec, audio, destino):
+    from playwright.sync_api import sync_playwright
+    os.makedirs(os.path.join(MOTOR, "spec"), exist_ok=True)
+    with open(os.path.join(MOTOR, "spec", rid + ".js"), "w", encoding="utf-8") as f:
+        f.write("window.SPEC=" + json.dumps(spec, ensure_ascii=False) + ";")
+    html = open(os.path.join(MOTOR, "sumate.html"), encoding="utf-8").read().replace("__ID__", rid)
+    pagina = os.path.join(MOTOR, "_%s.html" % rid)
+    open(pagina, "w", encoding="utf-8").write(html)
+    chrome = os.environ.get("CHROME", "/usr/bin/google-chrome")
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-", "-i", audio,
+           "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "6000k", "-bufsize", "12000k",
+           "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "copy", "-shortest", "-movflags", "+faststart", destino]
+    errores = []
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path=chrome, args=["--allow-file-access-from-files"])
+        pg = b.new_page(viewport={"width": 1080, "height": 1920})
+        pg.on("pageerror", lambda e: errores.append(str(e)))
+        pg.goto("file://" + pagina)
+        pg.evaluate("window.__ready")
+        pg.wait_for_timeout(300)
+        if errores:
+            raise RuntimeError("Error en el motor: %s" % errores[:3])
+        # control de calidad: que ninguna pieza se pise con otra (cada 0,25 s)
+        solapes = []
+        t = 0.0
+        while t < spec["dur"]:
+            for par in pg.evaluate("solapes(%f)" % t):
+                solapes.append((round(t, 2), par))
+            t += 0.25
+        if solapes:
+            b.close()
+            raise SolapeError(solapes)
+        ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+        n = int(spec["dur"] * FPS) + 1
+        for i in range(n):
+            pg.evaluate("render(%f)" % (i / FPS))
+            ff.stdin.write(pg.screenshot(type="jpeg", quality=92))
+        # portada: un cuadro con el gancho bien visible
+        pg.evaluate("render(%f)" % min(2.0, spec["dur"] / 3))
+        pg.screenshot(path=destino.replace(".mp4", ".jpg"), type="jpeg", quality=85)
+        ff.stdin.close(); ff.wait()
+        b.close()
+    os.remove(pagina)
+    if errores:
+        raise RuntimeError("Error en el motor: %s" % errores[:3])
+
+
+def huecos_del_dia(c, est, cuantos):
+    """Horarios libres de hoy (o mañana si ya pasaron) para programar los reels."""
+    ocupados = {r["programado"] for r in est["reels"].values() if r["estado"] in ("pendiente", "aprobado")}
+    dia = ahora()
+    salida = []
+    for intento in range(3):
+        horas = list(c["horarios"])
+        while horas and len(salida) < cuantos:
+            h = aprender.elegir(est, "hora", horas)
+            horas.remove(h)
+            hh, mm = map(int, h.split(":"))
+            dt = dia.replace(hour=hh, minute=mm, second=0, microsecond=0)
+            if dt < ahora() or iso(dt) in ocupados:
+                continue
+            salida.append((h, dt))
+        if len(salida) >= cuantos:
+            break
+        dia = (dia + __import__("datetime").timedelta(days=1)).replace(hour=0, minute=0)
+    return salida
+
+
+def cuantos_hoy(c, est):
+    f = est["frecuencia"]
+    por_dia = f.get("por_dia", c["frecuencia"]["inicial"])
+    f["por_dia"] = por_dia
+    hoy = ahora().date().isoformat()
+    ya = sum(1 for r in est["reels"].values() if r["estado"] in ("pendiente", "aprobado", "publicado") and r["programado"][:10] == hoy)
+    return max(0, por_dia - ya)
+
+
+def combinacion_reciente(est, clave, dias=30):
+    lim = ahora().timestamp() - dias * 86400
+    return any(r.get("combinacion") == clave and desde_iso(r["creado"]).timestamp() > lim for r in est["reels"].values())
+
+
+def duracion_estimada(frases, c):
+    return sum(duracion(os.path.join(VOCES, f + ".mp3")) for f in frases) + c["video"]["pausa_entre_frases"] * (len(frases) - 1) + 1.1
+
+
+def elegir_estructura(est, ests, c):
+    """Elige la estructura sumando lo aprendido de su gancho, de la estructura en sí y de su duración (corto/medio/largo)."""
+    if random.random() < 0.10:
+        return random.choice(list(ests))
+    def valor(k):
+        fr = ests[k]
+        return (0.45 * aprender.muestra(est, "gancho", fr[0]) + 0.35 * aprender.muestra(est, "estructura", k)
+                + 0.20 * aprender.muestra(est, "duracion", aprender.bucket_duracion(duracion_estimada(fr, c))))
+    return max(ests, key=valor)
+
+
+def producir_uno(c, est, hora, programado, forzar=None):
+    """forzar: dict(publico, ek, frases, trial, par_ab) para las pruebas A/B de gancho."""
+    recientes = sorted(est["reels"].values(), key=lambda r: r["creado"])[-4:]
+    if forzar:
+        publico, ek, frases = forzar["publico"], forzar["ek"], forzar["frases"]
+        ests = {ek: frases}
+    else:
+        publico = elegir_publico(c, est)
+        if recientes and recientes[-1]["publico"] == publico:
+            publico = elegir_publico(c, est)          # segunda tirada: así se alternan los públicos
+        ests = estructuras_disponibles(publico)
+        usadas = {r["estructura"] for r in recientes}
+        if len([k for k in ests if k not in usadas]) >= 2:
+            ests = {k: v for k, v in ests.items() if k not in usadas}   # no repetir estructura de los últimos 4 reels
+    for intento in range(25):
+        ek = forzar["ek"] if forzar else elegir_estructura(est, ests, c)
+        frases = ests[ek]
+        variantes = []
+        for f in frases:
+            n = len(BANCO[f]["variantes"])
+            vi = int(aprender.elegir(est, "variante:" + f, [str(i) for i in range(n)])) if n > 1 else 0
+            variantes.append(vi)
+        clave = ek + ":" + ",".join(map(str, variantes))
+        if forzar or not combinacion_reciente(est, clave):
+            break
+    rid = ahora().strftime("%Y%m%d-%H%M%S") + "-" + ek.replace("/", "-")
+    os.makedirs(SALIDA, exist_ok=True)
+    E = c.get("estilos", {})
+    estilo = {"tema": aprender.elegir(est, "tema", E.get("temas", ["noche"])),
+              "anim": aprender.elegir(est, "anim", E.get("animaciones", ["suave"])),
+              "deco": aprender.elegir(est, "deco", E.get("decoraciones", ["puntos"]))}
+    audio = os.path.join(SALIDA, rid + ".m4a")
+    tiempos, dur, musica = armar_audio(frases, audio, c)
+    video = os.path.join(SALIDA, rid + ".mp4")
+    t0 = time.time()
+    for intento in range(6):
+        spec = armar_spec(rid, frases, variantes, tiempos, dur, publico, c, estilo)
+        try:
+            render(rid, spec, audio, video)
+            break
+        except SolapeError as e:
+            log("Se pisan piezas %s (intento %d): pruebo otro diseño" % (e.args[0][:2], intento + 1))
+            variantes = [random.randrange(len(BANCO[f]["variantes"])) for f in frases]
+            if intento >= 2:
+                estilo["anim"] = "suave"   # la animación más quieta nunca se pisa
+            clave = ek + ":" + ",".join(map(str, variantes))
+    else:
+        raise RuntimeError("No encontré un diseño sin superposiciones para " + ek)
+    os.remove(audio)
+    ciudad = random.choice(list(c["ciudades"])) if c.get("ciudades") else None
+    link = textos.link_para(publico, c, rid, ciudad)
+    caption = textos.armar(publico, c, link, ciudad)
+    trial = random.random() < c["trial_reels"]["proporcion"] if c["trial_reels"]["activo"] else False
+    if forzar:
+        trial = forzar.get("trial", trial)
+    brazos = [["estructura", ek.split("/")[0]], ["gancho", frases[0]], ["duracion", aprender.bucket_duracion(dur)], ["hora", hora],
+              ["tema", estilo["tema"]], ["anim", estilo["anim"]], ["deco", estilo["deco"]]] + \
+             [["variante:" + f, str(v)] for f, v in zip(frases, variantes)]
+    for g, k in brazos:
+        aprender.marcar_uso(est, g, k)
+    modo = c["aprobacion"]["modo"]
+    est["reels"][rid] = {
+        "id": rid, "estado": "aprobado" if modo == "automatico" else "pendiente", "creado": iso(), "programado": iso(programado),
+        "hora": hora, "publico": publico, "estructura": ek, "frases": frases, "variantes": variantes, "combinacion": clave,
+        "duracion": dur, "estilo": estilo, "caption": caption, "link": link, "ciudad": ciudad, "trial": trial, "musica": musica, "brazos": brazos,
+    }
+    if forzar and forzar.get("par_ab"):
+        est["reels"][rid]["par_ab"] = forzar["par_ab"]
+    log("Reel %s listo (%s, %.1fs, render %ds) para las %s" % (rid, ek, dur, time.time() - t0, hora))
+    return rid
+
+
+def armar_par_ab(c, est):
+    """Dos reels iguales salvo la primera frase (el gancho), publicados como trial reels: el que gana enseña qué gancho rinde."""
+    publico = elegir_publico(c, est)
+    ests = estructuras_disponibles(publico)
+    disp = voces_disponibles()
+    ganchos = [k for k, v in BANCO.items() if v["publico"] == publico and v["rol"] == "gancho" and k in disp]
+    if len(ganchos) < 2 or not ests:
+        return None
+    ek = elegir_estructura(est, ests, c)
+    frases = ests[ek]
+    otros = [g for g in ganchos if g != frases[0]]
+    # el rival: el gancho del que menos sabemos (más incertidumbre = más para aprender)
+    rival = min(otros, key=lambda g: est["brazos"].get("gancho", {}).get(g, {}).get("usos", 0) + random.random())
+    pid = ahora().strftime("%Y%m%d") + "-" + ek
+    return [dict(publico=publico, ek=ek, frases=frases, trial=True, par_ab=pid),
+            dict(publico=publico, ek=ek + "/" + rival, frases=[rival] + frases[1:], trial=True, par_ab=pid)]
+
+
+def main():
+    c, est = cfg(), leer_estado()
+    if c.get("pausado"):
+        log("Sistema en pausa (config.json → \"pausado\": true). No se produce nada."); return []
+    n = int(sys.argv[1]) if len(sys.argv) > 1 else cuantos_hoy(c, est)
+    hechos = []
+    huecos = huecos_del_dia(c, est, n)
+    ab = c.get("ab_ganchos", {})
+    if ab.get("activo") and len(huecos) >= 2 and ahora().timetuple().tm_yday % max(1, ab.get("cada_dias", 2)) == 0:
+        par = armar_par_ab(c, est)
+        if par:
+            for (hora, dt), forzar in zip(huecos[:2], par):
+                hechos.append(producir_uno(c, est, hora, dt, forzar))
+                guardar_estado(est)
+            huecos = huecos[2:]
+            log("Prueba A/B de ganchos: %s contra %s" % (par[0]["frases"][0], par[1]["frases"][0]))
+    for hora, dt in huecos:
+        hechos.append(producir_uno(c, est, hora, dt))
+        guardar_estado(est)
+    log("Producidos:", len(hechos))
+    return hechos
+
+
+if __name__ == "__main__":
+    main()
