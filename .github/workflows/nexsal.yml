@@ -1,0 +1,72 @@
+name: NexSal Reels
+on:
+  schedule:
+    - cron: "7 8 * * *"                # 05:07 Argentina · producir
+    - cron: "30 13,15,19,22,0 * * *"   # 10:30 12:30 16:30 19:30 21:30 · publicar
+    - cron: "13 6 * * *"               # 03:13 · medir y aprender
+    - cron: "41 */3 * * *"             # cada 3 horas · responder comentarios
+  workflow_dispatch:
+    inputs:
+      tarea:
+        description: "¿Qué hacer?"
+        type: choice
+        options: [diagnostico, producir, publicar, medir, comentarios]
+        default: diagnostico
+      cantidad:
+        description: "Solo para producir: cuántos reels (vacío = los que tocan hoy)"
+        required: false
+concurrency: { group: nexsal, cancel-in-progress: false }
+jobs:
+  tarea:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      issues: write
+    env:
+      META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+      META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+      NEXSAL_REELS_CLAVE: ${{ secrets.NEXSAL_REELS_CLAVE }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Elegir tarea
+        id: t
+        run: |
+          T="${{ github.event.inputs.tarea }}"
+          case "${{ github.event.schedule }}" in
+            "7 8 * * *") T=producir ;;
+            "30 13,15,19,22,0 * * *") T=publicar ;;
+            "13 6 * * *") T=medir ;;
+            "41 */3 * * *") T=comentarios ;;
+          esac
+          echo "tarea=$T" >> $GITHUB_OUTPUT
+          echo "Tarea: $T"
+      - name: Instalar herramientas
+        run: |
+          if [ "${{ steps.t.outputs.tarea }}" = "producir" ] || [ "${{ steps.t.outputs.tarea }}" = "diagnostico" ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+            pip install -q -r requirements.txt
+          else
+            pip install -q requests cryptography
+          fi
+      - name: Ejecutar
+        run: |
+          case "${{ steps.t.outputs.tarea }}" in
+            producir)    (python -m nx.cortar_voces || true) && python -m nx.producir ${{ github.event.inputs.cantidad }} && python -m nx.publicar subir ;;
+            publicar)    python -m nx.publicar publicar ;;
+            medir)       python -m nx.medir ;;
+            comentarios) python -m nx.comentarios ;;
+            *)           python -m nx.diagnostico ;;
+          esac
+      - name: Guardar memoria del sistema
+        if: always()
+        run: |
+          git config user.name "nexsal-reels"
+          git config user.email "reels@nexsal.com.ar"
+          git add datos/ voces/ || true
+          git diff --cached --quiet || (git commit -m "Memoria $(date -u '+%F %H:%M')" && git pull --rebase && git push)
