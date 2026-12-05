@@ -1,0 +1,115 @@
+NEXSAL REELS · VOCES PARA GRABAR (ElevenLabs)
+============================================
+
+Son 3 textos. Cada uno se graba DE UNA SOLA VEZ: copiás el bloque entero, lo pegás en ElevenLabs y generás.
+Las pausas  <break time="1.5s" />  ya están puestas: el sistema corta cada frase y le pone su nombre solo.
+
+CÓMO HACERLO
+1. En ElevenLabs elegí la MISMA voz del video de Sumate.
+2. Modelo: «Eleven Multilingual v2» (respeta las pausas <break>). No uses v3 para esto.
+3. Copiá el BLOQUE 1 completo y generá. Escuchalo: si alguna frase salió rara, regenerá el bloque entero.
+4. Descargalo en mp3 con este nombre exacto:  bloque-clientes.mp3
+5. Repetí con el BLOQUE 2 (bloque-embajadores.mp3) y el BLOQUE 3 (bloque-asesores.mp3).
+6. Subí los 3 archivos a GitHub, en la carpeta  voces/entrada/  (Add file → Upload files).
+   Si preferís, dejalos en F:\NexSal\reels\voces_grabadas y avisame: los corto yo.
+
+No cambies el texto: el sistema cuenta las frases en orden.
+
+======================================================================
+BLOQUE 1 · CLIENTES (venta directa)  →  bloque-clientes.mp3
+(11 frases · copiá desde acá ↓)
+======================================================================
+
+¿Te cansaste de tu obra social? <break time="1.5s" />
+¿Tu prepaga te cobra muy caro? <break time="1.5s" />
+¿Tu prepaga no te cubre nada? Cambiala. <break time="1.5s" />
+Esto tu obra social no te lo va a contar. <break time="1.5s" />
+Si trabajás en blanco, tus aportes pueden cubrir todo o gran parte de tu plan. <break time="1.5s" />
+Cotizá en NexSal: la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. <break time="1.5s" />
+Con NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. <break time="1.5s" />
+Cotizás gratis en un minuto, y si te conviene, te afiliás desde tu casa. <break time="1.5s" />
+Mandá PREPAGA y te pasamos el enlace. <break time="1.5s" />
+Mandale este video a ese compañero que siempre se queja de su obra social. <break time="1.5s" />
+Todos los meses, una parte de tu sueldo va a tu obra social.
+
+(hasta acá ↑)
+
+======================================================================
+BLOQUE 2 · EMBAJADORES  →  bloque-embajadores.mp3
+(8 frases · copiá desde acá ↓)
+======================================================================
+
+¿Sos el compañero que organiza los asados? <break time="1.5s" />
+¿Sos el que todos consultan antes de comprar algo? <break time="1.5s" />
+En NexSal premiamos tu influencia. <break time="1.5s" />
+Tus compañeros pueden pasarse a una prepaga con los aportes de su recibo. <break time="1.5s" />
+Recomendás, ellos se afilian y vos cobrás. <break time="1.5s" />
+Vendé prepagas en tu tiempo libre. <break time="1.5s" />
+Sumate como Embajador: el link está en la descripción. <break time="1.5s" />
+Comentá EMBAJADOR y te mando el link.
+
+(hasta acá ↑)
+
+======================================================================
+BLOQUE 3 · ASESORES  →  bloque-asesores.mp3
+(15 frases · copiá desde acá ↓)
+======================================================================
+
+Sumate como asesor de salud en la plataforma de las prepagas. <break time="1.5s" />
+Te formamos gratis como asesor de salud. <break time="1.5s" />
+NexSal incorpora asesores de salud en tu ciudad. <break time="1.5s" />
+¿Te gustaría vender prepagas desde tu celular? <break time="1.5s" />
+Te registrás, te capacitás y salís vendiendo el mismo día. <break time="1.5s" />
+No necesitás experiencia: te capacitamos gratis y con certificado. <break time="1.5s" />
+Ofrecés planes de salud a tu gente, con tus tiempos. <break time="1.5s" />
+¡Sumate! <break time="1.5s" />
+Sumate hoy: el link está en la descripción. <break time="1.5s" />
+Comentá SUMATE y te mando el link. <break time="1.5s" />
+Importantes comisiones, libertad horaria y un portal que es tu oficina móvil. <break time="1.5s" />
+Ganás buenas comisiones, manejás tus horarios y trabajás desde tu celular. <break time="1.5s" />
+Comisiones importantes por cada afiliación. <break time="1.5s" />
+Libertad horaria: trabajás cuando quieras. <break time="1.5s" />
+Y un portal que es tu oficina móvil.
+
+(hasta acá ↑)
+
+======================================================================
+QUÉ FRASE ES CADA UNA
+======================================================================
+cl-01  «¿Te cansaste de tu obra social?»
+cl-02  «¿Tu prepaga te cobra muy caro?»
+cl-03  «¿Tu prepaga no te cubre nada? Cambiala.»
+cl-04  «Esto tu obra social no te lo va a contar.»
+cl-05  «Si trabajás en blanco, tus aportes pueden cubrir todo o gran parte de tu plan.»
+cl-06  «Cotizá en NexSal: la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico.»
+cl-07  «Con NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico.»
+cl-08  «Cotizás gratis en un minuto, y si te conviene, te afiliás desde tu casa.»
+cl-09  «Mandá PREPAGA y te pasamos el enlace.»
+cl-11  «Mandale este video a ese compañero que siempre se queja de su obra social.»
+cl-12  «Todos los meses, una parte de tu sueldo va a tu obra social.»
+
+em-01  «¿Sos el compañero que organiza los asados?»
+em-02  «¿Sos el que todos consultan antes de comprar algo?»
+em-03  «En NexSal premiamos tu influencia.»
+em-04  «Tus compañeros pueden pasarse a una prepaga con los aportes de su recibo.»
+em-05  «Recomendás, ellos se afilian y vos cobrás.»
+em-06  «Vendé prepagas en tu tiempo libre.»
+em-07  «Sumate como Embajador: el link está en la descripción.»
+em-08  «Comentá EMBAJADOR y te mando el link.»
+
+as-01  «Sumate como asesor de salud en la plataforma de las prepagas.»
+as-02  «Te formamos gratis como asesor de salud.»
+as-03  «NexSal incorpora asesores de salud en tu ciudad.»
+as-04  «¿Te gustaría vender prepagas desde tu celular?»
+as-05  «Te registrás, te capacitás y salís vendiendo el mismo día.»
+as-06  «No necesitás experiencia: te capacitamos gratis y con certificado.»
+as-07  «Ofrecés planes de salud a tu gente, con tus tiempos.»
+as-08  «¡Sumate!»
+as-09  «Sumate hoy: el link está en la descripción.»
+as-10  «Comentá SUMATE y te mando el link.»
+pi-01  «Importantes comisiones, libertad horaria y un portal que es tu oficina móvil.»
+pi-02  «Ganás buenas comisiones, manejás tus horarios y trabajás desde tu celular.»
+pi-03  «Comisiones importantes por cada afiliación.»
+pi-04  «Libertad horaria: trabajás cuando quieras.»
+pi-05  «Y un portal que es tu oficina móvil.»
+
