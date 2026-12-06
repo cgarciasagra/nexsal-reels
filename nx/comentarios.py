@@ -8,7 +8,7 @@ Si alguien comenta la palabra clave (PREPAGA, SUMATE o EMBAJADOR) o pide informa
   2. le responde en público "¡Te lo mandé por mensaje!" (eso suma comentarios y alcance),
   3. lo cuenta para el aprendizaje (es la señal más directa de interés real).
 """
-import random, unicodedata
+import random, re, unicodedata
 from .comun import cfg, leer_estado, guardar_estado, ahora, desde_iso, log
 from . import meta
 
@@ -30,8 +30,7 @@ def main():
     hechos = set(est["comentarios_respondidos"])
     yo = c["meta"]["instagram_usuario"].lower()
     for r in recientes:
-        pub = r["publico"]
-        claves = [_norm(c["palabra_" + pub])] + [_norm(x) for x in c.get("palabras_interes", [])]
+        interes = [_norm(x) for x in c.get("palabras_interes", [])]
         try:
             coms = meta.comentarios(r["media_id"], tok)
         except meta.ErrorMeta as e:
@@ -39,8 +38,19 @@ def main():
         for cm in coms:
             if cm["id"] in hechos or (cm.get("username") or "").lower() == yo:
                 continue
-            if any(k in _norm(cm.get("text")) for k in claves):
-                texto = c["mensaje_privado_" + pub].format(link=r.get("link") or c["link_" + pub])
+            txt = _norm(cm.get("text"))
+            # 1) si escribió una palabra clave (PREPAGA, SUMATE, EMBAJADOR), manda el link de ESA palabra,
+            #    aunque el reel sea de otro público; 2) si solo pidió info/precio, el link del público del reel.
+            palabras = re.findall(r"[a-z]+", txt)
+            pub = next((p for p in ("embajador", "vendedor", "cliente") if _norm(c["palabra_" + p]) in palabras), None)
+            if not pub and any(k in txt for k in interes) and "no quiero" not in txt and "no me interesa" not in txt:
+                pub = r["publico"]
+            if pub:
+                link = r.get("link") if pub == r["publico"] else None
+                if not link:
+                    base = c["link_" + pub]
+                    link = base + ("&" if "?" in base else "?") + "src=w-reels-com"
+                texto = c["mensaje_privado_" + pub].format(link=link)
                 try:
                     meta.responder_privado(cm["id"], texto, tok)
                     meta.responder_publico(cm["id"], random.choice(c["respuesta_publica"]), tok)
