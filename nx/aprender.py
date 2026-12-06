@@ -24,7 +24,7 @@ El ganador le suma un acierto completo a su gancho: es la forma más rápida y l
 """
 import random, math
 
-FOCO = ("estructura", "gancho", "duracion", "hora")
+FOCO = ("estructura", "gancho", "duracion", "hora", "voz")
 PESOS = {"conversiones": 0.30, "clave": 0.15, "shares": 0.15, "saved": 0.10, "visto": 0.10, "no_salteo": 0.10, "reach": 0.10}
 
 

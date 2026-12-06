@@ -8,9 +8,10 @@ def main():
     c = cfg()
     ok = True
     print("== Voces disponibles ==")
-    disp = sorted(producir.voces_disponibles())
-    print(len(disp), "frases:", ", ".join(disp))
-    for pub in ("vendedor", "cliente"):
+    for voz in producir.VOZ_CARPETAS:
+        disp = sorted(producir.voces_disponibles(voz))
+        print("Voz de %s: %d frases%s" % (voz, len(disp), (": " + ", ".join(disp)) if disp else " (todavía no grabada)"))
+    for pub in ("vendedor", "cliente", "embajador"):
         e = producir.estructuras_disponibles(pub)
         print("Estructuras para %s: %s" % (pub, ", ".join(e) or "ninguna (faltan voces)"))
     print("\n== Secrets ==")

@@ -85,7 +85,7 @@ def resumen(est):
     pub = [r for r in est["reels"].values() if r["estado"] == "publicado"]
     lin.append("**Reels publicados:** %d · **Reels por día ahora:** %s" % (len(pub), est["frecuencia"].get("por_dia", "-")))
     lin.append("")
-    for grupo, titulo in (("gancho", "Ganchos (primera frase)"), ("estructura", "Estructuras"), ("duracion", "Duración"), ("hora", "Horarios"),
+    for grupo, titulo in (("gancho", "Ganchos (primera frase)"), ("estructura", "Estructuras"), ("duracion", "Duración"), ("hora", "Horarios"), ("voz", "Voz"),
                           ("tema", "Colores"), ("anim", "Animaciones")):
         b = est["brazos"].get(grupo, {})
         if not b:

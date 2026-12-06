@@ -44,12 +44,12 @@ def armar(est, fotos=None):
             "comentarios": _num(m.get("comments")), "compartidos": _num(m.get("shares")), "guardados": _num(m.get("saved")),
             "visto_prom": _num(m.get("ig_reels_avg_watch_time")), "salteo": _num(m.get("reels_skip_rate")),
             "respuestas": int(r.get("comentarios_clave", 0)), "puntaje": r.get("puntaje"),
-            "en_facebook": bool(r.get("facebook_id")),
+            "en_facebook": bool(r.get("facebook_id")), "voz": r.get("voz", "mujer"),
             "fb_vistas": _num(f.get("views")), "fb_alcance": _num(f.get("reach")), "fb_likes": _num(f.get("likes")),
             "fb_comentarios": _num(f.get("comments")), "fb_compartidos": _num(f.get("shares")), "fb_visto_prom": _num(f.get("avg_ms")),
         })
     aprende = {}
-    for grupo in ("gancho", "duracion", "hora", "estructura"):
+    for grupo in ("gancho", "duracion", "hora", "estructura", "voz"):
         b = est.get("brazos", {}).get(grupo, {})
         filas = [(k, v) for k, v in b.items() if v.get("ok", 0) + v.get("mal", 0) >= 1]
         filas.sort(key=lambda kv: -(kv[1]["ok"] + 1) / (kv[1]["ok"] + kv[1]["mal"] + 2))

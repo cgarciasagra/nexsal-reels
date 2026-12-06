@@ -17,15 +17,29 @@ from . import escenas, aprender, textos
 FPS = 30
 
 
-def voces_disponibles():
-    return {k for k, v in BANCO.items() if os.path.exists(os.path.join(VOCES, k + ".mp3"))}
+# VOCES: "mujer" = la voz original (carpeta voces/) · "hombre" = voces/hombre/. El sistema aprende cuál rinde más.
+VOZ_CARPETAS = {"mujer": VOCES, "hombre": os.path.join(VOCES, "hombre")}
+
+
+def ruta_voz(f, voz="mujer"):
+    return os.path.join(VOZ_CARPETAS.get(voz, VOCES), f + ".mp3")
+
+
+def voces_disponibles(voz=None):
+    """Frases grabadas. voz=None: las que están en al menos una voz."""
+    voces = [voz] if voz else list(VOZ_CARPETAS)
+    return {k for k in BANCO if any(os.path.exists(ruta_voz(k, v)) for v in voces)}
+
+
+def voces_para(frases):
+    """Qué voces tienen grabadas TODAS las frases de una estructura."""
+    return [v for v in VOZ_CARPETAS if all(os.path.exists(ruta_voz(f, v)) for f in frases)]
 
 
 def estructuras_disponibles(publico=None):
-    disp = voces_disponibles()
     out = {}
     for k, frases in ESTRUCTURAS.items():
-        if all(f in disp for f in frases):
+        if voces_para(frases):
             pub = BANCO[frases[0]]["publico"]
             if publico in (None, pub):
                 out[k] = frases
@@ -42,12 +56,12 @@ def elegir_publico(c, est):
     return random.choices(opciones, weights=pesos)[0]
 
 
-def armar_audio(frases, destino, c):
+def armar_audio(frases, destino, c, voz="mujer"):
     """Une las voces con pausas cortas, agrega música de fondo si hay, y normaliza el volumen (-14 LUFS)."""
     t, ins, flt, tiempos = c["video"]["inicio"], [], [], []
     gap = c["video"]["pausa_entre_frases"]
     for i, f in enumerate(frases):
-        a = os.path.join(VOCES, f + ".mp3")
+        a = ruta_voz(f, voz)
         d = duracion(a)
         tiempos.append((t, d))
         ins += ["-i", a]
@@ -91,13 +105,13 @@ def pausas_internas(archivo):
     return [((a + b) / 2) / d for a, b in zip(ini, fin) if 0.15 < a / d and b / d < 0.92]
 
 
-def armar_spec(rid, frases, variantes, tiempos, dur, publico, c, estilo=None):
+def armar_spec(rid, frases, variantes, tiempos, dur, publico, c, estilo=None, voz="mujer"):
     kick = None
     scenes, caps = [], []
     for f, vi, (t0, d) in zip(frases, variantes, tiempos):
         b = BANCO[f]
         scenes += escenas.construir(b["variantes"][vi], t0, d, c, publico, kick)
-        mp3 = os.path.join(VOCES, f + ".mp3")
+        mp3 = ruta_voz(f, voz)
         pz = pausas_internas(mp3) if os.path.exists(mp3) else None
         caps += escenas.subtitulos(b["texto"], t0, d, cortes=b.get("cortes"), pausas=pz)
     # PRIMER SEGUNDO: el gancho ya está en pantalla en el cuadro 0 (sin fundido), así nadie pasa de largo
@@ -205,7 +219,8 @@ def combinacion_reciente(est, clave, dias=30):
 
 
 def duracion_estimada(frases, c):
-    return sum(duracion(os.path.join(VOCES, f + ".mp3")) for f in frases) + c["video"]["pausa_entre_frases"] * (len(frases) - 1) + 1.1
+    v = (voces_para(frases) or ["mujer"])[0]
+    return sum(duracion(ruta_voz(f, v)) for f in frases) + c["video"]["pausa_entre_frases"] * (len(frases) - 1) + 1.1
 
 
 def elegir_estructura(est, ests, c):
@@ -250,12 +265,17 @@ def producir_uno(c, est, hora, programado, forzar=None):
     estilo = {"tema": aprender.elegir(est, "tema", E.get("temas", ["noche"])),
               "anim": aprender.elegir(est, "anim", E.get("animaciones", ["suave"])),
               "deco": aprender.elegir(est, "deco", E.get("decoraciones", ["puntos"]))}
+    # la voz: el sistema aprende si rinde más la de mujer o la de hombre (y alterna para probar)
+    opciones_voz = voces_para(frases) or ["mujer"]
+    voz = (forzar or {}).get("voz") or (aprender.elegir(est, "voz", opciones_voz) if len(opciones_voz) > 1 else opciones_voz[0])
+    if voz not in opciones_voz:
+        voz = opciones_voz[0]
     audio = os.path.join(SALIDA, rid + ".m4a")
-    tiempos, dur, musica = armar_audio(frases, audio, c)
+    tiempos, dur, musica = armar_audio(frases, audio, c, voz)
     video = os.path.join(SALIDA, rid + ".mp4")
     t0 = time.time()
     for intento in range(6):
-        spec = armar_spec(rid, frases, variantes, tiempos, dur, publico, c, estilo)
+        spec = armar_spec(rid, frases, variantes, tiempos, dur, publico, c, estilo, voz)
         try:
             render(rid, spec, audio, video)
             break
@@ -274,7 +294,7 @@ def producir_uno(c, est, hora, programado, forzar=None):
     trial = random.random() < c["trial_reels"]["proporcion"] if c["trial_reels"]["activo"] else False
     if forzar:
         trial = forzar.get("trial", trial)
-    brazos = [["estructura", ek.split("/")[0]], ["gancho", frases[0]], ["duracion", aprender.bucket_duracion(dur)], ["hora", hora],
+    brazos = [["estructura", ek.split("/")[0]], ["gancho", frases[0]], ["duracion", aprender.bucket_duracion(dur)], ["hora", hora], ["voz", voz],
               ["tema", estilo["tema"]], ["anim", estilo["anim"]], ["deco", estilo["deco"]]] + \
              [["variante:" + f, str(v)] for f, v in zip(frases, variantes)]
     for g, k in brazos:
@@ -283,7 +303,7 @@ def producir_uno(c, est, hora, programado, forzar=None):
     est["reels"][rid] = {
         "id": rid, "estado": "aprobado" if modo == "automatico" else "pendiente", "creado": iso(), "programado": iso(programado),
         "hora": hora, "publico": publico, "estructura": ek, "frases": frases, "variantes": variantes, "combinacion": clave,
-        "duracion": dur, "estilo": estilo, "caption": caption, "caption_fb": caption_fb, "link": link, "ciudad": ciudad, "trial": trial, "musica": musica, "brazos": brazos,
+        "duracion": dur, "voz": voz, "estilo": estilo, "caption": caption, "caption_fb": caption_fb, "link": link, "ciudad": ciudad, "trial": trial, "musica": musica, "brazos": brazos,
     }
     if forzar and forzar.get("par_ab"):
         est["reels"][rid]["par_ab"] = forzar["par_ab"]
@@ -305,8 +325,10 @@ def armar_par_ab(c, est):
     # el rival: el gancho del que menos sabemos (más incertidumbre = más para aprender)
     rival = min(otros, key=lambda g: est["brazos"].get("gancho", {}).get(g, {}).get("usos", 0) + random.random())
     pid = ahora().strftime("%Y%m%d") + "-" + ek
-    return [dict(publico=publico, ek=ek, frases=frases, trial=True, par_ab=pid),
-            dict(publico=publico, ek=ek + "/" + rival, frases=[rival] + frases[1:], trial=True, par_ab=pid)]
+    comunes = [v for v in voces_para(frases) if v in voces_para([rival] + frases[1:])] or ["mujer"]
+    voz = random.choice(comunes)
+    return [dict(publico=publico, ek=ek, frases=frases, trial=True, par_ab=pid, voz=voz),
+            dict(publico=publico, ek=ek + "/" + rival, frases=[rival] + frases[1:], trial=True, par_ab=pid, voz=voz)]
 
 
 def main():

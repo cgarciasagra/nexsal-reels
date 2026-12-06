@@ -8,6 +8,9 @@ y subís el mp3 a la carpeta voces/entrada/ con el nombre del bloque:
 El sistema detecta las pausas largas, corta cada frase, le pone su nombre (cl-01.mp3, cl-02.mp3...)
 y la deja en voces/. Si la cantidad de frases no coincide, avisa y no pisa nada.
 Uso: python -m nx.cortar_voces
+
+Voz de HOMBRE: mismo guion, pero el nombre del archivo tiene que incluir "hombre", por ejemplo
+bloque-clientes-hombre.mp3 · bloque-embajadores-hombre.mp3 · bloque-asesores-hombre.mp3  → quedan en voces/hombre/.
 """
 import os, re, glob, subprocess, shutil
 from .comun import VOCES, log
@@ -88,7 +91,7 @@ def alinear(archivo, nombres):
     return cortes
 
 
-def cortar_bloque(archivo, nombres):
+def cortar_bloque(archivo, nombres, carpeta=VOCES):
     for pausa in (1.2, 1.0, 0.9, 0.8, 0.7, 0.6, 1.5):
         for umbral in (-38, -42, -34):
             tr = tramos_de_voz(archivo, pausa, umbral)
@@ -108,7 +111,8 @@ def cortar_bloque(archivo, nombres):
     total = _dur(archivo)
     for (a, b), n in zip(tr, nombres):
         a, b = max(0, a - pad[0]), min(total, b + pad[1])
-        dest = os.path.join(VOCES, n + ".mp3")
+        os.makedirs(carpeta, exist_ok=True)
+        dest = os.path.join(carpeta, n + ".mp3")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "%.3f" % a, "-t", "%.3f" % (b - a), "-i", archivo,
                         "-af", "afade=t=in:d=0.02,afade=t=out:st=%.3f:d=0.05" % max(0, b - a - 0.05),
                         "-ac", "1", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "160k", dest], check=True)
@@ -122,13 +126,17 @@ def main():
     entrada = os.path.join(VOCES, "entrada")
     os.makedirs(entrada, exist_ok=True)
     errores, hechos = [], []
-    for f in sorted(glob.glob(os.path.join(entrada, "*.mp3"))):
+    # las grabaciones largas se pueden dejar en voces/entrada/ o directamente en voces/ (con nombre "bloque-…")
+    archivos = sorted(glob.glob(os.path.join(entrada, "*.mp3")) + glob.glob(os.path.join(VOCES, "bloque-*.mp3")))
+    for f in archivos:
         nombre = os.path.basename(f).lower()
         bloque = next((b for b in BLOQUES if b in nombre), None)
         if not bloque:
             errores.append("No sé a qué bloque corresponde %s (el nombre tiene que incluir clientes, embajadores o asesores)." % nombre); continue
-        log("Cortando", nombre)
-        err = cortar_bloque(f, BLOQUES[bloque])
+        # voz de hombre: el nombre del archivo incluye "hombre" o "masculin" → voces/hombre/
+        carpeta = os.path.join(VOCES, "hombre") if ("hombre" in nombre or "masculin" in nombre) else VOCES
+        log("Cortando", nombre, "(voz de hombre)" if carpeta != VOCES else "")
+        err = cortar_bloque(f, BLOQUES[bloque], carpeta)
         if err:
             errores.append(err)
         else:
