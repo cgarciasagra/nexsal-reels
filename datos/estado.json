@@ -2,7 +2,7 @@
  "reels": {
   "20261205-204452-A1": {
    "id": "20261205-204452-A1",
-   "estado": "pendiente",
+   "estado": "publicado",
    "creado": "2026-12-05T20:45:24-03:00",
    "programado": "2026-12-05T21:30:00-03:00",
    "hora": "21:30",
@@ -73,7 +73,11 @@
     ]
    ],
    "issue": 1,
-   "asset": "20261205-204452-A1.mp4"
+   "asset": "20261205-204452-A1.mp4",
+   "publicado": "2026-12-05T22:36:45-03:00",
+   "media_id": "18110635906967860",
+   "permalink": "https://www.instagram.com/reel/DglsD0btMfc/",
+   "facebook_id": "1204721519165874"
   }
  },
  "brazos": {
