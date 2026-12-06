@@ -7,7 +7,7 @@ modo "publicar":  lee tus respuestas en los Issues y publica en Instagram (y Fac
 """
 import os, sys, re, datetime, traceback
 from .comun import SALIDA, cfg, leer_estado, guardar_estado, ahora, iso, desde_iso, log
-from . import github, meta
+from . import github, meta, textos
 
 APROBAR = re.compile(r"^\s*(publicar|publicalo|ok|okey|si|sí|dale|aprobado|aprobar|ahora)\b", re.I)
 DESCARTAR = re.compile(r"^\s*(descartar|descartalo|no|rechazar|borrar)\b", re.I)
@@ -139,7 +139,7 @@ def publicar_listos():
             log("Publicado en Instagram:", res.get("permalink"))
             if c["meta"]["publicar_en_facebook"]:
                 try:
-                    fb = meta.publicar_facebook(local, r["caption"], tok)
+                    fb = meta.publicar_facebook(local, r.get("caption_fb") or textos.caption_facebook(r["caption"], r["id"]), tok)
                     r["facebook_id"] = fb["id"]
                 except meta.ErrorMeta as e:
                     log("Facebook falló (Instagram sí salió):", e)

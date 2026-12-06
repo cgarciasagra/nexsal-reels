@@ -177,6 +177,42 @@ def metricas(media_id, token):
     return out
 
 
+def metricas_facebook(video_id, token):
+    """Métricas del reel en la página de Facebook: reproducciones, alcance, tiempo visto, reacciones, comentarios y compartidos."""
+    out = {}
+    try:
+        j = llamar("GET", "%s/video_insights" % video_id, token, {}, intentos=1)
+        for d in j.get("data", []):
+            v = (d.get("values") or [{}])[0].get("value")
+            out[d.get("name")] = v
+    except ErrorMeta as e:
+        out["_error"] = str(e)[:200]
+    try:
+        j = llamar("GET", str(video_id), token, {"fields": "likes.summary(true).limit(0),comments.summary(true).limit(0)"}, intentos=1)
+        out["_likes"] = ((j.get("likes") or {}).get("summary") or {}).get("total_count")
+        out["_comments"] = ((j.get("comments") or {}).get("summary") or {}).get("total_count")
+    except ErrorMeta:
+        pass
+    def num(*ks):
+        for k in ks:
+            v = out.get(k)
+            if isinstance(v, (int, float)):
+                return v
+        return 0
+    soc = out.get("post_video_social_actions") or {}
+    soc = soc if isinstance(soc, dict) else {}
+    reac = out.get("post_video_likes_by_reaction_type") or {}
+    reac_total = sum(v for v in reac.values() if isinstance(v, (int, float))) if isinstance(reac, dict) else 0
+    likes = reac_total or num("_likes")
+    comentarios = soc.get("COMMENT") or soc.get("comment") or num("_comments")
+    compartidos = soc.get("SHARE") or soc.get("share") or 0
+    return {"views": num("blue_reels_play_count", "fb_reels_total_plays", "total_video_views"),
+            "reach": num("post_impressions_unique", "total_video_impressions_unique"),
+            "likes": likes, "comments": comentarios or 0, "shares": compartidos, "saved": 0,
+            "avg_ms": num("post_video_avg_time_watched", "total_video_avg_time_watched"),
+            "_error": out.get("_error")}
+
+
 def comentarios(media_id, token):
     j = llamar("GET", "%s/comments" % media_id, token, {"fields": "id,text,username,timestamp", "limit": 100})
     return j.get("data", [])

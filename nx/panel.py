@@ -35,6 +35,7 @@ def armar(est, fotos=None):
         if r.get("estado") != "publicado" or not r.get("publicado"):
             continue
         m = dict(r.get("metricas_hoy") or r.get("metricas_7d") or r.get("metricas_72h") or r.get("metricas_24h") or {})
+        f = dict(r.get("metricas_fb_hoy") or {})
         reels.append({
             "codigo": conversiones.codigo(r["id"]), "id": r["id"], "publicado": r["publicado"], "publico": r["publico"],
             "estructura": r.get("estructura", ""), "gancho": _txt(r["frases"][0]) if r.get("frases") else "",
@@ -43,6 +44,9 @@ def armar(est, fotos=None):
             "comentarios": _num(m.get("comments")), "compartidos": _num(m.get("shares")), "guardados": _num(m.get("saved")),
             "visto_prom": _num(m.get("ig_reels_avg_watch_time")), "salteo": _num(m.get("reels_skip_rate")),
             "respuestas": int(r.get("comentarios_clave", 0)), "puntaje": r.get("puntaje"),
+            "en_facebook": bool(r.get("facebook_id")),
+            "fb_vistas": _num(f.get("views")), "fb_alcance": _num(f.get("reach")), "fb_likes": _num(f.get("likes")),
+            "fb_comentarios": _num(f.get("comments")), "fb_compartidos": _num(f.get("shares")), "fb_visto_prom": _num(f.get("avg_ms")),
         })
     aprende = {}
     for grupo in ("gancho", "duracion", "hora", "estructura"):
@@ -58,7 +62,7 @@ def armar(est, fotos=None):
 
 
 def fotos_del_dia(est, tok):
-    """Pide a Instagram lo acumulado de cada reel de los últimos 60 días (una consulta por reel)."""
+    """Pide a Instagram y a Facebook lo acumulado de cada reel de los últimos 60 días."""
     from . import meta
     fecha = (ahora() - datetime.timedelta(hours=6)).strftime("%Y-%m-%d")   # a las 3 de la mañana cuenta como «ayer»
     out = []
@@ -70,13 +74,28 @@ def fotos_del_dia(est, tok):
         try:
             m = meta.metricas(r["media_id"], tok)
         except Exception as e:
-            log("Sin métricas de hoy para", r["id"], e); continue
-        if not m:
+            log("Sin métricas de Instagram para", r["id"], e); m = {}
+        f = {}
+        if r.get("facebook_id"):
+            try:
+                f = meta.metricas_facebook(r["facebook_id"], tok)
+                if f.get("_error"):
+                    log("Facebook no dio métricas de", r["id"], f["_error"])
+            except Exception as e:
+                log("Sin métricas de Facebook para", r["id"], e)
+        if not m and not f:
             continue
-        r["metricas_hoy"] = m
+        if m:
+            r["metricas_hoy"] = m
+        if f:
+            r["metricas_fb_hoy"] = f
+        m = m or r.get("metricas_hoy") or {}
         out.append({"fecha": fecha, "codigo": conversiones.codigo(r["id"]), "vistas": _num(m.get("views")),
                     "alcance": _num(m.get("reach")), "likes": _num(m.get("likes")), "comentarios": _num(m.get("comments")),
-                    "compartidos": _num(m.get("shares")), "guardados": _num(m.get("saved"))})
+                    "compartidos": _num(m.get("shares")), "guardados": _num(m.get("saved")),
+                    "fb_vistas": _num(f.get("views")), "fb_alcance": _num(f.get("reach")),
+                    "fb_interacciones": _num(f.get("likes")) + _num(f.get("comments")) + _num(f.get("shares")),
+                    "fb_compartidos": _num(f.get("shares"))})
     return out
 
 

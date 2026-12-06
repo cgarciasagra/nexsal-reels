@@ -45,11 +45,18 @@ LLAMADO = {
 }
 
 
-def link_para(publico, cfg, rid, ciudad=None):
-    """Link con el código propio del reel (?src=w-r…): tu web ya mide cotizaciones, legajos y cuentas por ese código."""
+def link_para(publico, cfg, rid, ciudad=None, red="ig"):
+    """Link con el código propio del reel y de la red (?src=w-r… Instagram · ?src=w-f… Facebook):
+    tu web ya mide cotizaciones, legajos y cuentas por ese código, así se sabe de qué red vino cada uno."""
     from .conversiones import codigo
     base = cfg["link_" + publico]
-    return base + ("&" if "?" in base else "?") + "src=" + codigo(rid)
+    return base + ("&" if "?" in base else "?") + "src=" + codigo(rid, red)
+
+
+def caption_facebook(caption, rid):
+    """El mismo texto con el link de Facebook (código w-f…)."""
+    from .conversiones import codigo
+    return caption.replace("src=" + codigo(rid), "src=" + codigo(rid, "fb"))
 
 
 def armar(publico, cfg, link, ciudad=None):

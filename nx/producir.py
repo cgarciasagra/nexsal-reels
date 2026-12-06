@@ -271,6 +271,7 @@ def producir_uno(c, est, hora, programado, forzar=None):
     ciudad = random.choice(list(c["ciudades"])) if c.get("ciudades") else None
     link = textos.link_para(publico, c, rid, ciudad)
     caption = textos.armar(publico, c, link, ciudad)
+    caption_fb = textos.caption_facebook(caption, rid)
     trial = random.random() < c["trial_reels"]["proporcion"] if c["trial_reels"]["activo"] else False
     if forzar:
         trial = forzar.get("trial", trial)
@@ -283,7 +284,7 @@ def producir_uno(c, est, hora, programado, forzar=None):
     est["reels"][rid] = {
         "id": rid, "estado": "aprobado" if modo == "automatico" else "pendiente", "creado": iso(), "programado": iso(programado),
         "hora": hora, "publico": publico, "estructura": ek, "frases": frases, "variantes": variantes, "combinacion": clave,
-        "duracion": dur, "estilo": estilo, "caption": caption, "link": link, "ciudad": ciudad, "trial": trial, "musica": musica, "brazos": brazos,
+        "duracion": dur, "estilo": estilo, "caption": caption, "caption_fb": caption_fb, "link": link, "ciudad": ciudad, "trial": trial, "musica": musica, "brazos": brazos,
     }
     if forzar and forzar.get("par_ab"):
         est["reels"][rid]["par_ab"] = forzar["par_ab"]
