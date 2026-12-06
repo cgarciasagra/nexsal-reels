@@ -83,11 +83,6 @@ def leer_respuestas(est):
                 github.comentar(r["issue"], "🗑️ Descartado. Lo tengo en cuenta para los próximos.")
                 github.cerrar(r["issue"], ["descartado"])
                 _borrar_video(r)
-            try:
-                from . import panel
-                panel.enviar(est, None, c)     # el reel nuevo aparece enseguida en el Administrador
-            except Exception as e:
-                log("Panel:", e)
                 log("Descartado", r["id"])
             else:
                 r["estado"] = "aprobado"
@@ -152,6 +147,11 @@ def publicar_listos():
                 github.comentar(r["issue"], "🚀 Publicado: %s" % (res.get("permalink") or res["id"]))
                 github.cerrar(r["issue"], ["publicado"])
             _borrar_video(r)
+            try:
+                from . import panel
+                panel.enviar(est, None, c)     # el reel nuevo aparece enseguida en el Administrador
+            except Exception as e2:
+                log("Panel:", e2)
         except Exception as e:
             r["intentos"] = r.get("intentos", 0) + 1
             log("Error publicando %s: %s" % (r["id"], e)); traceback.print_exc()
