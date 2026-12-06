@@ -70,7 +70,7 @@ def armar(publico, cfg, link, ciudad=None, red="ig", _eleccion=None):
     tags = list(tags)
     if red == "fb":
         llamado = LLAMADO[publico].format(link=link)
-        lineas = [ap, "", cu, "", llamado]
+        lineas = [ap, "", cu, "", llamado, "💬 O comentá %s y te mando el link por Messenger." % palabra]
     else:
         web = cfg.get("web_corta_" + publico) or link.replace("https://", "").split("?")[0]
         llamado = LLAMADO[publico].format(link=web)

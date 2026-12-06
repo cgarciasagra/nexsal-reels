@@ -31,10 +31,21 @@ def _clave():
     return Fernet(base64.urlsafe_b64encode(hashlib.sha256(("nexsal-reels:" + s).encode()).digest()))
 
 
+HUELLA_FILE = os.path.join(RAIZ, "datos", "pagina.huella")
+
+
+def _huella_usuario():
+    u = os.environ.get("META_USER_TOKEN", "")
+    return hashlib.sha256(u.encode()).hexdigest()[:16] if u else ""
+
+
 def _guardar_token_pagina(tok):
     os.makedirs(os.path.dirname(TOKEN_FILE), exist_ok=True)
     with open(TOKEN_FILE, "wb") as f:
         f.write(_clave().encrypt(tok.encode()))
+    h = _huella_usuario()
+    if h:
+        open(HUELLA_FILE, "w").write(h)
 
 
 def _leer_token_pagina():
@@ -72,6 +83,10 @@ def token_pagina():
     """Devuelve un token de página válido. Usa el guardado; si no sirve, lo genera con el token largo."""
     c = cfg()["meta"]
     tok = _leer_token_pagina()
+    h = _huella_usuario()
+    if tok and h and (not os.path.exists(HUELLA_FILE) or open(HUELLA_FILE).read().strip() != h):
+        log("Token largo de Meta nuevo: renuevo el token de página (así toma los permisos nuevos)")
+        tok = None
     if tok:
         try:
             llamar("GET", "me", tok, {"fields": "id"}, intentos=1)
@@ -241,8 +256,40 @@ def conversaciones(token):
     """Mensajes directos recientes de Instagram (necesita 'Permitir acceso a los mensajes' en la app de Instagram)."""
     c = cfg()["meta"]
     j = llamar("GET", "%s/conversations" % c["pagina_id"], token,
-               {"platform": "instagram", "fields": "participants,messages.limit(3){id,message,from,created_time}", "limit": 30}, intentos=1)
+               {"platform": "instagram", "fields": "participants,messages.limit(6){id,message,from,created_time}", "limit": 30}, intentos=1)
     return j.get("data", [])
+
+
+# ---------------------------------------------------------------------------
+# FACEBOOK: comentarios y Messenger de la página
+# (necesita en el token: pages_read_user_content, pages_manage_engagement y pages_messaging)
+# ---------------------------------------------------------------------------
+def fb_comentarios(video_id, token):
+    j = llamar("GET", "%s/comments" % video_id, token, {"fields": "id,message,from{id,name},created_time", "filter": "toplevel", "limit": 100}, intentos=1)
+    return j.get("data", [])
+
+
+def fb_responder_privado(comment_id, texto, token):
+    """Mensaje privado por Messenger a quien comentó (Facebook permite 1 por comentario, dentro de 7 días)."""
+    c = cfg()["meta"]
+    return llamar("POST", "%s/messages" % c["pagina_id"], token, json_body={"recipient": {"comment_id": comment_id}, "message": {"text": texto}}, intentos=1)
+
+
+def fb_responder_publico(comment_id, texto, token):
+    return llamar("POST", "%s/comments" % comment_id, token, {"message": texto}, intentos=1)
+
+
+def fb_conversaciones(token):
+    c = cfg()["meta"]
+    j = llamar("GET", "%s/conversations" % c["pagina_id"], token,
+               {"platform": "messenger", "fields": "participants,messages.limit(6){id,message,from,created_time}", "limit": 30}, intentos=1)
+    return j.get("data", [])
+
+
+def fb_responder_dm(psid, texto, token):
+    c = cfg()["meta"]
+    body = {"recipient": {"id": psid}, "message": {"text": texto}, "messaging_type": "RESPONSE"}
+    return llamar("POST", "%s/messages" % c["pagina_id"], token, json_body=body, intentos=1)
 
 
 def responder_dm(igsid, texto, token):
