@@ -103,7 +103,7 @@
   },
   "20261206-055626-A4": {
    "id": "20261206-055626-A4",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "creado": "2026-12-06T05:57:18-03:00",
    "programado": "2026-12-06T12:30:00-03:00",
    "hora": "12:30",
@@ -193,11 +193,12 @@
    ],
    "par_ab": "20261206-A4",
    "issue": 2,
-   "asset": "20261206-055626-A4.mp4"
+   "asset": "20261206-055626-A4.mp4",
+   "aprobado_por_silencio": true
   },
   "20261206-055718-A4-s4-experiencia": {
    "id": "20261206-055718-A4-s4-experiencia",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "creado": "2026-12-06T05:58:05-03:00",
    "programado": "2026-12-06T21:30:00-03:00",
    "hora": "21:30",
@@ -287,7 +288,8 @@
    ],
    "par_ab": "20261206-A4",
    "issue": 3,
-   "asset": "20261206-055718-A4-s4-experiencia.mp4"
+   "asset": "20261206-055718-A4-s4-experiencia.mp4",
+   "aprobado_por_silencio": true
   }
  },
  "brazos": {
