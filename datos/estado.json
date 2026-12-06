@@ -100,6 +100,194 @@
     "avg_ms": 11256,
     "_error": null
    }
+  },
+  "20261206-055626-A4": {
+   "id": "20261206-055626-A4",
+   "estado": "pendiente",
+   "creado": "2026-12-06T05:57:18-03:00",
+   "programado": "2026-12-06T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "vendedor",
+   "estructura": "A4",
+   "frases": [
+    "as-04",
+    "as-05",
+    "pi-03",
+    "pi-04",
+    "as-08"
+   ],
+   "variantes": [
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "combinacion": "A4:0,1,1,1,0",
+   "duracion": 14.31,
+   "voz": "mujer",
+   "estilo": {
+    "tema": "grafito",
+    "anim": "deslizar",
+    "deco": "lineas"
+   },
+   "caption": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n💬 O comentá SUMATE y te mando el link por mensaje.\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#argentina #trabajodesdecasa #empleo #busquedalaboral #catamarca",
+   "caption_fb": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261206055626\n💬 O comentá SUMATE y te mando el link por Messenger.\n\nActividad independiente, por comisión · Mayores de 18\n\n#argentina #trabajodesdecasa #empleo #busquedalaboral #catamarca",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261206055626",
+   "ciudad": "Catamarca",
+   "trial": true,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "A4"
+    ],
+    [
+     "gancho",
+     "as-04"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "tema",
+     "grafito"
+    ],
+    [
+     "anim",
+     "deslizar"
+    ],
+    [
+     "deco",
+     "lineas"
+    ],
+    [
+     "variante:as-04",
+     "0"
+    ],
+    [
+     "variante:as-05",
+     "1"
+    ],
+    [
+     "variante:pi-03",
+     "1"
+    ],
+    [
+     "variante:pi-04",
+     "1"
+    ],
+    [
+     "variante:as-08",
+     "0"
+    ]
+   ],
+   "par_ab": "20261206-A4",
+   "issue": 2,
+   "asset": "20261206-055626-A4.mp4"
+  },
+  "20261206-055718-A4-s4-experiencia": {
+   "id": "20261206-055718-A4-s4-experiencia",
+   "estado": "pendiente",
+   "creado": "2026-12-06T05:58:05-03:00",
+   "programado": "2026-12-06T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "vendedor",
+   "estructura": "A4/s4-experiencia",
+   "frases": [
+    "s4-experiencia",
+    "as-05",
+    "pi-03",
+    "pi-04",
+    "as-08"
+   ],
+   "variantes": [
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "combinacion": "A4/s4-experiencia:0,1,0,1,0",
+   "duracion": 15.24,
+   "voz": "mujer",
+   "estilo": {
+    "tema": "noche",
+    "anim": "zoom",
+    "deco": "puntos"
+   },
+   "caption": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n💬 O comentá SUMATE y te mando el link por mensaje.\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #argentina #ingresoextra #trabajo #larioja",
+   "caption_fb": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261206055718\n💬 O comentá SUMATE y te mando el link por Messenger.\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #argentina #ingresoextra #trabajo #larioja",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261206055718",
+   "ciudad": "La Rioja",
+   "trial": true,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "A4"
+    ],
+    [
+     "gancho",
+     "s4-experiencia"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "tema",
+     "noche"
+    ],
+    [
+     "anim",
+     "zoom"
+    ],
+    [
+     "deco",
+     "puntos"
+    ],
+    [
+     "variante:s4-experiencia",
+     "0"
+    ],
+    [
+     "variante:as-05",
+     "1"
+    ],
+    [
+     "variante:pi-03",
+     "0"
+    ],
+    [
+     "variante:pi-04",
+     "1"
+    ],
+    [
+     "variante:as-08",
+     "0"
+    ]
+   ],
+   "par_ab": "20261206-A4",
+   "issue": 3,
+   "asset": "20261206-055718-A4-s4-experiencia.mp4"
   }
  },
  "brazos": {
@@ -107,7 +295,7 @@
    "12:30": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "19:30": {
     "ok": 0.0,
@@ -117,7 +305,7 @@
    "21:30": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "gancho": {
@@ -149,12 +337,12 @@
    "as-04": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "s4-experiencia": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "estructura": {
@@ -191,7 +379,7 @@
    "A4": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 2
    },
    "A5": {
     "ok": 0.0,
@@ -253,7 +441,7 @@
    "medio": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 2
    },
    "corto": {
     "ok": 0.0,
@@ -266,20 +454,75 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "grafito": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "noche": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "petroleo": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "violeta": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "oceano": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "anim": {
    "deslizar": {
     "ok": 0.0,
     "mal": 0.0,
+    "usos": 2
+   },
+   "suave": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "zoom": {
+    "ok": 0.0,
+    "mal": 0.0,
     "usos": 1
+   },
+   "nitido": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "deco": {
    "lineas": {
     "ok": 0.0,
     "mal": 0.0,
+    "usos": 2
+   },
+   "puntos": {
+    "ok": 0.0,
+    "mal": 0.0,
     "usos": 1
+   },
+   "anillos": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "rejilla": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "variante:as-01": {
@@ -300,11 +543,65 @@
    "0": {
     "ok": 0.0,
     "mal": 0.0,
+    "usos": 3
+   }
+  },
+  "variante:pi-03": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "voz": {
+   "vendedor:mujer": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   }
+  },
+  "variante:as-04": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "variante:as-05": {
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   },
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   }
+  },
+  "variante:pi-04": {
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   }
+  },
+  "variante:s4-experiencia": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
     "usos": 1
    }
   }
  },
- "frecuencia": {},
+ "frecuencia": {
+  "por_dia": 2
+ },
  "comentarios_respondidos": [],
  "avisos": [],
  "mensajes_respondidos": [],
