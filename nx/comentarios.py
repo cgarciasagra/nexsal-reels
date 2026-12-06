@@ -41,9 +41,11 @@ def main():
             txt = _norm(cm.get("text"))
             # 1) si escribió una palabra clave (PREPAGA, SUMATE, EMBAJADOR), manda el link de ESA palabra,
             #    aunque el reel sea de otro público; 2) si solo pidió info/precio, el link del público del reel.
+            if any(n in txt for n in ("no me interesa", "no quiero", "no gracias", "no me sirve")):
+                hechos.add(cm["id"]); continue          # primero las negativas: a esos no se les manda nada
             palabras = re.findall(r"[a-z]+", txt)
             pub = next((p for p in ("embajador", "vendedor", "cliente") if _norm(c["palabra_" + p]) in palabras), None)
-            if not pub and any(k in txt for k in interes) and "no quiero" not in txt and "no me interesa" not in txt:
+            if not pub and any(k in txt for k in interes):
                 pub = r["publico"]
             if pub:
                 link = r.get("link") if pub == r["publico"] else None
