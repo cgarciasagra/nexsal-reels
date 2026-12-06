@@ -89,6 +89,16 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 24927,
     "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 5,
+    "saved": 0,
+    "avg_ms": 11256,
+    "_error": null
    }
   }
  },
