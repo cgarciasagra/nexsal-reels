@@ -81,7 +81,13 @@ def borrar_asset(nombre):
 
 
 def crear_issue(titulo, cuerpo, etiquetas):
-    return _req("POST", "/repos/%s/issues" % repo(), json={"title": titulo, "body": cuerpo, "labels": etiquetas})
+    # se asigna al dueño y lo menciona: así GitHub le manda el mail de aviso (los Issues de un robot no avisan solos)
+    duenio = repo().split("/")[0]
+    cuerpo = cuerpo + "\n\n---\n📩 @" + duenio + " · respondé **publicar**, **ahora** o **descartar: motivo** (también podés responder este mail)."
+    try:
+        return _req("POST", "/repos/%s/issues" % repo(), json={"title": titulo, "body": cuerpo, "labels": etiquetas, "assignees": [duenio]})
+    except Exception:
+        return _req("POST", "/repos/%s/issues" % repo(), json={"title": titulo, "body": cuerpo, "labels": etiquetas})
 
 
 def comentar(num, texto):
