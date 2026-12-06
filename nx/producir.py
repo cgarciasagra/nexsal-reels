@@ -267,7 +267,9 @@ def producir_uno(c, est, hora, programado, forzar=None):
               "deco": aprender.elegir(est, "deco", E.get("decoraciones", ["puntos"]))}
     # la voz: el sistema aprende si rinde más la de mujer o la de hombre (y alterna para probar)
     opciones_voz = voces_para(frases) or ["mujer"]
-    voz = (forzar or {}).get("voz") or (aprender.elegir(est, "voz", opciones_voz) if len(opciones_voz) > 1 else opciones_voz[0])
+    # se aprende por público: puede que la voz de hombre rinda más para asesores y la de mujer para clientes
+    voz = (forzar or {}).get("voz") or (aprender.elegir(est, "voz", [publico + ":" + v for v in opciones_voz]).split(":")[-1]
+                                        if len(opciones_voz) > 1 else opciones_voz[0])
     if voz not in opciones_voz:
         voz = opciones_voz[0]
     audio = os.path.join(SALIDA, rid + ".m4a")
@@ -294,7 +296,7 @@ def producir_uno(c, est, hora, programado, forzar=None):
     trial = random.random() < c["trial_reels"]["proporcion"] if c["trial_reels"]["activo"] else False
     if forzar:
         trial = forzar.get("trial", trial)
-    brazos = [["estructura", ek.split("/")[0]], ["gancho", frases[0]], ["duracion", aprender.bucket_duracion(dur)], ["hora", hora], ["voz", voz],
+    brazos = [["estructura", ek.split("/")[0]], ["gancho", frases[0]], ["duracion", aprender.bucket_duracion(dur)], ["hora", hora], ["voz", publico + ":" + voz],
               ["tema", estilo["tema"]], ["anim", estilo["anim"]], ["deco", estilo["deco"]]] + \
              [["variante:" + f, str(v)] for f, v in zip(frases, variantes)]
     for g, k in brazos:
