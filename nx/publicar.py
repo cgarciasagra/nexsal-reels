@@ -83,6 +83,11 @@ def leer_respuestas(est):
                 github.comentar(r["issue"], "🗑️ Descartado. Lo tengo en cuenta para los próximos.")
                 github.cerrar(r["issue"], ["descartado"])
                 _borrar_video(r)
+            try:
+                from . import panel
+                panel.enviar(est, None, c)     # el reel nuevo aparece enseguida en el Administrador
+            except Exception as e:
+                log("Panel:", e)
                 log("Descartado", r["id"])
             else:
                 r["estado"] = "aprobado"

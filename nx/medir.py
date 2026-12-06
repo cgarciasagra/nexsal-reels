@@ -72,8 +72,11 @@ def main():
         log("A/B %s: %s (%.2f) vs %s (%.2f) → gana %s" % (pid, g1, p1, g2, p2, gan))
         est.setdefault("ab_historial", []).append({"par": pid, "a": g1, "pa": p1, "b": g2, "pb": p2, "gana": gan})
     ajustar_frecuencia(c, est)
+    from . import panel
+    fotos = panel.fotos_del_dia(est, tok)
     guardar_estado(est)
     resumen(est)
+    panel.enviar(est, fotos, c)
 
 
 def resumen(est):

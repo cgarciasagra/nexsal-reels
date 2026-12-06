@@ -10,7 +10,7 @@ Si alguien comenta la palabra clave (PREPAGA, SUMATE o EMBAJADOR) o pide informa
 """
 import random, re, unicodedata
 from .comun import cfg, leer_estado, guardar_estado, ahora, desde_iso, log
-from . import meta
+from . import meta, panel
 
 
 def _norm(s):
@@ -57,6 +57,7 @@ def main():
                     meta.responder_privado(cm["id"], texto, tok)
                     meta.responder_publico(cm["id"], random.choice(c["respuesta_publica"]), tok)
                     r["comentarios_clave"] = r.get("comentarios_clave", 0) + 1
+                    panel.contar_respuesta(est, "com", pub)
                     log("Respondido @%s en %s" % (cm.get("username"), r["id"]))
                 except meta.ErrorMeta as e:
                     log("No pude responder a @%s: %s" % (cm.get("username"), e))
@@ -104,6 +105,7 @@ def mensajes_directos(c, est, tok):
         try:
             meta.responder_dm(de, c["mensaje_privado_" + pub].format(link=link), tok)
             log("Mensaje directo respondido (%s)" % pub)
+            panel.contar_respuesta(est, "dm", pub)
         except meta.ErrorMeta as e:
             log("No pude responder un mensaje directo:", e)
         hechos.add(m.get("id"))
