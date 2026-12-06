@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Texto de la publicación (caption) de cada reel. Se arma combinando piezas, sin IA, e incluye el link."""
-import random
+import random, re
 
 APERTURAS = {
  "cliente": [
@@ -56,20 +56,35 @@ def link_para(publico, cfg, rid, ciudad=None, red="ig"):
 def caption_facebook(caption, rid):
     """El mismo texto con el link de Facebook (código w-f…)."""
     from .conversiones import codigo
-    return caption.replace("src=" + codigo(rid), "src=" + codigo(rid, "fb"))
+    cap = caption.replace("src=" + codigo(rid), "src=" + codigo(rid, "fb"))
+    cap = cap.replace("\n🔗 El link está en nuestro perfil 👆", "")   # en Facebook el link del texto ya se puede tocar
+    return re.sub(r"\n💬 O comentá \S+ y te mando el link por mensaje\.", "", cap)   # los comentarios de Facebook se responden a mano
 
 
-def armar(publico, cfg, link, ciudad=None):
+def armar(publico, cfg, link, ciudad=None, red="ig", _eleccion=None):
+    """Texto de la publicación.
+    Instagram: los links del texto NO se pueden tocar → se muestra la web corta y se manda al link del perfil o a comentar.
+    Facebook: el link del texto sí se puede tocar → va el link completo con su código (w-f…)."""
     palabra = cfg["palabra_" + publico]
-    lineas = [random.choice(APERTURAS[publico]), "", random.choice(CUERPOS[publico]), "",
-              LLAMADO[publico].format(link=link.replace("https://", "")),
-              "💬 O comentá %s y te mando el link por mensaje." % palabra]
+    ap, cu, tags = _eleccion or (random.choice(APERTURAS[publico]), random.choice(CUERPOS[publico]), random.sample(list(cfg["hashtags_" + publico]), min(4, len(cfg["hashtags_" + publico]))))
+    tags = list(tags)
+    if red == "fb":
+        llamado = LLAMADO[publico].format(link=link)
+        lineas = [ap, "", cu, "", llamado]
+    else:
+        web = cfg.get("web_corta_" + publico) or link.replace("https://", "").split("?")[0]
+        llamado = LLAMADO[publico].format(link=web)
+        lineas = [ap, "", cu, "", llamado, "💬 O comentá %s y te mando el link por mensaje." % palabra, "🔗 El link está en nuestro perfil 👆"]
     if cfg.get("aclaracion_" + publico):
         lineas += ["", cfg["aclaracion_" + publico]]
-    tags = list(cfg["hashtags_" + publico])
-    random.shuffle(tags)
-    tags = tags[:4]
     if ciudad:
-        tags.append("#" + ciudad.lower().replace(" ", "").replace("á", "a").replace("ó", "o").replace("í", "i"))
+        tags.append("#" + ciudad.lower().replace(" ", "").replace("á", "a").replace("ó", "o").replace("í", "i").replace("é", "e").replace("ú", "u"))
     lineas += ["", " ".join(tags)]
     return "\n".join(lineas)
+
+
+def armar_ambos(publico, cfg, rid, ciudad=None):
+    """Los dos textos con el mismo contenido: (Instagram, Facebook)."""
+    ele = (random.choice(APERTURAS[publico]), random.choice(CUERPOS[publico]), random.sample(list(cfg["hashtags_" + publico]), min(4, len(cfg["hashtags_" + publico]))))
+    return (armar(publico, cfg, link_para(publico, cfg, rid, ciudad), ciudad, "ig", ele),
+            armar(publico, cfg, link_para(publico, cfg, rid, ciudad, "fb"), ciudad, "fb", ele))

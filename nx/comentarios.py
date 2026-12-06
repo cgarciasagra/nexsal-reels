@@ -28,6 +28,7 @@ def main():
         log("Sin reels recientes."); return
     tok = meta.token_pagina()
     hechos = set(est["comentarios_respondidos"])
+    sin_privado = []
     yo = c["meta"]["instagram_usuario"].lower()
     for r in recientes:
         interes = [_norm(x) for x in c.get("palabras_interes", [])]
@@ -53,25 +54,50 @@ def main():
                     base = c["link_" + pub]
                     link = base + ("&" if "?" in base else "?") + "src=w-reels-com"
                 texto = c["mensaje_privado_" + pub].format(link=link)
+                # 1) mensaje privado con el link (en Instagram, el único lugar fuera del perfil donde un link se puede tocar)
+                privado = False
                 try:
                     meta.responder_privado(cm["id"], texto, tok)
-                    meta.responder_publico(cm["id"], random.choice(c["respuesta_publica"]), tok)
+                    privado = True
+                except meta.ErrorMeta as e:
+                    log("Sin mensaje privado para @%s (%s): respondo en el comentario" % (cm.get("username"), str(e)[:120]))
+                # 2) respuesta en el comentario: si salió el privado, avisa que lo mire; si no, lo manda al link del perfil
+                publica = random.choice(c["respuesta_publica"]) if privado else c.get("respuesta_sin_privado_" + pub, c["respuesta_publica"][0])
+                try:
+                    meta.responder_publico(cm["id"], publica, tok)
                     r["comentarios_clave"] = r.get("comentarios_clave", 0) + 1
                     panel.contar_respuesta(est, "com", pub)
-                    log("Respondido @%s en %s" % (cm.get("username"), r["id"]))
+                    log("Respondido @%s en %s (%s)" % (cm.get("username"), r["id"], "privado + comentario" if privado else "solo comentario"))
                 except meta.ErrorMeta as e:
                     log("No pude responder a @%s: %s" % (cm.get("username"), e))
+                if not privado:
+                    sin_privado.append("@%s (%s)" % (cm.get("username") or "?", {"cliente": "cliente", "vendedor": "asesor", "embajador": "embajador"}[pub]))
                 hechos.add(cm["id"])
     est["comentarios_respondidos"] = list(hechos)[-5000:]
+    if sin_privado:
+        try:
+            from . import github
+            github.avisar_o_sumar("🙋 Pidieron info en un reel — %s" % ahora().strftime("%d/%m"),
+                "Estas personas pidieron info en un comentario. Les respondí en el comentario que usen el link de tu perfil, "
+                "pero **Instagram no dejó mandarles el mensaje privado**:\n\n" + "\n".join("- " + x for x in sin_privado) +
+                "\n\n👉 Si querés, escribiles vos por Instagram: ya mostraron interés.\n\nCuando termines, cerrá este aviso («Close issue»).")
+        except Exception as e:
+            log("No pude mandar el aviso:", e)
     if c.get("responder_mensajes_directos"):
         mensajes_directos(c, est, tok)
     guardar_estado(est)
 
 
 def mensajes_directos(c, est, tok):
-    """Si alguien manda PREPAGA, SUMATE o EMBAJADOR (o pide info) por mensaje directo, le responde con el enlace."""
+    """Mensajes directos de Instagram:
+    - la PRIMERA vez que alguien escribe PREPAGA, SUMATE o EMBAJADOR (o pide info), le responde con el enlace;
+    - si esa persona vuelve a escribir (ya recibió el link), NO le repite el mensaje: te avisa por mail
+      para que le contestes vos (es un interesado real y una charla humana convierte mucho más).
+    No se guarda ni se reenvía el texto de nadie: el aviso solo dice cuántos te escribieron."""
     import datetime
     hechos = set(est.setdefault("mensajes_respondidos", []))
+    ya_link = est.setdefault("dm_link_enviado", {})          # persona → cuándo le mandamos el link
+    para_vos = 0
     ig = c["meta"]["instagram_id"]
     try:
         convs = meta.conversaciones(tok)
@@ -91,6 +117,12 @@ def mensajes_directos(c, est, tok):
                 continue  # Instagram solo deja responder dentro de las 24 h
         except Exception:
             pass
+        # ¿esta persona ya recibió nuestro link (en esta charla o por una respuesta a su comentario)?
+        nuestro = any((x.get("from") or {}).get("id") == ig for x in msgs[1:])
+        if nuestro or de in ya_link:
+            para_vos += 1
+            hechos.add(m.get("id"))
+            continue
         txt = _norm(m.get("message"))
         pub = None
         for p in ("embajador", "vendedor", "cliente"):
@@ -106,10 +138,26 @@ def mensajes_directos(c, est, tok):
             meta.responder_dm(de, c["mensaje_privado_" + pub].format(link=link), tok)
             log("Mensaje directo respondido (%s)" % pub)
             panel.contar_respuesta(est, "dm", pub)
+            ya_link[de] = ahora().isoformat()
         except meta.ErrorMeta as e:
             log("No pude responder un mensaje directo:", e)
         hechos.add(m.get("id"))
     est["mensajes_respondidos"] = list(hechos)[-5000:]
+    # se olvida a quien le mandamos el link hace más de 30 días (si vuelve a pedir info, recibe el link de nuevo)
+    lim = (ahora() - datetime.timedelta(days=30)).isoformat()
+    est["dm_link_enviado"] = {k: v for k, v in ya_link.items() if v >= lim}
+    if para_vos:
+        log("%d persona(s) respondieron el mensaje: aviso para contestar a mano" % para_vos)
+        try:
+            from . import github
+            github.avisar_o_sumar("💬 Te respondieron por Instagram — %s" % ahora().strftime("%d/%m"),
+                "**%d persona%s respondi%s el mensaje con el link** y está%s esperando tu respuesta.\n\n"
+                "👉 Entrá a Instagram → Mensajes y contestale%s vos: ya mostraron interés, una charla humana es lo que más convierte.\n\n"
+                "⏰ Instagram deja responder solo dentro de las 24 horas desde su último mensaje.\n\n"
+                "Cuando termines, cerrá este aviso (botón «Close issue»)." % (
+                    para_vos, "s" if para_vos > 1 else "", "eron" if para_vos > 1 else "ó", "n" if para_vos > 1 else "", "s" if para_vos > 1 else ""))
+        except Exception as e:
+            log("No pude mandar el aviso:", e)
 
 
 if __name__ == "__main__":

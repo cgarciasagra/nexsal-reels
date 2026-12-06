@@ -270,8 +270,7 @@ def producir_uno(c, est, hora, programado, forzar=None):
     os.remove(audio)
     ciudad = random.choice(list(c["ciudades"])) if c.get("ciudades") else None
     link = textos.link_para(publico, c, rid, ciudad)
-    caption = textos.armar(publico, c, link, ciudad)
-    caption_fb = textos.caption_facebook(caption, rid)
+    caption, caption_fb = textos.armar_ambos(publico, c, rid, ciudad)
     trial = random.random() < c["trial_reels"]["proporcion"] if c["trial_reels"]["activo"] else False
     if forzar:
         trial = forzar.get("trial", trial)
