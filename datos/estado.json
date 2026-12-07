@@ -363,7 +363,7 @@
   },
   "20261207-063433-C7": {
    "id": "20261207-063433-C7",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "creado": "2026-12-07T06:35:45-03:00",
    "programado": "2026-12-07T21:30:00-03:00",
    "hora": "21:30",
@@ -452,11 +452,12 @@
     ]
    ],
    "issue": 4,
-   "asset": "20261207-063433-C7.mp4"
+   "asset": "20261207-063433-C7.mp4",
+   "aprobado_por_silencio": true
   },
   "20261207-063547-A10": {
    "id": "20261207-063547-A10",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "creado": "2026-12-07T06:36:28-03:00",
    "programado": "2026-12-07T19:30:00-03:00",
    "hora": "19:30",
@@ -539,7 +540,8 @@
     ]
    ],
    "issue": 5,
-   "asset": "20261207-063547-A10.mp4"
+   "asset": "20261207-063547-A10.mp4",
+   "aprobado_por_silencio": true
   }
  },
  "brazos": {
