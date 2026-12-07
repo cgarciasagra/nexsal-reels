@@ -87,19 +87,37 @@
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 24927,
+    "ig_reels_avg_watch_time": 22622,
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 1,
+    "views": 7,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 5,
     "saved": 0,
-    "avg_ms": 11256,
+    "avg_ms": 7200,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 22622,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5,
+   "puntaje": 0.5,
+   "pendiente_acreditar": [
+    "24h"
+   ]
   },
   "20261206-055626-A4": {
    "id": "20261206-055626-A4",
@@ -198,7 +216,29 @@
    "publicado": "2026-12-06T13:16:07-03:00",
    "media_id": "18152769430562735",
    "permalink": "https://www.instagram.com/reel/DgnQsNbuXy1/",
-   "facebook_id": "1863934604648762"
+   "facebook_id": "1863934604648762",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 2,
+    "views": 3,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6554,
+    "reels_skip_rate": 100
+   },
+   "metricas_fb_hoy": {
+    "views": 6,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 31439,
+    "_error": null
+   }
   },
   "20261206-055718-A4-s4-experiencia": {
    "id": "20261206-055718-A4-s4-experiencia",
@@ -297,7 +337,29 @@
    "publicado": "2026-12-06T22:51:22-03:00",
    "media_id": "17872847733658620",
    "permalink": "https://www.instagram.com/reel/DgoSiAyupwr/",
-   "facebook_id": "2342676669914993"
+   "facebook_id": "2342676669914993",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 5,
+    "views": 7,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4437,
+    "reels_skip_rate": 100
+   },
+   "metricas_fb_hoy": {
+    "views": 3,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 5389,
+    "_error": null
+   }
   }
  },
  "brazos": {
