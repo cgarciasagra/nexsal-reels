@@ -635,7 +635,7 @@
   },
   "20261208-061250-V1": {
    "id": "20261208-061250-V1",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-08T06:13:33-03:00",
    "programado": "2026-12-08T19:30:00-03:00",
    "hora": "19:30",
@@ -663,7 +663,7 @@
    "caption_fb": "Ingreso extra con tus horarios 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261208061250\n💬 O comentá SUMATE y te mando el link por Messenger.\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #argentina #asesorcomercial #trabajo #larioja",
    "link": "https://nexsal.com.ar/sumate?src=w-r261208061250",
    "ciudad": "La Rioja",
-   "trial": true,
+   "trial": false,
    "musica": "sidewalk-sway.mp3",
    "brazos": [
     [
@@ -714,7 +714,11 @@
    "par_ab": "20261208-V1",
    "issue": 6,
    "asset": "20261208-061250-V1.mp4",
-   "aprobado_por_silencio": true
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-08T20:27:13-03:00",
+   "media_id": "18039674207912015",
+   "permalink": "https://www.instagram.com/reel/DgtLnhOpwTj/",
+   "facebook_id": "2535789350164454"
   },
   "20261208-061333-V1-s4-cuantoganas": {
    "id": "20261208-061333-V1-s4-cuantoganas",
