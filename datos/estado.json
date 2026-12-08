@@ -632,6 +632,170 @@
     "avg_ms": 0,
     "_error": null
    }
+  },
+  "20261208-061250-V1": {
+   "id": "20261208-061250-V1",
+   "estado": "pendiente",
+   "creado": "2026-12-08T06:13:33-03:00",
+   "programado": "2026-12-08T19:30:00-03:00",
+   "hora": "19:30",
+   "publico": "vendedor",
+   "estructura": "V1",
+   "frases": [
+    "s4-plataforma",
+    "s4-capacita",
+    "s4-creatucuenta"
+   ],
+   "variantes": [
+    0,
+    0,
+    0
+   ],
+   "combinacion": "V1:0,0,0",
+   "duracion": 15.22,
+   "voz": "mujer",
+   "estilo": {
+    "tema": "grafito",
+    "anim": "zoom",
+    "deco": "puntos"
+   },
+   "caption": "Ingreso extra con tus horarios 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n💬 O comentá SUMATE y te mando el link por mensaje.\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #argentina #asesorcomercial #trabajo #larioja",
+   "caption_fb": "Ingreso extra con tus horarios 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261208061250\n💬 O comentá SUMATE y te mando el link por Messenger.\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #argentina #asesorcomercial #trabajo #larioja",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261208061250",
+   "ciudad": "La Rioja",
+   "trial": true,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "V1"
+    ],
+    [
+     "gancho",
+     "s4-plataforma"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "19:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "tema",
+     "grafito"
+    ],
+    [
+     "anim",
+     "zoom"
+    ],
+    [
+     "deco",
+     "puntos"
+    ],
+    [
+     "variante:s4-plataforma",
+     "0"
+    ],
+    [
+     "variante:s4-capacita",
+     "0"
+    ],
+    [
+     "variante:s4-creatucuenta",
+     "0"
+    ]
+   ],
+   "par_ab": "20261208-V1",
+   "issue": 6,
+   "asset": "20261208-061250-V1.mp4"
+  },
+  "20261208-061333-V1-s4-cuantoganas": {
+   "id": "20261208-061333-V1-s4-cuantoganas",
+   "estado": "pendiente",
+   "creado": "2026-12-08T06:14:09-03:00",
+   "programado": "2026-12-08T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "vendedor",
+   "estructura": "V1/s4-cuantoganas",
+   "frases": [
+    "s4-cuantoganas",
+    "s4-capacita",
+    "s4-creatucuenta"
+   ],
+   "variantes": [
+    0,
+    1,
+    0
+   ],
+   "combinacion": "V1/s4-cuantoganas:0,1,0",
+   "duracion": 12.54,
+   "voz": "mujer",
+   "estilo": {
+    "tema": "grafito",
+    "anim": "suave",
+    "deco": "lineas"
+   },
+   "caption": "Ingreso extra con tus horarios 👇\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n💬 O comentá SUMATE y te mando el link por mensaje.\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #ingresoextra #asesorcomercial #empleo #cordoba",
+   "caption_fb": "Ingreso extra con tus horarios 👇\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261208061333\n💬 O comentá SUMATE y te mando el link por Messenger.\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #ingresoextra #asesorcomercial #empleo #cordoba",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261208061333",
+   "ciudad": "Córdoba",
+   "trial": true,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "V1"
+    ],
+    [
+     "gancho",
+     "s4-cuantoganas"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "tema",
+     "grafito"
+    ],
+    [
+     "anim",
+     "suave"
+    ],
+    [
+     "deco",
+     "lineas"
+    ],
+    [
+     "variante:s4-cuantoganas",
+     "0"
+    ],
+    [
+     "variante:s4-capacita",
+     "1"
+    ],
+    [
+     "variante:s4-creatucuenta",
+     "0"
+    ]
+   ],
+   "par_ab": "20261208-V1",
+   "issue": 7,
+   "asset": "20261208-061333-V1-s4-cuantoganas.mp4"
   }
  },
  "brazos": {
@@ -639,12 +803,12 @@
    "12:30": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "19:30": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "21:30": {
     "ok": 0.0,
@@ -656,12 +820,12 @@
    "s4-plataforma": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "s4-cuantoganas": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "as-01": {
     "ok": 0.0,
@@ -713,7 +877,7 @@
    "V1": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 2
    },
    "V2": {
     "ok": 0.0,
@@ -865,12 +1029,12 @@
    "medio": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 3
+    "usos": 4
    },
    "corto": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "largo": {
     "ok": 0.0,
@@ -887,7 +1051,7 @@
    "grafito": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 3
    },
    "noche": {
     "ok": 0.0,
@@ -919,12 +1083,12 @@
    "suave": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "zoom": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 3
+    "usos": 4
    },
    "nitido": {
     "ok": 0.0,
@@ -936,12 +1100,12 @@
    "lineas": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 4
+    "usos": 5
    },
    "puntos": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "anillos": {
     "ok": 0.0,
@@ -991,7 +1155,7 @@
    "vendedor:mujer": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 4
    },
    "cliente:mujer": {
     "ok": 0.0,
@@ -1090,6 +1254,39 @@
    }
   },
   "variante:as-03": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "variante:s4-plataforma": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "variante:s4-capacita": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "variante:s4-creatucuenta": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   }
+  },
+  "variante:s4-cuantoganas": {
    "0": {
     "ok": 0.0,
     "mal": 0.0,
