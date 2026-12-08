@@ -91,13 +91,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 7,
+    "views": 10,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 5,
     "saved": 0,
-    "avg_ms": 7200,
+    "avg_ms": 5723,
     "_error": null
    },
    "metricas_24h": {
@@ -230,15 +230,34 @@
     "reels_skip_rate": 100
    },
    "metricas_fb_hoy": {
-    "views": 6,
+    "views": 9,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 31439,
+    "avg_ms": 21316,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 2,
+    "views": 3,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6554,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5,
+   "puntaje": 0.5,
+   "pendiente_acreditar": [
+    "24h"
+   ],
+   "ab_resuelto": true
   },
   "20261206-055718-A4-s4-experiencia": {
    "id": "20261206-055718-A4-s4-experiencia",
@@ -351,15 +370,34 @@
     "reels_skip_rate": 100
    },
    "metricas_fb_hoy": {
-    "views": 3,
+    "views": 7,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 5389,
+    "avg_ms": 4918,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 5,
+    "views": 7,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4437,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5,
+   "puntaje": 0.5,
+   "pendiente_acreditar": [
+    "24h"
+   ],
+   "ab_resuelto": true
   },
   "20261207-063433-C7": {
    "id": "20261207-063433-C7",
@@ -457,7 +495,29 @@
    "publicado": "2026-12-07T22:50:44-03:00",
    "media_id": "18652631089063030",
    "permalink": "https://www.instagram.com/reel/Dgq3QPsNthC/",
-   "facebook_id": "1191167380249489"
+   "facebook_id": "1191167380249489",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 0,
+    "_error": null
+   }
   },
   "20261207-063547-A10": {
    "id": "20261207-063547-A10",
@@ -549,7 +609,29 @@
    "publicado": "2026-12-07T20:27:30-03:00",
    "media_id": "18062650547562737",
    "permalink": "https://www.instagram.com/reel/Dgqm3AqgWUP/",
-   "facebook_id": "1678290420699503"
+   "facebook_id": "1678290420699503",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 14441,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 0,
+    "_error": null
+   }
   }
  },
  "brazos": {
@@ -1021,5 +1103,15 @@
  "comentarios_respondidos": [],
  "avisos": [],
  "mensajes_respondidos": [],
- "dm_link_enviado": {}
+ "dm_link_enviado": {},
+ "ab_historial": [
+  {
+   "par": "20261206-A4",
+   "a": "as-04",
+   "pa": 0.5,
+   "b": "s4-experiencia",
+   "pb": 0.5,
+   "gana": "empate"
+  }
+ ]
 }
