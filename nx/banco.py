@@ -82,7 +82,9 @@ BANCO = {
  ]),
  "as-08": dict(texto="*¡Sumate!*", rol="cierre", publico="vendedor", variantes=[dict(tipo="cta", big="Sumate como<br><em>asesor de salud</em>")]),
  "as-09": dict(texto="Sumate hoy: | *el link está en la descripción.*", rol="cierre", publico="vendedor", variantes=[dict(tipo="cta")]),
- "as-10": dict(texto="Comentá *SUMATE* | y te mando el link.", rol="cierre", publico="vendedor", variantes=[dict(tipo="cta")]),
+ # as-10, em-08 y cl-11 ya no se usan en ninguna receta: pedir "comentá X" o "mandale este video a…" es lo que Meta llama
+# pedido de interacción ("engagement bait") y le baja el alcance a toda la página.
+"as-10": dict(texto="Comentá *SUMATE* | y te mando el link.", rol="cierre", publico="vendedor", variantes=[dict(tipo="cta")]),
 
  # ===========================================================================
  # LOS TRES PILARES · sirven para asesores y embajadores (BLOQUE 3)
@@ -193,41 +195,41 @@ ESTRUCTURAS = {
  # Asesores · con las voces nuevas
  "A1": ["as-01", "pi-01", "as-08"],                          # Sumate como asesor · 3 pilares · ¡Sumate!
  "A2": ["as-02", "as-05", "pi-01", "as-09"],                 # Te formamos gratis · te registrás… · pilares
- "A3": ["as-03", "as-06", "pi-02", "as-10"],
+ "A3": ["as-03", "as-06", "pi-02", "as-09"],
  "A4": ["as-04", "as-05", "pi-03", "pi-04", "as-08"],
- "A5": ["as-01", "as-05", "pi-03", "pi-04", "pi-05", "as-10"],
+ "A5": ["as-01", "as-05", "pi-03", "pi-04", "pi-05", "as-09"],
  "A6": ["s4-experiencia", "as-05", "pi-01", "as-08"],
  "A7": ["as-02", "as-07", "pi-02", "as-09"],
- "A8": ["s4-plataforma", "as-01", "pi-01", "as-10"],
+ "A8": ["s4-plataforma", "as-01", "pi-01", "as-09"],
  "A9": ["as-04", "as-06", "pi-01", "as-09"],
  "A10": ["as-03", "as-05", "pi-02", "as-08"],
- "A11": ["as-01", "as-07", "pi-05", "as-10"],
+ "A11": ["as-01", "as-07", "pi-05", "as-09"],
  "A12": ["as-02", "as-06", "as-05", "pi-02", "as-08"],
  # Cortos (8 a 12 s): gancho + pilares + cierre. El sistema compara cortos contra largos.
  "A13": ["as-01", "pi-01", "as-08"],
- "A14": ["as-04", "pi-02", "as-10"],
+ "A14": ["as-04", "pi-02", "as-09"],
  "A15": ["as-02", "as-05", "as-08"],
  # Embajadores
- "E1": ["em-01", "em-06", "em-03", "pi-01", "em-08"],        # asados · tiempo libre · premiamos tu influencia · pilares · comentá
+ "E1": ["em-01", "em-06", "em-03", "pi-01", "em-07"],        # asados · tiempo libre · premiamos tu influencia · pilares · el link está en la descripción
  "E2": ["em-02", "em-06", "em-03", "em-05", "em-07"],
- "E3": ["em-01", "em-06", "em-04", "em-05", "em-08"],
+ "E3": ["em-01", "em-06", "em-04", "em-05", "em-07"],
  "E4": ["em-02", "em-06", "em-05", "pi-01", "em-07"],
  "E5": ["em-01", "em-06", "em-05", "pi-02", "em-07"],
- "E6": ["em-02", "em-06", "em-04", "pi-01", "em-08"],
- "E7": ["em-01", "em-06", "em-03", "pi-02", "em-08"],
+ "E6": ["em-02", "em-06", "em-04", "pi-01", "em-07"],
+ "E7": ["em-01", "em-06", "em-03", "pi-02", "em-07"],
  # cortos
- "E8": ["em-01", "em-06", "em-08"],
+ "E8": ["em-01", "em-06", "em-07"],
  "E9": ["em-02", "em-06", "em-07"],
  # Clientes · venta directa (siempre cierran con "mandá PREPAGA y te pasamos el enlace": la persona cotiza sola)
  "C1": ["cl-01", "cl-05", "cl-06", "cl-09"],                 # cansado de la obra social · aportes · beneficios · mandá PREPAGA
  "C2": ["cl-02", "cl-06", "cl-08", "cl-09"],                 # te cobra caro
  "C3": ["cl-03", "cl-05", "cl-06", "cl-09"],                 # no te cubre nada · cambiala
  "C4": ["cl-04", "cl-12", "cl-05", "cl-07", "cl-09"],
- "C5": ["cl-01", "cl-07", "cl-08", "cl-11"],
+ "C5": ["cl-01", "cl-07", "cl-08", "cl-09"],
  "C6": ["cl-02", "cl-05", "cl-07", "cl-09"],
  "C7": ["cl-04", "cl-05", "cl-06", "cl-08", "cl-09"],
  "C8": ["cl-03", "cl-12", "cl-05", "cl-07", "cl-09"],
- "C9": ["cl-02", "cl-12", "cl-06", "cl-11"],
+ "C9": ["cl-02", "cl-12", "cl-06", "cl-09"],
  "C10": ["cl-01", "cl-06", "cl-09"],
  "C11": ["cl-03", "cl-05", "cl-09"],
  "C12": ["cl-02", "cl-07", "cl-09"],

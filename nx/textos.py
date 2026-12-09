@@ -70,11 +70,11 @@ def armar(publico, cfg, link, ciudad=None, red="ig", _eleccion=None):
     tags = list(tags)
     if red == "fb":
         llamado = LLAMADO[publico].format(link=link)
-        lineas = [ap, "", cu, "", llamado, "💬 O comentá %s y te mando el link por Messenger." % palabra]
+        lineas = [ap, "", cu, "", llamado]   # sin "comentá X": Meta lo toma como pedido de interacción y baja el alcance
     else:
         web = cfg.get("web_corta_" + publico) or link.replace("https://", "").split("?")[0]
         llamado = LLAMADO[publico].format(link=web)
-        lineas = [ap, "", cu, "", llamado, "💬 O comentá %s y te mando el link por mensaje." % palabra, "🔗 El link está en nuestro perfil 👆"]
+        lineas = [ap, "", cu, "", llamado, "🔗 El link está en nuestro perfil 👆"]   # sin "comentá X" (pedido de interacción)
     if cfg.get("aclaracion_" + publico):
         lineas += ["", cfg["aclaracion_" + publico]]
     if ciudad:
