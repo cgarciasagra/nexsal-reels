@@ -1212,7 +1212,7 @@
   },
   "20261210-070958-A12": {
    "id": "20261210-070958-A12",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-10T07:10:58-03:00",
    "programado": "2026-12-10T19:30:00-03:00",
    "hora": "19:30",
@@ -1244,7 +1244,7 @@
    "caption_fb": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261210070958\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #trabajo #asesorcomercial #argentina #santiagodelestero",
    "link": "https://nexsal.com.ar/sumate?src=w-r261210070958",
    "ciudad": "Santiago del Estero",
-   "trial": true,
+   "trial": false,
    "musica": "slick.mp3",
    "brazos": [
     [
@@ -1303,7 +1303,11 @@
    "par_ab": "20261210-A12",
    "issue": 10,
    "asset": "20261210-070958-A12.mp4",
-   "aprobado_por_silencio": true
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-10T20:45:17-03:00",
+   "media_id": "18000079626053250",
+   "permalink": "https://www.instagram.com/reel/DgyXR7goWwC/",
+   "facebook_id": "2322992948624622"
   },
   "20261210-071058-A12-as-03": {
    "id": "20261210-071058-A12-as-03",
