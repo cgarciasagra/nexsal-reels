@@ -1209,6 +1209,194 @@
     "avg_ms": 1632,
     "_error": null
    }
+  },
+  "20261210-070958-A12": {
+   "id": "20261210-070958-A12",
+   "estado": "pendiente",
+   "creado": "2026-12-10T07:10:58-03:00",
+   "programado": "2026-12-10T19:30:00-03:00",
+   "hora": "19:30",
+   "publico": "vendedor",
+   "estructura": "A12",
+   "frases": [
+    "as-02",
+    "as-06",
+    "as-05",
+    "pi-02",
+    "as-08"
+   ],
+   "variantes": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "combinacion": "A12:0,1,1,0,0",
+   "duracion": 17.51,
+   "voz": "mujer",
+   "estilo": {
+    "tema": "noche",
+    "anim": "nitido",
+    "deco": "rejilla"
+   },
+   "caption": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #trabajo #asesorcomercial #argentina #santiagodelestero",
+   "caption_fb": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261210070958\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #trabajo #asesorcomercial #argentina #santiagodelestero",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261210070958",
+   "ciudad": "Santiago del Estero",
+   "trial": true,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "A12"
+    ],
+    [
+     "gancho",
+     "as-02"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "19:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "tema",
+     "noche"
+    ],
+    [
+     "anim",
+     "nitido"
+    ],
+    [
+     "deco",
+     "rejilla"
+    ],
+    [
+     "variante:as-02",
+     "0"
+    ],
+    [
+     "variante:as-06",
+     "1"
+    ],
+    [
+     "variante:as-05",
+     "1"
+    ],
+    [
+     "variante:pi-02",
+     "0"
+    ],
+    [
+     "variante:as-08",
+     "0"
+    ]
+   ],
+   "par_ab": "20261210-A12",
+   "issue": 10,
+   "asset": "20261210-070958-A12.mp4"
+  },
+  "20261210-071058-A12-as-03": {
+   "id": "20261210-071058-A12-as-03",
+   "estado": "pendiente",
+   "creado": "2026-12-10T07:11:53-03:00",
+   "programado": "2026-12-10T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "vendedor",
+   "estructura": "A12/as-03",
+   "frases": [
+    "as-03",
+    "as-06",
+    "as-05",
+    "pi-02",
+    "as-08"
+   ],
+   "variantes": [
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "combinacion": "A12/as-03:0,1,0,1,0",
+   "duracion": 18.19,
+   "voz": "mujer",
+   "estilo": {
+    "tema": "noche",
+    "anim": "zoom",
+    "deco": "puntos"
+   },
+   "caption": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#ingresoextra #trabajo #busquedalaboral #argentina #laplata",
+   "caption_fb": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261210071058\n\nActividad independiente, por comisión · Mayores de 18\n\n#ingresoextra #trabajo #busquedalaboral #argentina #laplata",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261210071058",
+   "ciudad": "La Plata",
+   "trial": true,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "A12"
+    ],
+    [
+     "gancho",
+     "as-03"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "tema",
+     "noche"
+    ],
+    [
+     "anim",
+     "zoom"
+    ],
+    [
+     "deco",
+     "puntos"
+    ],
+    [
+     "variante:as-03",
+     "0"
+    ],
+    [
+     "variante:as-06",
+     "1"
+    ],
+    [
+     "variante:as-05",
+     "0"
+    ],
+    [
+     "variante:pi-02",
+     "1"
+    ],
+    [
+     "variante:as-08",
+     "0"
+    ]
+   ],
+   "par_ab": "20261210-A12",
+   "issue": 11,
+   "asset": "20261210-071058-A12-as-03.mp4"
   }
  },
  "brazos": {
@@ -1216,12 +1404,12 @@
    "12:30": {
     "ok": 0.37,
     "mal": 0.43,
-    "usos": 3
+    "usos": 4
    },
    "19:30": {
     "ok": 0.37139999999999995,
     "mal": 0.4286,
-    "usos": 2
+    "usos": 3
    },
    "21:30": {
     "ok": 0.5928,
@@ -1248,12 +1436,12 @@
    "as-02": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "as-03": {
     "ok": 0.2095,
     "mal": 0.1905,
-    "usos": 1
+    "usos": 2
    },
    "as-04": {
     "ok": 0.1928,
@@ -1360,7 +1548,7 @@
    "A12": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 2
    },
    "A13": {
     "ok": 0.0,
@@ -1442,7 +1630,7 @@
    "medio": {
     "ok": 0.7569999999999999,
     "mal": 0.843,
-    "usos": 5
+    "usos": 7
    },
    "corto": {
     "ok": 0.4058,
@@ -1469,7 +1657,7 @@
    "noche": {
     "ok": 0.0964,
     "mal": 0.1036,
-    "usos": 1
+    "usos": 3
    },
    "petroleo": {
     "ok": 0.1048,
@@ -1501,12 +1689,12 @@
    "zoom": {
     "ok": 0.3679,
     "mal": 0.43210000000000004,
-    "usos": 5
+    "usos": 6
    },
    "nitido": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "deco": {
@@ -1518,7 +1706,7 @@
    "puntos": {
     "ok": 0.1774,
     "mal": 0.2226,
-    "usos": 3
+    "usos": 4
    },
    "anillos": {
     "ok": 0.0,
@@ -1528,7 +1716,7 @@
    "rejilla": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "variante:as-01": {
@@ -1549,7 +1737,7 @@
    "0": {
     "ok": 0.4119,
     "mal": 0.3881,
-    "usos": 4
+    "usos": 6
    }
   },
   "variante:pi-03": {
@@ -1568,7 +1756,7 @@
    "vendedor:mujer": {
     "ok": 0.7246999999999999,
     "mal": 0.8753,
-    "usos": 4
+    "usos": 6
    },
    "cliente:mujer": {
     "ok": 0.1714,
@@ -1597,12 +1785,12 @@
    "1": {
     "ok": 0.1928,
     "mal": 0.2072,
-    "usos": 2
+    "usos": 3
    },
    "0": {
     "ok": 0.1048,
     "mal": 0.0952,
-    "usos": 1
+    "usos": 2
    }
   },
   "variante:pi-04": {
@@ -1658,19 +1846,19 @@
    "0": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "1": {
     "ok": 0.1048,
     "mal": 0.0952,
-    "usos": 1
+    "usos": 2
    }
   },
   "variante:as-03": {
    "0": {
     "ok": 0.1048,
     "mal": 0.0952,
-    "usos": 1
+    "usos": 2
    }
   },
   "variante:s4-plataforma": {
@@ -1736,7 +1924,7 @@
    "0": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "1": {
     "ok": 0.0,
@@ -1756,6 +1944,18 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   }
+  },
+  "variante:as-06": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
    }
   }
  },
