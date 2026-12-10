@@ -1006,7 +1006,7 @@
   },
   "20261209-065946-A7": {
    "id": "20261209-065946-A7",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-09T07:00:30-03:00",
    "programado": "2026-12-09T21:30:00-03:00",
    "hora": "21:30",
@@ -1036,7 +1036,7 @@
    "caption_fb": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261209065946\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #argentina #busquedalaboral #empleo #chaco",
    "link": "https://nexsal.com.ar/sumate?src=w-r261209065946",
    "ciudad": "Chaco",
-   "trial": true,
+   "trial": false,
    "musica": "slick.mp3",
    "brazos": [
     [
@@ -1090,7 +1090,11 @@
    ],
    "issue": 9,
    "asset": "20261209-065946-A7.mp4",
-   "aprobado_por_silencio": true
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-09T23:18:19-03:00",
+   "media_id": "18085016957454531",
+   "permalink": "https://www.instagram.com/reel/DgwEANwubaL/",
+   "facebook_id": "1855129029064590"
   }
  },
  "brazos": {
