@@ -1212,7 +1212,7 @@
   },
   "20261210-070958-A12": {
    "id": "20261210-070958-A12",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "creado": "2026-12-10T07:10:58-03:00",
    "programado": "2026-12-10T19:30:00-03:00",
    "hora": "19:30",
@@ -1302,11 +1302,12 @@
    ],
    "par_ab": "20261210-A12",
    "issue": 10,
-   "asset": "20261210-070958-A12.mp4"
+   "asset": "20261210-070958-A12.mp4",
+   "aprobado_por_silencio": true
   },
   "20261210-071058-A12-as-03": {
    "id": "20261210-071058-A12-as-03",
-   "estado": "pendiente",
+   "estado": "publicado",
    "creado": "2026-12-10T07:11:53-03:00",
    "programado": "2026-12-10T12:30:00-03:00",
    "hora": "12:30",
@@ -1338,7 +1339,7 @@
    "caption_fb": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261210071058\n\nActividad independiente, por comisión · Mayores de 18\n\n#ingresoextra #trabajo #busquedalaboral #argentina #laplata",
    "link": "https://nexsal.com.ar/sumate?src=w-r261210071058",
    "ciudad": "La Plata",
-   "trial": true,
+   "trial": false,
    "musica": "slick.mp3",
    "brazos": [
     [
@@ -1396,7 +1397,12 @@
    ],
    "par_ab": "20261210-A12",
    "issue": 11,
-   "asset": "20261210-071058-A12-as-03.mp4"
+   "asset": "20261210-071058-A12-as-03.mp4",
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-10T12:16:25-03:00",
+   "media_id": "18131085358861341",
+   "permalink": "https://www.instagram.com/reel/DgxdCxOKVVJ/",
+   "facebook_id": "2402324197195085"
   }
  },
  "brazos": {
