@@ -91,13 +91,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 10,
+    "views": 12,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 5,
     "saved": 0,
-    "avg_ms": 5723,
+    "avg_ms": 4953,
     "_error": null
    },
    "metricas_24h": {
@@ -270,12 +270,28 @@
     "conversiones": 0
    },
    "puntaje_24h": 0.4821,
-   "puntaje": 0.4821,
-   "pendiente_acreditar": [],
+   "puntaje": 0.5,
+   "pendiente_acreditar": [
+    "72h"
+   ],
    "ab_resuelto": true,
    "acreditado": [
     "24h"
-   ]
+   ],
+   "metricas_72h": {
+    "reach": 2,
+    "views": 3,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6554,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5
   },
   "20261206-055718-A4-s4-experiencia": {
    "id": "20261206-055718-A4-s4-experiencia",
@@ -411,12 +427,28 @@
     "conversiones": 0
    },
    "puntaje_24h": 0.4821,
-   "puntaje": 0.4821,
-   "pendiente_acreditar": [],
+   "puntaje": 0.5,
+   "pendiente_acreditar": [
+    "72h"
+   ],
    "ab_resuelto": true,
    "acreditado": [
     "24h"
-   ]
+   ],
+   "metricas_72h": {
+    "reach": 5,
+    "views": 7,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4437,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5
   },
   "20261207-063433-C7": {
    "id": "20261207-063433-C7",
@@ -528,13 +560,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 3,
+    "views": 4,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 9443,
+    "avg_ms": 7536,
     "_error": null
    },
    "metricas_24h": {
@@ -776,26 +808,45 @@
    "facebook_id": "2535789350164454",
    "conversiones": 0,
    "metricas_hoy": {
-    "reach": 0,
-    "views": 0,
+    "reach": 1,
+    "views": 1,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "reels_skip_rate": 0
+    "ig_reels_avg_watch_time": 502,
+    "reels_skip_rate": 100
    },
    "metricas_fb_hoy": {
-    "views": 3,
+    "views": 6,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 8770,
+    "avg_ms": 6188,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 1,
+    "views": 1,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 502,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.4048,
+   "puntaje": 0.4048,
+   "acreditado": [
+    "24h"
+   ],
+   "ab_resuelto": true
   },
   "20261208-061333-V1-s4-cuantoganas": {
    "id": "20261208-061333-V1-s4-cuantoganas",
@@ -896,15 +947,34 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 1,
+    "views": 4,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 6132,
+    "avg_ms": 2802,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.4429,
+   "puntaje": 0.4429,
+   "acreditado": [
+    "24h"
+   ],
+   "ab_resuelto": true
   },
   "20261209-065828-C8": {
    "id": "20261209-065828-C8",
@@ -1002,7 +1072,29 @@
    "publicado": "2026-12-09T12:13:08-03:00",
    "media_id": "17914911318595084",
    "permalink": "https://www.instagram.com/reel/Dgu33zgtubn/",
-   "facebook_id": "1612005990611252"
+   "facebook_id": "1612005990611252",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8554,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 8,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 2199,
+    "_error": null
+   }
   },
   "20261209-065946-A7": {
    "id": "20261209-065946-A7",
@@ -1094,19 +1186,41 @@
    "publicado": "2026-12-09T23:18:19-03:00",
    "media_id": "18085016957454531",
    "permalink": "https://www.instagram.com/reel/DgwEANwubaL/",
-   "facebook_id": "1855129029064590"
+   "facebook_id": "1855129029064590",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 242,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 1632,
+    "_error": null
+   }
   }
  },
  "brazos": {
   "hora": {
    "12:30": {
-    "ok": 0.1928,
-    "mal": 0.2072,
+    "ok": 0.37,
+    "mal": 0.43,
     "usos": 3
    },
    "19:30": {
-    "ok": 0.2095,
-    "mal": 0.1905,
+    "ok": 0.37139999999999995,
+    "mal": 0.4286,
     "usos": 2
    },
    "21:30": {
@@ -1117,13 +1231,13 @@
   },
   "gancho": {
    "s4-plataforma": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1619,
+    "mal": 1.2381,
     "usos": 1
    },
    "s4-cuantoganas": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 1.1772,
+    "mal": 0.2228,
     "usos": 1
    },
    "as-01": {
@@ -1174,8 +1288,8 @@
   },
   "estructura": {
    "V1": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.33909999999999996,
+    "mal": 0.4609,
     "usos": 2
    },
    "V2": {
@@ -1326,13 +1440,13 @@
   },
   "duracion": {
    "medio": {
-    "ok": 0.5951,
-    "mal": 0.6049,
+    "ok": 0.7569999999999999,
+    "mal": 0.843,
     "usos": 5
    },
    "corto": {
-    "ok": 0.2286,
-    "mal": 0.1714,
+    "ok": 0.4058,
+    "mal": 0.3942,
     "usos": 2
    },
    "largo": {
@@ -1348,8 +1462,8 @@
     "usos": 1
    },
    "grafito": {
-    "ok": 0.0964,
-    "mal": 0.1036,
+    "ok": 0.266,
+    "mal": 0.33399999999999996,
     "usos": 5
    },
    "noche": {
@@ -1380,13 +1494,13 @@
     "usos": 3
    },
    "suave": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.0886,
+    "mal": 0.1114,
     "usos": 1
    },
    "zoom": {
-    "ok": 0.2869,
-    "mal": 0.31310000000000004,
+    "ok": 0.3679,
+    "mal": 0.43210000000000004,
     "usos": 5
    },
    "nitido": {
@@ -1397,13 +1511,13 @@
   },
   "deco": {
    "lineas": {
-    "ok": 0.4012,
-    "mal": 0.39880000000000004,
+    "ok": 0.4898,
+    "mal": 0.5102,
     "usos": 5
    },
    "puntos": {
-    "ok": 0.0964,
-    "mal": 0.1036,
+    "ok": 0.1774,
+    "mal": 0.2226,
     "usos": 3
    },
    "anillos": {
@@ -1452,8 +1566,8 @@
   },
   "voz": {
    "vendedor:mujer": {
-    "ok": 0.3856,
-    "mal": 0.4144,
+    "ok": 0.7246999999999999,
+    "mal": 0.8753,
     "usos": 4
    },
    "cliente:mujer": {
@@ -1561,34 +1675,34 @@
   },
   "variante:s4-plataforma": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.081,
+    "mal": 0.119,
     "usos": 1
    }
   },
   "variante:s4-capacita": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.081,
+    "mal": 0.119,
     "usos": 1
    },
    "1": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.0886,
+    "mal": 0.1114,
     "usos": 1
    }
   },
   "variante:s4-creatucuenta": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1696,
+    "mal": 0.2304,
     "usos": 2
    }
   },
   "variante:s4-cuantoganas": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.0886,
+    "mal": 0.1114,
     "usos": 1
    }
   },
@@ -1660,6 +1774,14 @@
    "b": "s4-experiencia",
    "pb": 0.5,
    "gana": "empate"
+  },
+  {
+   "par": "20261208-V1",
+   "a": "s4-plataforma",
+   "pa": 0.4048,
+   "b": "s4-cuantoganas",
+   "pb": 0.4524,
+   "gana": "s4-cuantoganas"
   }
  ]
 }
