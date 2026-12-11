@@ -91,13 +91,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 12,
+    "views": 13,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 5,
     "saved": 0,
-    "avg_ms": 4953,
+    "avg_ms": 4662,
     "_error": null
    },
    "metricas_24h": {
@@ -115,9 +115,7 @@
    },
    "puntaje_24h": 0.5714,
    "puntaje": 0.5714,
-   "pendiente_acreditar": [
-    "72h"
-   ],
+   "pendiente_acreditar": [],
    "metricas_72h": {
     "reach": 0,
     "views": 0,
@@ -131,9 +129,10 @@
     "comentarios_clave": 0,
     "conversiones": 0
    },
-   "puntaje_72h": 0.5,
+   "puntaje_72h": 0.5714,
    "acreditado": [
-    "24h"
+    "24h",
+    "72h"
    ]
   },
   "20261206-055626-A4": {
@@ -270,13 +269,12 @@
     "conversiones": 0
    },
    "puntaje_24h": 0.4821,
-   "puntaje": 0.5,
-   "pendiente_acreditar": [
-    "72h"
-   ],
+   "puntaje": 0.4821,
+   "pendiente_acreditar": [],
    "ab_resuelto": true,
    "acreditado": [
-    "24h"
+    "24h",
+    "72h"
    ],
    "metricas_72h": {
     "reach": 2,
@@ -291,7 +289,7 @@
     "comentarios_clave": 0,
     "conversiones": 0
    },
-   "puntaje_72h": 0.5
+   "puntaje_72h": 0.4821
   },
   "20261206-055718-A4-s4-experiencia": {
    "id": "20261206-055718-A4-s4-experiencia",
@@ -427,13 +425,12 @@
     "conversiones": 0
    },
    "puntaje_24h": 0.4821,
-   "puntaje": 0.5,
-   "pendiente_acreditar": [
-    "72h"
-   ],
+   "puntaje": 0.4821,
+   "pendiente_acreditar": [],
    "ab_resuelto": true,
    "acreditado": [
-    "24h"
+    "24h",
+    "72h"
    ],
    "metricas_72h": {
     "reach": 5,
@@ -448,7 +445,7 @@
     "comentarios_clave": 0,
     "conversiones": 0
    },
-   "puntaje_72h": 0.5
+   "puntaje_72h": 0.4821
   },
   "20261207-063433-C7": {
    "id": "20261207-063433-C7",
@@ -585,8 +582,23 @@
    "puntaje_24h": 0.4286,
    "puntaje": 0.4286,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.4286
   },
   "20261207-063547-A10": {
    "id": "20261207-063547-A10",
@@ -717,8 +729,23 @@
    "puntaje_24h": 0.5238,
    "puntaje": 0.5238,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 14441,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5238
   },
   "20261208-061250-V1": {
    "id": "20261208-061250-V1",
@@ -1086,15 +1113,33 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 8,
+    "views": 9,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2199,
+    "avg_ms": 2258,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8554,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5204,
+   "puntaje": 0.5204,
+   "acreditado": [
+    "24h"
+   ]
   },
   "20261209-065946-A7": {
    "id": "20261209-065946-A7",
@@ -1189,7 +1234,7 @@
    "facebook_id": "1855129029064590",
    "conversiones": 0,
    "metricas_hoy": {
-    "reach": 0,
+    "reach": 1,
     "views": 0,
     "saved": 0,
     "shares": 0,
@@ -1200,15 +1245,33 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 242,
+    "views": 245,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 1632,
+    "avg_ms": 1691,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 1,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.4554,
+   "puntaje": 0.4554,
+   "acreditado": [
+    "24h"
+   ]
   },
   "20261210-070958-A12": {
    "id": "20261210-070958-A12",
@@ -1307,7 +1370,29 @@
    "publicado": "2026-12-10T20:45:17-03:00",
    "media_id": "18000079626053250",
    "permalink": "https://www.instagram.com/reel/DgyXR7goWwC/",
-   "facebook_id": "2322992948624622"
+   "facebook_id": "2322992948624622",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5073,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 11,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 1842,
+    "_error": null
+   }
   },
   "20261210-071058-A12-as-03": {
    "id": "20261210-071058-A12-as-03",
@@ -1406,24 +1491,46 @@
    "publicado": "2026-12-10T12:16:25-03:00",
    "media_id": "18131085358861341",
    "permalink": "https://www.instagram.com/reel/DgxdCxOKVVJ/",
-   "facebook_id": "2402324197195085"
+   "facebook_id": "2402324197195085",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1058,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 43,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 2315,
+    "_error": null
+   }
   }
  },
  "brazos": {
   "hora": {
    "12:30": {
-    "ok": 0.37,
-    "mal": 0.43,
+    "ok": 0.8675,
+    "mal": 0.9325,
     "usos": 4
    },
    "19:30": {
-    "ok": 0.37139999999999995,
-    "mal": 0.4286,
+    "ok": 0.6857,
+    "mal": 0.7142999999999999,
     "usos": 3
    },
    "21:30": {
-    "ok": 0.5928,
-    "mal": 0.6072,
+    "ok": 1.6643,
+    "mal": 1.7356999999999998,
     "usos": 4
    }
   },
@@ -1439,28 +1546,28 @@
     "usos": 1
    },
    "as-01": {
-    "ok": 0.2286,
-    "mal": 0.1714,
+    "ok": 0.5714,
+    "mal": 0.4286,
     "usos": 1
    },
    "as-02": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1822,
+    "mal": 0.2178,
     "usos": 2
    },
    "as-03": {
-    "ok": 0.2095,
-    "mal": 0.1905,
+    "ok": 0.5238,
+    "mal": 0.4762,
     "usos": 2
    },
    "as-04": {
-    "ok": 0.1928,
-    "mal": 0.2072,
+    "ok": 0.4821,
+    "mal": 0.5179,
     "usos": 1
    },
    "s4-experiencia": {
-    "ok": 0.1928,
-    "mal": 0.2072,
+    "ok": 0.4821,
+    "mal": 0.5179,
     "usos": 1
    },
    "cl-01": {
@@ -1474,13 +1581,13 @@
     "usos": 0
    },
    "cl-03": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2082,
+    "mal": 0.1918,
     "usos": 1
    },
    "cl-04": {
-    "ok": 0.1714,
-    "mal": 0.2286,
+    "ok": 0.4286,
+    "mal": 0.5714,
     "usos": 1
    }
   },
@@ -1501,8 +1608,8 @@
     "usos": 0
    },
    "A1": {
-    "ok": 0.2286,
-    "mal": 0.1714,
+    "ok": 0.5714,
+    "mal": 0.4286,
     "usos": 1
    },
    "A2": {
@@ -1516,8 +1623,8 @@
     "usos": 0
    },
    "A4": {
-    "ok": 0.3856,
-    "mal": 0.4144,
+    "ok": 0.9642000000000001,
+    "mal": 1.0358,
     "usos": 2
    },
    "A5": {
@@ -1531,8 +1638,8 @@
     "usos": 0
    },
    "A7": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1822,
+    "mal": 0.2178,
     "usos": 1
    },
    "A8": {
@@ -1546,8 +1653,8 @@
     "usos": 0
    },
    "A10": {
-    "ok": 0.2095,
-    "mal": 0.1905,
+    "ok": 0.5238,
+    "mal": 0.4762,
     "usos": 1
    },
    "A11": {
@@ -1606,13 +1713,13 @@
     "usos": 0
    },
    "C7": {
-    "ok": 0.1714,
-    "mal": 0.2286,
+    "ok": 0.4286,
+    "mal": 0.5714,
     "usos": 1
    },
    "C8": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2082,
+    "mal": 0.1918,
     "usos": 1
    },
    "C9": {
@@ -1638,40 +1745,40 @@
   },
   "duracion": {
    "medio": {
-    "ok": 0.7569999999999999,
-    "mal": 0.843,
+    "ok": 1.8320999999999996,
+    "mal": 1.9679,
     "usos": 7
    },
    "corto": {
-    "ok": 0.4058,
-    "mal": 0.3942,
+    "ok": 0.7485999999999999,
+    "mal": 0.6514,
     "usos": 2
    },
    "largo": {
-    "ok": 0.1714,
-    "mal": 0.2286,
+    "ok": 0.6368,
+    "mal": 0.7632,
     "usos": 2
    }
   },
   "tema": {
    "bosque": {
-    "ok": 0.1143,
-    "mal": 0.0857,
+    "ok": 0.2857,
+    "mal": 0.2143,
     "usos": 1
    },
    "grafito": {
-    "ok": 0.266,
-    "mal": 0.33399999999999996,
+    "ok": 0.6058,
+    "mal": 0.6941999999999999,
     "usos": 5
    },
    "noche": {
-    "ok": 0.0964,
-    "mal": 0.1036,
+    "ok": 0.241,
+    "mal": 0.259,
     "usos": 3
    },
    "petroleo": {
-    "ok": 0.1048,
-    "mal": 0.0952,
+    "ok": 0.2619,
+    "mal": 0.2381,
     "usos": 1
    },
    "violeta": {
@@ -1680,15 +1787,15 @@
     "usos": 0
    },
    "oceano": {
-    "ok": 0.0857,
-    "mal": 0.1143,
+    "ok": 0.2143,
+    "mal": 0.2857,
     "usos": 1
    }
   },
   "anim": {
    "deslizar": {
-    "ok": 0.2107,
-    "mal": 0.1893,
+    "ok": 0.6308,
+    "mal": 0.5692,
     "usos": 3
    },
    "suave": {
@@ -1697,8 +1804,8 @@
     "usos": 1
    },
    "zoom": {
-    "ok": 0.3679,
-    "mal": 0.43210000000000004,
+    "ok": 0.8893,
+    "mal": 1.0107000000000002,
     "usos": 6
    },
    "nitido": {
@@ -1709,18 +1816,18 @@
   },
   "deco": {
    "lineas": {
-    "ok": 0.4898,
-    "mal": 0.5102,
+    "ok": 1.0915000000000001,
+    "mal": 1.1085,
     "usos": 5
    },
    "puntos": {
-    "ok": 0.1774,
-    "mal": 0.2226,
+    "ok": 0.4131,
+    "mal": 0.4869,
     "usos": 4
    },
    "anillos": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1041,
+    "mal": 0.0959,
     "usos": 1
    },
    "rejilla": {
@@ -1731,143 +1838,143 @@
   },
   "variante:as-01": {
    "1": {
-    "ok": 0.1143,
-    "mal": 0.0857,
+    "ok": 0.2857,
+    "mal": 0.2143,
     "usos": 1
    }
   },
   "variante:pi-01": {
    "0": {
-    "ok": 0.1143,
-    "mal": 0.0857,
+    "ok": 0.2857,
+    "mal": 0.2143,
     "usos": 1
    }
   },
   "variante:as-08": {
    "0": {
-    "ok": 0.4119,
-    "mal": 0.3881,
+    "ok": 1.0296,
+    "mal": 0.9703999999999999,
     "usos": 6
    }
   },
   "variante:pi-03": {
    "0": {
-    "ok": 0.0964,
-    "mal": 0.1036,
+    "ok": 0.241,
+    "mal": 0.259,
     "usos": 1
    },
    "1": {
-    "ok": 0.0964,
-    "mal": 0.1036,
+    "ok": 0.241,
+    "mal": 0.259,
     "usos": 1
    }
   },
   "voz": {
    "vendedor:mujer": {
-    "ok": 0.7246999999999999,
-    "mal": 0.8753,
+    "ok": 1.3032999999999997,
+    "mal": 1.4967,
     "usos": 6
    },
    "cliente:mujer": {
-    "ok": 0.1714,
-    "mal": 0.2286,
+    "ok": 0.4286,
+    "mal": 0.5714,
     "usos": 1
    },
    "cliente:hombre": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2082,
+    "mal": 0.1918,
     "usos": 1
    },
    "vendedor:hombre": {
-    "ok": 0.2095,
-    "mal": 0.1905,
+    "ok": 0.7060000000000001,
+    "mal": 0.694,
     "usos": 2
    }
   },
   "variante:as-04": {
    "0": {
-    "ok": 0.0964,
-    "mal": 0.1036,
+    "ok": 0.241,
+    "mal": 0.259,
     "usos": 1
    }
   },
   "variante:as-05": {
    "1": {
-    "ok": 0.1928,
-    "mal": 0.2072,
+    "ok": 0.48200000000000004,
+    "mal": 0.518,
     "usos": 3
    },
    "0": {
-    "ok": 0.1048,
-    "mal": 0.0952,
+    "ok": 0.2619,
+    "mal": 0.2381,
     "usos": 2
    }
   },
   "variante:pi-04": {
    "1": {
-    "ok": 0.1928,
-    "mal": 0.2072,
+    "ok": 0.48200000000000004,
+    "mal": 0.518,
     "usos": 2
    }
   },
   "variante:s4-experiencia": {
    "0": {
-    "ok": 0.0964,
-    "mal": 0.1036,
+    "ok": 0.241,
+    "mal": 0.259,
     "usos": 1
    }
   },
   "variante:cl-04": {
    "0": {
-    "ok": 0.0857,
-    "mal": 0.1143,
+    "ok": 0.2143,
+    "mal": 0.2857,
     "usos": 1
    }
   },
   "variante:cl-05": {
    "0": {
-    "ok": 0.0857,
-    "mal": 0.1143,
+    "ok": 0.3184,
+    "mal": 0.3816,
     "usos": 2
    }
   },
   "variante:cl-06": {
    "0": {
-    "ok": 0.0857,
-    "mal": 0.1143,
+    "ok": 0.2143,
+    "mal": 0.2857,
     "usos": 1
    }
   },
   "variante:cl-08": {
    "0": {
-    "ok": 0.0857,
-    "mal": 0.1143,
+    "ok": 0.2143,
+    "mal": 0.2857,
     "usos": 1
    }
   },
   "variante:cl-09": {
    "0": {
-    "ok": 0.0857,
-    "mal": 0.1143,
+    "ok": 0.3184,
+    "mal": 0.3816,
     "usos": 2
    }
   },
   "variante:pi-02": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.0911,
+    "mal": 0.1089,
     "usos": 2
    },
    "1": {
-    "ok": 0.1048,
-    "mal": 0.0952,
+    "ok": 0.2619,
+    "mal": 0.2381,
     "usos": 2
    }
   },
   "variante:as-03": {
    "0": {
-    "ok": 0.1048,
-    "mal": 0.0952,
+    "ok": 0.2619,
+    "mal": 0.2381,
     "usos": 2
    }
   },
@@ -1911,29 +2018,29 @@
     "usos": 0
    },
    "1": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1041,
+    "mal": 0.0959,
     "usos": 1
    }
   },
   "variante:cl-03": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1041,
+    "mal": 0.0959,
     "usos": 1
    }
   },
   "variante:cl-12": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1041,
+    "mal": 0.0959,
     "usos": 1
    }
   },
   "variante:as-02": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.0911,
+    "mal": 0.1089,
     "usos": 2
    },
    "1": {
@@ -1944,15 +2051,15 @@
   },
   "variante:as-07": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.0911,
+    "mal": 0.1089,
     "usos": 1
    }
   },
   "variante:as-09": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.0911,
+    "mal": 0.1089,
     "usos": 1
    }
   },
@@ -1970,7 +2077,9 @@
   }
  },
  "frecuencia": {
-  "por_dia": 2
+  "por_dia": 2,
+  "ultimo_ajuste": "2026-12-11T04:56:22-03:00",
+  "mediana_alcance": 0
  },
  "comentarios_respondidos": [],
  "avisos": [],
