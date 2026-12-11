@@ -1517,7 +1517,7 @@
   },
   "20261211-065506-A1": {
    "id": "20261211-065506-A1",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-11T06:55:37-03:00",
    "programado": "2026-12-11T12:30:00-03:00",
    "hora": "12:30",
@@ -1595,7 +1595,11 @@
    ],
    "issue": 12,
    "asset": "20261211-065506-A1.mp4",
-   "aprobado_por_silencio": true
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-11T13:58:42-03:00",
+   "media_id": "18087660257577568",
+   "permalink": "https://www.instagram.com/reel/Dg0NiyVK_We/",
+   "facebook_id": "2406970413449908"
   },
   "20261211-065537-C9": {
    "id": "20261211-065537-C9",
