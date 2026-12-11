@@ -1514,6 +1514,174 @@
     "avg_ms": 2315,
     "_error": null
    }
+  },
+  "20261211-065506-A1": {
+   "id": "20261211-065506-A1",
+   "estado": "pendiente",
+   "creado": "2026-12-11T06:55:37-03:00",
+   "programado": "2026-12-11T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "vendedor",
+   "estructura": "A1",
+   "frases": [
+    "as-01",
+    "pi-01",
+    "as-08"
+   ],
+   "variantes": [
+    0,
+    2,
+    0
+   ],
+   "combinacion": "A1:0,2,0",
+   "duracion": 10.7,
+   "voz": "hombre",
+   "estilo": {
+    "tema": "noche",
+    "anim": "suave",
+    "deco": "puntos"
+   },
+   "caption": "Un trabajo que podés empezar desde tu celular 📱\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#busquedalaboral #empleo #trabajo #asesorcomercial #chaco",
+   "caption_fb": "Un trabajo que podés empezar desde tu celular 📱\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261211065506\n\nActividad independiente, por comisión · Mayores de 18\n\n#busquedalaboral #empleo #trabajo #asesorcomercial #chaco",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261211065506",
+   "ciudad": "Chaco",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "A1"
+    ],
+    [
+     "gancho",
+     "as-01"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "vendedor:hombre"
+    ],
+    [
+     "tema",
+     "noche"
+    ],
+    [
+     "anim",
+     "suave"
+    ],
+    [
+     "deco",
+     "puntos"
+    ],
+    [
+     "variante:as-01",
+     "0"
+    ],
+    [
+     "variante:pi-01",
+     "2"
+    ],
+    [
+     "variante:as-08",
+     "0"
+    ]
+   ],
+   "issue": 12,
+   "asset": "20261211-065506-A1.mp4"
+  },
+  "20261211-065537-C9": {
+   "id": "20261211-065537-C9",
+   "estado": "pendiente",
+   "creado": "2026-12-11T06:56:22-03:00",
+   "programado": "2026-12-11T19:30:00-03:00",
+   "hora": "19:30",
+   "publico": "cliente",
+   "estructura": "C9",
+   "frases": [
+    "cl-02",
+    "cl-12",
+    "cl-06",
+    "cl-09"
+   ],
+   "variantes": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "combinacion": "C9:0,0,1,0",
+   "duracion": 17.34,
+   "voz": "hombre",
+   "estilo": {
+    "tema": "bosque",
+    "anim": "suave",
+    "deco": "anillos"
+   },
+   "caption": "Esto tu obra social no te lo va a contar 🤫\n\nCon NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n📩 Mandanos PREPAGA por mensaje y te pasamos el enlace. O cotizá directo: nexsal.com.ar\n🔗 El link está en nuestro perfil 👆\n\nSin cargo y sin compromiso · Con recibo de sueldo\n\n#obrasocial #argentina #prepaga #recibodesueldo #laplata",
+   "caption_fb": "Esto tu obra social no te lo va a contar 🤫\n\nCon NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n📩 Mandanos PREPAGA por mensaje y te pasamos el enlace. O cotizá directo: https://nexsal.com.ar/?modo=afiliacion&src=w-f261211065537\n\nSin cargo y sin compromiso · Con recibo de sueldo\n\n#obrasocial #argentina #prepaga #recibodesueldo #laplata",
+   "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261211065537",
+   "ciudad": "La Plata",
+   "trial": true,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "C9"
+    ],
+    [
+     "gancho",
+     "cl-02"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "19:30"
+    ],
+    [
+     "voz",
+     "cliente:hombre"
+    ],
+    [
+     "tema",
+     "bosque"
+    ],
+    [
+     "anim",
+     "suave"
+    ],
+    [
+     "deco",
+     "anillos"
+    ],
+    [
+     "variante:cl-02",
+     "0"
+    ],
+    [
+     "variante:cl-12",
+     "0"
+    ],
+    [
+     "variante:cl-06",
+     "1"
+    ],
+    [
+     "variante:cl-09",
+     "0"
+    ]
+   ],
+   "issue": 13,
+   "asset": "20261211-065537-C9.mp4"
   }
  },
  "brazos": {
@@ -1521,12 +1689,12 @@
    "12:30": {
     "ok": 0.8675,
     "mal": 0.9325,
-    "usos": 4
+    "usos": 5
    },
    "19:30": {
     "ok": 0.6857,
     "mal": 0.7142999999999999,
-    "usos": 3
+    "usos": 4
    },
    "21:30": {
     "ok": 1.6643,
@@ -1548,7 +1716,7 @@
    "as-01": {
     "ok": 0.5714,
     "mal": 0.4286,
-    "usos": 1
+    "usos": 2
    },
    "as-02": {
     "ok": 0.1822,
@@ -1578,7 +1746,7 @@
    "cl-02": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "cl-03": {
     "ok": 0.2082,
@@ -1610,7 +1778,7 @@
    "A1": {
     "ok": 0.5714,
     "mal": 0.4286,
-    "usos": 1
+    "usos": 2
    },
    "A2": {
     "ok": 0.0,
@@ -1725,7 +1893,7 @@
    "C9": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "C10": {
     "ok": 0.0,
@@ -1747,12 +1915,12 @@
    "medio": {
     "ok": 1.8320999999999996,
     "mal": 1.9679,
-    "usos": 7
+    "usos": 8
    },
    "corto": {
     "ok": 0.7485999999999999,
     "mal": 0.6514,
-    "usos": 2
+    "usos": 3
    },
    "largo": {
     "ok": 0.6368,
@@ -1764,7 +1932,7 @@
    "bosque": {
     "ok": 0.2857,
     "mal": 0.2143,
-    "usos": 1
+    "usos": 2
    },
    "grafito": {
     "ok": 0.6058,
@@ -1774,7 +1942,7 @@
    "noche": {
     "ok": 0.241,
     "mal": 0.259,
-    "usos": 3
+    "usos": 4
    },
    "petroleo": {
     "ok": 0.2619,
@@ -1801,7 +1969,7 @@
    "suave": {
     "ok": 0.0886,
     "mal": 0.1114,
-    "usos": 1
+    "usos": 3
    },
    "zoom": {
     "ok": 0.8893,
@@ -1823,12 +1991,12 @@
    "puntos": {
     "ok": 0.4131,
     "mal": 0.4869,
-    "usos": 4
+    "usos": 5
    },
    "anillos": {
     "ok": 0.1041,
     "mal": 0.0959,
-    "usos": 1
+    "usos": 2
    },
    "rejilla": {
     "ok": 0.0,
@@ -1841,6 +2009,11 @@
     "ok": 0.2857,
     "mal": 0.2143,
     "usos": 1
+   },
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "variante:pi-01": {
@@ -1848,13 +2021,18 @@
     "ok": 0.2857,
     "mal": 0.2143,
     "usos": 1
+   },
+   "2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "variante:as-08": {
    "0": {
     "ok": 1.0296,
     "mal": 0.9703999999999999,
-    "usos": 6
+    "usos": 7
    }
   },
   "variante:pi-03": {
@@ -1883,12 +2061,12 @@
    "cliente:hombre": {
     "ok": 0.2082,
     "mal": 0.1918,
-    "usos": 1
+    "usos": 2
    },
    "vendedor:hombre": {
     "ok": 0.7060000000000001,
     "mal": 0.694,
-    "usos": 2
+    "usos": 3
    }
   },
   "variante:as-04": {
@@ -1943,6 +2121,11 @@
     "ok": 0.2143,
     "mal": 0.2857,
     "usos": 1
+   },
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "variante:cl-08": {
@@ -1956,7 +2139,7 @@
    "0": {
     "ok": 0.3184,
     "mal": 0.3816,
-    "usos": 2
+    "usos": 3
    }
   },
   "variante:pi-02": {
@@ -2034,7 +2217,7 @@
    "0": {
     "ok": 0.1041,
     "mal": 0.0959,
-    "usos": 1
+    "usos": 2
    }
   },
   "variante:as-02": {
@@ -2073,6 +2256,18 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 2
+   }
+  },
+  "variante:cl-02": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   }
  },
