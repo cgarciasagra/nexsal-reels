@@ -1603,7 +1603,7 @@
   },
   "20261211-065537-C9": {
    "id": "20261211-065537-C9",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-11T06:56:22-03:00",
    "programado": "2026-12-11T19:30:00-03:00",
    "hora": "19:30",
@@ -1633,7 +1633,7 @@
    "caption_fb": "Esto tu obra social no te lo va a contar 🤫\n\nCon NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n📩 Mandanos PREPAGA por mensaje y te pasamos el enlace. O cotizá directo: https://nexsal.com.ar/?modo=afiliacion&src=w-f261211065537\n\nSin cargo y sin compromiso · Con recibo de sueldo\n\n#obrasocial #argentina #prepaga #recibodesueldo #laplata",
    "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261211065537",
    "ciudad": "La Plata",
-   "trial": true,
+   "trial": false,
    "musica": "downtown-day.mp3",
    "brazos": [
     [
@@ -1687,7 +1687,11 @@
    ],
    "issue": 13,
    "asset": "20261211-065537-C9.mp4",
-   "aprobado_por_silencio": true
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-11T20:30:59-03:00",
+   "media_id": "18087026705365014",
+   "permalink": "https://www.instagram.com/reel/Dg06cu4hlxP/",
+   "facebook_id": "1682857409919076"
   }
  },
  "brazos": {
