@@ -1890,7 +1890,7 @@
   },
   "20261212-062853-A13-as-04": {
    "id": "20261212-062853-A13-as-04",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-12T06:29:26-03:00",
    "programado": "2026-12-12T12:30:00-03:00",
    "hora": "12:30",
@@ -1918,7 +1918,7 @@
    "caption_fb": "Un trabajo que podés empezar desde tu celular 📱\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261212062853\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #argentina #busquedalaboral #trabajo #caba",
    "link": "https://nexsal.com.ar/sumate?src=w-r261212062853",
    "ciudad": "CABA",
-   "trial": true,
+   "trial": false,
    "musica": "downtown-day.mp3",
    "brazos": [
     [
@@ -1969,7 +1969,11 @@
    "par_ab": "20261212-A13",
    "issue": 15,
    "asset": "20261212-062853-A13-as-04.mp4",
-   "aprobado_por_silencio": true
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-12T13:34:55-03:00",
+   "media_id": "18235788346330847",
+   "permalink": "https://www.instagram.com/reel/Dg2vnT2uts9/",
+   "facebook_id": "1639187988008158"
   }
  },
  "brazos": {
