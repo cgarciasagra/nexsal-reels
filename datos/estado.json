@@ -1804,6 +1804,170 @@
     "avg_ms": 1732,
     "_error": null
    }
+  },
+  "20261212-062805-A13": {
+   "id": "20261212-062805-A13",
+   "estado": "pendiente",
+   "creado": "2026-12-12T06:28:53-03:00",
+   "programado": "2026-12-12T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "vendedor",
+   "estructura": "A13",
+   "frases": [
+    "as-01",
+    "pi-01",
+    "as-08"
+   ],
+   "variantes": [
+    1,
+    1,
+    0
+   ],
+   "combinacion": "A13:1,1,0",
+   "duracion": 10.72,
+   "voz": "mujer",
+   "estilo": {
+    "tema": "bosque",
+    "anim": "zoom",
+    "deco": "rejilla"
+   },
+   "caption": "Un trabajo que podés empezar desde tu celular 📱\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#busquedalaboral #argentina #empleo #asesorcomercial #laplata",
+   "caption_fb": "Un trabajo que podés empezar desde tu celular 📱\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261212062805\n\nActividad independiente, por comisión · Mayores de 18\n\n#busquedalaboral #argentina #empleo #asesorcomercial #laplata",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261212062805",
+   "ciudad": "La Plata",
+   "trial": true,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "A13"
+    ],
+    [
+     "gancho",
+     "as-01"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "tema",
+     "bosque"
+    ],
+    [
+     "anim",
+     "zoom"
+    ],
+    [
+     "deco",
+     "rejilla"
+    ],
+    [
+     "variante:as-01",
+     "1"
+    ],
+    [
+     "variante:pi-01",
+     "1"
+    ],
+    [
+     "variante:as-08",
+     "0"
+    ]
+   ],
+   "par_ab": "20261212-A13",
+   "issue": 14,
+   "asset": "20261212-062805-A13.mp4"
+  },
+  "20261212-062853-A13-as-04": {
+   "id": "20261212-062853-A13-as-04",
+   "estado": "pendiente",
+   "creado": "2026-12-12T06:29:26-03:00",
+   "programado": "2026-12-12T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "vendedor",
+   "estructura": "A13/as-04",
+   "frases": [
+    "as-04",
+    "pi-01",
+    "as-08"
+   ],
+   "variantes": [
+    0,
+    0,
+    0
+   ],
+   "combinacion": "A13/as-04:0,0,0",
+   "duracion": 9.85,
+   "voz": "mujer",
+   "estilo": {
+    "tema": "oceano",
+    "anim": "suave",
+    "deco": "rejilla"
+   },
+   "caption": "Un trabajo que podés empezar desde tu celular 📱\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #argentina #busquedalaboral #trabajo #caba",
+   "caption_fb": "Un trabajo que podés empezar desde tu celular 📱\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261212062853\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #argentina #busquedalaboral #trabajo #caba",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261212062853",
+   "ciudad": "CABA",
+   "trial": true,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "A13"
+    ],
+    [
+     "gancho",
+     "as-04"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "tema",
+     "oceano"
+    ],
+    [
+     "anim",
+     "suave"
+    ],
+    [
+     "deco",
+     "rejilla"
+    ],
+    [
+     "variante:as-04",
+     "0"
+    ],
+    [
+     "variante:pi-01",
+     "0"
+    ],
+    [
+     "variante:as-08",
+     "0"
+    ]
+   ],
+   "par_ab": "20261212-A13",
+   "issue": 15,
+   "asset": "20261212-062853-A13-as-04.mp4"
   }
  },
  "brazos": {
@@ -1811,7 +1975,7 @@
    "12:30": {
     "ok": 1.3332,
     "mal": 1.4667999999999999,
-    "usos": 5
+    "usos": 6
    },
    "19:30": {
     "ok": 1.1314,
@@ -1821,7 +1985,7 @@
    "21:30": {
     "ok": 1.6643,
     "mal": 1.7356999999999998,
-    "usos": 4
+    "usos": 5
    }
   },
   "gancho": {
@@ -1838,7 +2002,7 @@
    "as-01": {
     "ok": 0.5714,
     "mal": 0.4286,
-    "usos": 2
+    "usos": 3
    },
    "as-02": {
     "ok": 0.385,
@@ -1853,7 +2017,7 @@
    "as-04": {
     "ok": 0.4821,
     "mal": 0.5179,
-    "usos": 1
+    "usos": 2
    },
    "s4-experiencia": {
     "ok": 0.4821,
@@ -1960,7 +2124,7 @@
    "A13": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 2
    },
    "A14": {
     "ok": 0.0,
@@ -2042,7 +2206,7 @@
    "corto": {
     "ok": 1.0143,
     "mal": 0.9857,
-    "usos": 3
+    "usos": 5
    },
    "largo": {
     "ok": 0.6368,
@@ -2054,7 +2218,7 @@
    "bosque": {
     "ok": 0.2857,
     "mal": 0.2143,
-    "usos": 2
+    "usos": 3
    },
    "grafito": {
     "ok": 0.8601,
@@ -2079,7 +2243,7 @@
    "oceano": {
     "ok": 0.2143,
     "mal": 0.2857,
-    "usos": 1
+    "usos": 2
    }
   },
   "anim": {
@@ -2091,12 +2255,12 @@
    "suave": {
     "ok": 0.22149999999999997,
     "mal": 0.27849999999999997,
-    "usos": 3
+    "usos": 4
    },
    "zoom": {
     "ok": 1.1107,
     "mal": 1.2893000000000003,
-    "usos": 6
+    "usos": 7
    },
    "nitido": {
     "ok": 0.1014,
@@ -2123,14 +2287,14 @@
    "rejilla": {
     "ok": 0.1014,
     "mal": 0.0986,
-    "usos": 1
+    "usos": 3
    }
   },
   "variante:as-01": {
    "1": {
     "ok": 0.2857,
     "mal": 0.2143,
-    "usos": 1
+    "usos": 2
    },
    "0": {
     "ok": 0.0,
@@ -2142,9 +2306,14 @@
    "0": {
     "ok": 0.2857,
     "mal": 0.2143,
-    "usos": 1
+    "usos": 2
    },
    "2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "1": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -2154,7 +2323,7 @@
    "0": {
     "ok": 1.231,
     "mal": 1.169,
-    "usos": 7
+    "usos": 9
    }
   },
   "variante:pi-03": {
@@ -2173,7 +2342,7 @@
    "vendedor:mujer": {
     "ok": 2.2146999999999997,
     "mal": 2.5853,
-    "usos": 6
+    "usos": 8
    },
    "cliente:mujer": {
     "ok": 0.4286,
@@ -2195,7 +2364,7 @@
    "0": {
     "ok": 0.241,
     "mal": 0.259,
-    "usos": 1
+    "usos": 2
    }
   },
   "variante:as-05": {
