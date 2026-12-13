@@ -1807,7 +1807,7 @@
   },
   "20261212-062805-A13": {
    "id": "20261212-062805-A13",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-12T06:28:53-03:00",
    "programado": "2026-12-12T21:30:00-03:00",
    "hora": "21:30",
@@ -1835,7 +1835,7 @@
    "caption_fb": "Un trabajo que podés empezar desde tu celular 📱\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261212062805\n\nActividad independiente, por comisión · Mayores de 18\n\n#busquedalaboral #argentina #empleo #asesorcomercial #laplata",
    "link": "https://nexsal.com.ar/sumate?src=w-r261212062805",
    "ciudad": "La Plata",
-   "trial": true,
+   "trial": false,
    "musica": "downtown-day.mp3",
    "brazos": [
     [
@@ -1886,7 +1886,11 @@
    "par_ab": "20261212-A13",
    "issue": 14,
    "asset": "20261212-062805-A13.mp4",
-   "aprobado_por_silencio": true
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-12T23:14:29-03:00",
+   "media_id": "17921607141262114",
+   "permalink": "https://www.instagram.com/reel/Dg3x8vBpgHs/",
+   "facebook_id": "1449997663783987"
   },
   "20261212-062853-A13-as-04": {
    "id": "20261212-062853-A13-as-04",
