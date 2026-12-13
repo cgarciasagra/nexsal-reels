@@ -133,7 +133,20 @@
    "acreditado": [
     "24h",
     "72h"
-   ]
+   ],
+   "metricas_7d": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 22622,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   }
   },
   "20261206-055626-A4": {
    "id": "20261206-055626-A4",
@@ -1168,8 +1181,23 @@
    "puntaje_24h": 0.5204,
    "puntaje": 0.5204,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8554,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5204
   },
   "20261209-065946-A7": {
    "id": "20261209-065946-A7",
@@ -1300,8 +1328,23 @@
    "puntaje_24h": 0.4554,
    "puntaje": 0.4554,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "reach": 1,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.4554
   },
   "20261210-070958-A12": {
    "id": "20261210-070958-A12",
@@ -1670,14 +1713,14 @@
    "facebook_id": "2406970413449908",
    "conversiones": 0,
    "metricas_hoy": {
-    "reach": 1,
-    "views": 1,
+    "reach": 4,
+    "views": 4,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 715,
+    "ig_reels_avg_watch_time": 1070,
     "reels_skip_rate": 100
    },
    "metricas_fb_hoy": {
@@ -1689,7 +1732,25 @@
     "saved": 0,
     "avg_ms": 2904,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 4,
+    "views": 4,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1070,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5,
+   "puntaje": 0.5,
+   "acreditado": [
+    "24h"
+   ]
   },
   "20261211-065537-C9": {
    "id": "20261211-065537-C9",
@@ -1791,19 +1852,37 @@
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 552,
+    "ig_reels_avg_watch_time": 1467,
     "reels_skip_rate": 100
    },
    "metricas_fb_hoy": {
-    "views": 98,
+    "views": 111,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 1732,
+    "avg_ms": 1647,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 5,
+    "views": 6,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1467,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.506,
+   "puntaje": 0.506,
+   "acreditado": [
+    "24h"
+   ]
   },
   "20261212-062805-A13": {
    "id": "20261212-062805-A13",
@@ -1890,7 +1969,29 @@
    "publicado": "2026-12-12T23:14:29-03:00",
    "media_id": "17921607141262114",
    "permalink": "https://www.instagram.com/reel/Dg3x8vBpgHs/",
-   "facebook_id": "1449997663783987"
+   "facebook_id": "1449997663783987",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 1,
+    "views": 5,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 10930,
+    "reels_skip_rate": 33.3
+   },
+   "metricas_fb_hoy": {
+    "views": 240,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 2180,
+    "_error": null
+   }
   },
   "20261212-062853-A13-as-04": {
    "id": "20261212-062853-A13-as-04",
@@ -1977,24 +2078,46 @@
    "publicado": "2026-12-12T13:34:55-03:00",
    "media_id": "18235788346330847",
    "permalink": "https://www.instagram.com/reel/Dg2vnT2uts9/",
-   "facebook_id": "1639187988008158"
+   "facebook_id": "1639187988008158",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 9,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 1012,
+    "_error": null
+   }
   }
  },
  "brazos": {
   "hora": {
    "12:30": {
-    "ok": 1.3332,
-    "mal": 1.4667999999999999,
+    "ok": 1.8454,
+    "mal": 1.9546,
     "usos": 6
    },
    "19:30": {
-    "ok": 1.1314,
-    "mal": 1.2686,
+    "ok": 1.3337999999999999,
+    "mal": 1.4662,
     "usos": 4
    },
    "21:30": {
-    "ok": 1.6643,
-    "mal": 1.7356999999999998,
+    "ok": 1.9375,
+    "mal": 2.0625,
     "usos": 5
    }
   },
@@ -2010,13 +2133,13 @@
     "usos": 1
    },
    "as-01": {
-    "ok": 0.5714,
-    "mal": 0.4286,
+    "ok": 0.7714000000000001,
+    "mal": 0.6286,
     "usos": 3
    },
    "as-02": {
-    "ok": 0.385,
-    "mal": 0.415,
+    "ok": 0.6582,
+    "mal": 0.7418,
     "usos": 2
    },
    "as-03": {
@@ -2040,13 +2163,13 @@
     "usos": 0
    },
    "cl-02": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2024,
+    "mal": 0.1976,
     "usos": 1
    },
    "cl-03": {
-    "ok": 0.2082,
-    "mal": 0.1918,
+    "ok": 0.5204,
+    "mal": 0.4796,
     "usos": 1
    },
    "cl-04": {
@@ -2072,8 +2195,8 @@
     "usos": 0
    },
    "A1": {
-    "ok": 0.5714,
-    "mal": 0.4286,
+    "ok": 0.7714000000000001,
+    "mal": 0.6286,
     "usos": 2
    },
    "A2": {
@@ -2102,8 +2225,8 @@
     "usos": 0
    },
    "A7": {
-    "ok": 0.1822,
-    "mal": 0.2178,
+    "ok": 0.4554,
+    "mal": 0.5446,
     "usos": 1
    },
    "A8": {
@@ -2182,13 +2305,13 @@
     "usos": 1
    },
    "C8": {
-    "ok": 0.2082,
-    "mal": 0.1918,
+    "ok": 0.5204,
+    "mal": 0.4796,
     "usos": 1
    },
    "C9": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2024,
+    "mal": 0.1976,
     "usos": 1
    },
    "C10": {
@@ -2209,35 +2332,35 @@
   },
   "duracion": {
    "medio": {
-    "ok": 2.4778,
-    "mal": 2.7222000000000004,
+    "ok": 2.9534,
+    "mal": 3.2466000000000004,
     "usos": 8
    },
    "corto": {
-    "ok": 1.0143,
-    "mal": 0.9857,
+    "ok": 1.2143,
+    "mal": 1.1857,
     "usos": 5
    },
    "largo": {
-    "ok": 0.6368,
-    "mal": 0.7632,
+    "ok": 0.9490000000000001,
+    "mal": 1.051,
     "usos": 2
    }
   },
   "tema": {
    "bosque": {
-    "ok": 0.2857,
-    "mal": 0.2143,
+    "ok": 0.3869,
+    "mal": 0.3131,
     "usos": 3
    },
    "grafito": {
-    "ok": 0.8601,
-    "mal": 1.0399,
+    "ok": 1.1528,
+    "mal": 1.3472,
     "usos": 5
    },
    "noche": {
-    "ok": 0.44239999999999996,
-    "mal": 0.4576,
+    "ok": 0.5424,
+    "mal": 0.5576,
     "usos": 4
    },
    "petroleo": {
@@ -2258,18 +2381,18 @@
   },
   "anim": {
    "deslizar": {
-    "ok": 0.6308,
-    "mal": 0.5692,
+    "ok": 0.7869,
+    "mal": 0.7131000000000001,
     "usos": 3
    },
    "suave": {
-    "ok": 0.22149999999999997,
-    "mal": 0.27849999999999997,
+    "ok": 0.4227,
+    "mal": 0.47729999999999995,
     "usos": 4
    },
    "zoom": {
-    "ok": 1.1107,
-    "mal": 1.2893000000000003,
+    "ok": 1.2473,
+    "mal": 1.4527000000000003,
     "usos": 7
    },
    "nitido": {
@@ -2285,13 +2408,13 @@
     "usos": 5
    },
    "puntos": {
-    "ok": 0.6345,
-    "mal": 0.7655,
+    "ok": 0.8710999999999999,
+    "mal": 1.0289,
     "usos": 5
    },
    "anillos": {
-    "ok": 0.1041,
-    "mal": 0.0959,
+    "ok": 0.3614,
+    "mal": 0.3386,
     "usos": 2
    },
    "rejilla": {
@@ -2307,8 +2430,8 @@
     "usos": 2
    },
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1,
+    "mal": 0.1,
     "usos": 1
    }
   },
@@ -2319,8 +2442,8 @@
     "usos": 2
    },
    "2": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1,
+    "mal": 0.1,
     "usos": 1
    },
    "1": {
@@ -2331,8 +2454,8 @@
   },
   "variante:as-08": {
    "0": {
-    "ok": 1.231,
-    "mal": 1.169,
+    "ok": 1.3310000000000002,
+    "mal": 1.2690000000000001,
     "usos": 9
    }
   },
@@ -2360,13 +2483,13 @@
     "usos": 1
    },
    "cliente:hombre": {
-    "ok": 0.2082,
-    "mal": 0.1918,
+    "ok": 0.7228,
+    "mal": 0.6772,
     "usos": 2
    },
    "vendedor:hombre": {
-    "ok": 0.7060000000000001,
-    "mal": 0.694,
+    "ok": 1.1792,
+    "mal": 1.2207999999999999,
     "usos": 3
    }
   },
@@ -2412,8 +2535,8 @@
   },
   "variante:cl-05": {
    "0": {
-    "ok": 0.3184,
-    "mal": 0.3816,
+    "ok": 0.47450000000000003,
+    "mal": 0.5255,
     "usos": 2
    }
   },
@@ -2424,8 +2547,8 @@
     "usos": 1
    },
    "1": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1012,
+    "mal": 0.0988,
     "usos": 1
    }
   },
@@ -2438,15 +2561,15 @@
   },
   "variante:cl-09": {
    "0": {
-    "ok": 0.3184,
-    "mal": 0.3816,
+    "ok": 0.5757,
+    "mal": 0.6243,
     "usos": 3
    }
   },
   "variante:pi-02": {
    "0": {
-    "ok": 0.1925,
-    "mal": 0.2075,
+    "ok": 0.3291,
+    "mal": 0.3709,
     "usos": 2
    },
    "1": {
@@ -2502,29 +2625,29 @@
     "usos": 0
    },
    "1": {
-    "ok": 0.1041,
-    "mal": 0.0959,
+    "ok": 0.2602,
+    "mal": 0.2398,
     "usos": 1
    }
   },
   "variante:cl-03": {
    "0": {
-    "ok": 0.1041,
-    "mal": 0.0959,
+    "ok": 0.2602,
+    "mal": 0.2398,
     "usos": 1
    }
   },
   "variante:cl-12": {
    "0": {
-    "ok": 0.1041,
-    "mal": 0.0959,
+    "ok": 0.3614,
+    "mal": 0.3386,
     "usos": 2
    }
   },
   "variante:as-02": {
    "0": {
-    "ok": 0.1925,
-    "mal": 0.2075,
+    "ok": 0.3291,
+    "mal": 0.3709,
     "usos": 2
    },
    "1": {
@@ -2535,15 +2658,15 @@
   },
   "variante:as-07": {
    "0": {
-    "ok": 0.0911,
-    "mal": 0.1089,
+    "ok": 0.2277,
+    "mal": 0.2723,
     "usos": 1
    }
   },
   "variante:as-09": {
    "0": {
-    "ok": 0.0911,
-    "mal": 0.1089,
+    "ok": 0.2277,
+    "mal": 0.2723,
     "usos": 1
    }
   },
@@ -2561,8 +2684,8 @@
   },
   "variante:cl-02": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1012,
+    "mal": 0.0988,
     "usos": 1
    },
    "1": {
