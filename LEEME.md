@@ -28,7 +28,7 @@ para que en tus estadísticas de la web sepas qué reel trajo a cada persona.
 |---|---|
 | 03:13 | **Medir y aprender**: lee las métricas de los reels publicados y ajusta qué conviene hacer. |
 | 05:07 | **Producir**: arma los reels del día con tu voz, el estilo NexSal y capturas reales del portal. Te abre un aviso (Issue) por cada uno. |
-| 10:30 · 12:30 · 16:30 · 19:30 · 21:30 | **Publicar**: lee tus respuestas y publica en Instagram y Facebook los aprobados cuya hora llegó. |
+| 10:30 · 12:30 · 16:30 · 19:30 · 21:30 | **Publicar**: lee tus respuestas y publica en Instagram, Facebook y YouTube Shorts los aprobados cuya hora llegó. |
 | Cada 3 horas | **Comentarios**: a quien comenta PREPAGA, SUMATE o EMBAJADOR, o pide info ("info", "precio", "cuánto", "me interesa", "link"…), le manda el link por privado y le responde en público. |
 
 ## Instalación (una sola vez, unos 15 minutos)
@@ -46,6 +46,26 @@ para que en tus estadísticas de la web sepas qué reel trajo a cada persona.
 5. **Avisos en el celular.** Instalá la app **GitHub** e iniciá sesión. En el repositorio tocá **Watch → All activity**: cada reel nuevo te llega como notificación.
 6. **Probar.** En el repositorio: **Actions** → si pregunta, **I understand… enable them** → **NexSal Reels** → **Run workflow** → tarea **diagnostico**. Tiene que terminar en verde con "✅ Todo en orden".
 7. **Primer reel de prueba.** **Actions → NexSal Reels → Run workflow** → tarea **producir**, cantidad **1**. En unos 5 minutos aparece un Issue con el video. Respondé `ahora` y después corré la tarea **publicar**.
+
+## YouTube Shorts (una sola vez, 10 minutos)
+
+Cada reel que sale en Instagram se sube también como Short al canal **Nexsal (@Nexsal-ar)**, con el link completo
+(código `w-y…`, así la web mide lo que trae YouTube por separado). Si YouTube falla, Instagram y Facebook salen igual.
+
+1. **Credenciales de Google.** Podés usar el mismo proyecto de Google Cloud que ya usa Vara Libertaria (mismo `YT_CLIENT_ID` y
+   `YT_CLIENT_SECRET`), o crear uno nuevo en console.cloud.google.com → habilitar **YouTube Data API v3** → **Credenciales →
+   ID de cliente OAuth → App de escritorio**. En **Pantalla de consentimiento** poné el proyecto **En producción**
+   (si queda "En prueba", el permiso se vence a los 7 días).
+2. **Permiso del canal.** Doble clic en `CONECTAR_YOUTUBE.bat` (en esta carpeta). Pegá el Client ID y el Client Secret, se abre el
+   navegador: elegí tu cuenta y, cuando pregunte el canal, **Nexsal (@Nexsal-ar)**. Al final muestra un token largo.
+3. **Cargar las claves en GitHub** (Settings → Secrets and variables → Actions → New repository secret):
+   `YT_CLIENT_ID`, `YT_CLIENT_SECRET` y `YT_REFRESH_TOKEN` (el token del paso 2).
+4. **Actualizar el reloj.** Reemplazá el contenido de `.github/workflows/nexsal.yml` en GitHub por el de `INSTALAR\nexsal.yml`.
+5. **Probar.** Actions → NexSal Reels → Run workflow → **diagnostico**: en "YouTube" tiene que aparecer `Canal: Nexsal (@nexsal-ar)`.
+
+Para apagarlo: `config.json` → `"youtube": {"activo": false}`.
+Si YouTube deja los Shorts en **privado**, el proyecto de Google todavía no pasó la auditoría de la API: el sistema te abre un
+aviso con el formulario para pedirla (gratis) y deja de subir a YouTube hasta que la aprueben.
 
 ## Medir ventas reales por reel (una sola vez, 10 minutos)
 

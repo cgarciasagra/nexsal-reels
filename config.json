@@ -30,6 +30,17 @@
     "publicar_en_facebook": true,
     "marcar_como_ia": true
   },
+  "youtube": {
+    "activo": true,
+    "canal": "@Nexsal-ar",
+    "privacidad": "public",
+    "categoria": "22",
+    "idioma": "es-419",
+    "contenido_sintetico": true,
+    "pie_descripcion": "NexSal · Tu prepaga con tus aportes 👉 nexsal.com.ar",
+    "listas": {},
+    "_explicacion": "Sube cada reel publicado como Short. Necesita los secrets YT_CLIENT_ID, YT_CLIENT_SECRET y YT_REFRESH_TOKEN. listas = {\"cliente\": \"ID_DE_LISTA\", ...} opcional. categoria 22 = Personas y blogs."
+  },
   "trial_reels": {
     "activo": true,
     "proporcion": 0.3
@@ -160,5 +171,11 @@
   "api_url": "https://script.google.com/macros/s/AKfycbyOZfYAXVnvjNoluhYd8aRA2n-X-pxnuoHd8t64EL3uszM7tJ4WYn8oNfxaJ66BuIL5/exec",
   "respuesta_sin_privado_cliente": "¡Gracias! 🙌 Cotizás gratis desde el link de nuestro perfil 👆 (o escribinos PREPAGA por mensaje y te ayudamos).",
   "respuesta_sin_privado_vendedor": "¡Genial! 🙌 Te sumás desde el link de nuestro perfil 👆 (o escribinos SUMATE por mensaje y te ayudamos).",
-  "respuesta_sin_privado_embajador": "¡Buenísimo! 🙌 Creás tu panel desde el link de nuestro perfil 👆 (o escribinos EMBAJADOR por mensaje y te ayudamos)."
+  "respuesta_sin_privado_embajador": "¡Buenísimo! 🙌 Creás tu panel desde el link de nuestro perfil 👆 (o escribinos EMBAJADOR por mensaje y te ayudamos).",
+  "responder_facebook": true,
+  "respuesta_publica_fb": [
+    "¡Te lo mandé por Messenger! 📩",
+    "¡Listo, revisá tu Messenger! 📩 (si no aparece, mirá en «Solicitudes de mensajes»)."
+  ],
+  "respuesta_link_fb": "¡Gracias! 🙌 Acá tenés el link: {link}"
 }
