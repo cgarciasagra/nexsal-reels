@@ -3,11 +3,11 @@
 PUBLICAR · aprobaciones y publicación
 =====================================
 modo "subir":     sube los reels recién producidos a GitHub y abre un Issue para que los apruebes.
-modo "publicar":  lee tus respuestas en los Issues y publica en Instagram (y Facebook) los aprobados cuya hora llegó.
+modo "publicar":  lee tus respuestas en los Issues y publica en Instagram (y Facebook y YouTube Shorts) los aprobados cuya hora llegó.
 """
 import os, sys, re, datetime, traceback
 from .comun import SALIDA, cfg, leer_estado, guardar_estado, ahora, iso, desde_iso, log
-from . import github, meta, textos
+from . import github, meta, textos, youtube
 
 APROBAR = re.compile(r"^\s*(publicar|publicalo|ok|okey|si|sí|dale|aprobado|aprobar|ahora)\b", re.I)
 DESCARTAR = re.compile(r"^\s*(descartar|descartalo|no|rechazar|borrar)\b", re.I)
@@ -107,6 +107,46 @@ def _borrar_video(r):
         log("No pude borrar el video de GitHub:", e)
 
 
+def _publicar_youtube(r, local, c, est):
+    """Nunca deja escapar un error: Instagram ya salió y no tiene que reintentarse por culpa de YouTube."""
+    try:
+        _subir_youtube(r, local, c, est)
+    except Exception as e:
+        log("YouTube / aviso falló:", e)
+
+
+def _subir_youtube(r, local, c, est):
+    """Sube el mismo reel como Short al canal de YouTube. Si falla, Instagram y Facebook ya salieron igual."""
+    if not youtube.activo() or r.get("youtube_id"):
+        return
+    if est.get("youtube_bloqueado"):
+        log("YouTube en pausa: el proyecto de la API todavía deja los videos en privado (ver aviso en GitHub).")
+        return
+    try:
+        titulo, desc, tags = textos.textos_youtube(r, c)
+        r["youtube_id"] = youtube.subir(local, titulo, desc, tags)
+        r["youtube_publicado"] = iso()
+        lista = (c.get("youtube", {}).get("listas") or {}).get(r.get("publico"))
+        if lista:
+            try:
+                youtube.a_lista(r["youtube_id"], lista)
+            except Exception as e:
+                log("No pude agregar el Short a la lista:", e)
+    except youtube.BloqueoPrivado as e:
+        r["youtube_id"] = str(e)
+        est["youtube_bloqueado"] = iso()
+        github.avisar("⚠️ YouTube deja los Shorts en privado",
+                      "El Short se subió pero YouTube lo dejó **privado** (https://studio.youtube.com/video/%s/edit).\n\n"
+                      "Pasa con proyectos de Google Cloud que todavía no pasaron la auditoría de la API de YouTube. "
+                      "Mientras tanto el sistema deja de subir a YouTube (Instagram y Facebook siguen normales).\n\n"
+                      "**Cómo se arregla:** pedí la auditoría gratis en https://support.google.com/youtube/contact/yt_api_form "
+                      "y, cuando la aprueben, borrá la línea `youtube_bloqueado` de `datos/estado.json`." % e)
+    except Exception as e:
+        r["youtube_error"] = str(e)[:300]
+        log("YouTube falló (Instagram sí salió):", e)
+        github.avisar_o_sumar("⚠️ No se pudo subir un Short a YouTube", "Reel `%s`: `%s`" % (r["id"], str(e)[:300]))
+
+
 def publicar_listos():
     c = cfg()
     est = leer_estado()
@@ -143,8 +183,12 @@ def publicar_listos():
                     r["facebook_id"] = fb["id"]
                 except meta.ErrorMeta as e:
                     log("Facebook falló (Instagram sí salió):", e)
+            _publicar_youtube(r, local, c, est)
             if r.get("issue"):
-                github.comentar(r["issue"], "🚀 Publicado: %s" % (res.get("permalink") or res["id"]))
+                links = [res.get("permalink") or res["id"]]
+                if r.get("youtube_id"):
+                    links.append("https://youtube.com/shorts/" + r["youtube_id"])
+                github.comentar(r["issue"], "🚀 Publicado: %s" % " · ".join(links))
                 github.cerrar(r["issue"], ["publicado"])
             _borrar_video(r)
             try:

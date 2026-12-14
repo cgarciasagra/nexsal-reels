@@ -61,6 +61,26 @@ def caption_facebook(caption, rid):
     return re.sub(r"\n💬 O comentá \S+ y te mando el link por mensaje\.", "", cap)   # los comentarios de Facebook se responden a mano
 
 
+def textos_youtube(r, cfg):
+    """(título, descripción, etiquetas) para el Short de YouTube.
+    En YouTube el link de la descripción sí se puede tocar → va el link completo con su código (w-y…)."""
+    from .conversiones import codigo
+    rid = r["id"]
+    base = r.get("caption_fb") or caption_facebook(r["caption"], rid)
+    desc = base.replace("src=" + codigo(rid, "fb"), "src=" + codigo(rid, "yt")).replace("src=" + codigo(rid), "src=" + codigo(rid, "yt"))
+    desc = desc.replace("📩 Mandanos PREPAGA por mensaje y te pasamos el enlace. O cotizá directo:", "👉 Cotizá gratis en un minuto:")   # YouTube no tiene mensajes privados
+    primera = desc.split("\n")[0]
+    titulo = re.sub(r"[\U0001F000-\U0001FFFF\u2600-\u27BF\uFE0F\u200D]", "", primera).strip()
+    titulo = titulo or cfg.get("marca_" + r.get("publico", "cliente"), "NexSal")
+    tags = re.findall(r"#(\w+)", desc)
+    extra = (cfg.get("youtube") or {}).get("pie_descripcion")
+    if extra:
+        desc += "\n\n" + extra
+    if "#shorts" not in desc.lower():
+        desc += " #Shorts"
+    return titulo, desc, tags + ["NexSal", "prepaga", "Argentina"]
+
+
 def armar(publico, cfg, link, ciudad=None, red="ig", _eleccion=None):
     """Texto de la publicación.
     Instagram: los links del texto NO se pueden tocar → se muestra la web corta y se manda al link del perfil o a comentar.

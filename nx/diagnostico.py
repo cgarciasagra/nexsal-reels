@@ -26,6 +26,19 @@ def main():
     except Exception as e:
         ok = False
         print("ERROR:", e)
+    print("\n== YouTube ==")
+    from . import youtube
+    if not c.get("youtube", {}).get("activo"):
+        print("Desactivado en config.json (youtube.activo = false)")
+    elif not youtube.activo():
+        ok = False
+        print("Faltan secrets:", ", ".join(k for k in youtube.SECRETS if not os.environ.get(k)))
+    else:
+        try:
+            print("Canal: %s (%s)" % youtube.canal())
+        except Exception as e:
+            ok = False
+            print("ERROR:", e)
     print("\nRESULTADO:", "✅ Todo en orden" if ok else "❌ Hay que revisar lo de arriba")
     if not ok:
         raise SystemExit(1)

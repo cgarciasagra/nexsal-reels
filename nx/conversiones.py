@@ -19,7 +19,7 @@ PESOS = {"aprobados": 8, "legajos": 4, "cuentas": 4, "embAltas": 3, "cotAfiliarm
 def codigo(rid, red="ig"):
     """20261205-181317-A10 → w-r261205181317 (Instagram) · w-f261205181317 (Facebook)"""
     d = re.sub(r"\D", "", rid)[:14]
-    return ("w-f" if red == "fb" else "w-r") + d[2:14]
+    return {"fb": "w-f", "yt": "w-y"}.get(red, "w-r") + d[2:14]   # w-y… = YouTube
 
 
 def por_reel(c=None):
@@ -37,7 +37,7 @@ def por_reel(c=None):
     out = {}
     from .comun import leer_estado
     for rid in leer_estado()["reels"]:
-        xs = [datos.get(codigo(rid)), datos.get(codigo(rid, "fb"))]   # lo que trajo en Instagram + en Facebook
+        xs = [datos.get(codigo(rid)), datos.get(codigo(rid, "fb")), datos.get(codigo(rid, "yt"))]   # Instagram + Facebook + YouTube
         if any(xs):
             out[rid] = sum(PESOS[k] * ((x or {}).get(k) or 0) for x in xs for k in PESOS)
     log("Conversiones medidas en %d reels" % len(out))
