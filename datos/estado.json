@@ -2429,6 +2429,194 @@
     "avg_ms": 0,
     "_error": null
    }
+  },
+  "20261214-072734-E7": {
+   "id": "20261214-072734-E7",
+   "estado": "pendiente",
+   "creado": "2026-12-14T07:28:27-03:00",
+   "programado": "2026-12-14T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "embajador",
+   "estructura": "E7",
+   "frases": [
+    "em-01",
+    "em-06",
+    "em-03",
+    "pi-02",
+    "em-07"
+   ],
+   "variantes": [
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "combinacion": "E7:1,0,1,1,0",
+   "duracion": 16.52,
+   "voz": "hombre",
+   "estilo": {
+    "tema": "oceano",
+    "anim": "deslizar",
+    "deco": "puntos"
+   },
+   "caption": "Cobrá por recomendar algo que a tu gente le sirve 👇\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: nexsal.com.ar/embajadores\n🔗 El link está en nuestro perfil 👆\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#trabajo #ingresoextra #recomendaciones #ganardinero #catamarca",
+   "caption_fb": "Cobrá por recomendar algo que a tu gente le sirve 👇\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261214072734\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#trabajo #ingresoextra #recomendaciones #ganardinero #catamarca",
+   "link": "https://nexsal.com.ar/embajadores?src=w-r261214072734",
+   "ciudad": "Catamarca",
+   "trial": true,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "E7"
+    ],
+    [
+     "gancho",
+     "em-01"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "embajador:hombre"
+    ],
+    [
+     "tema",
+     "oceano"
+    ],
+    [
+     "anim",
+     "deslizar"
+    ],
+    [
+     "deco",
+     "puntos"
+    ],
+    [
+     "variante:em-01",
+     "1"
+    ],
+    [
+     "variante:em-06",
+     "0"
+    ],
+    [
+     "variante:em-03",
+     "1"
+    ],
+    [
+     "variante:pi-02",
+     "1"
+    ],
+    [
+     "variante:em-07",
+     "0"
+    ]
+   ],
+   "par_ab": "20261214-E7",
+   "issue": 18,
+   "asset": "20261214-072734-E7.mp4"
+  },
+  "20261214-072827-E7-em-02": {
+   "id": "20261214-072827-E7-em-02",
+   "estado": "pendiente",
+   "creado": "2026-12-14T07:29:17-03:00",
+   "programado": "2026-12-14T19:30:00-03:00",
+   "hora": "19:30",
+   "publico": "embajador",
+   "estructura": "E7/em-02",
+   "frases": [
+    "em-02",
+    "em-06",
+    "em-03",
+    "pi-02",
+    "em-07"
+   ],
+   "variantes": [
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "combinacion": "E7/em-02:0,0,0,1,0",
+   "duracion": 17.25,
+   "voz": "hombre",
+   "estilo": {
+    "tema": "oceano",
+    "anim": "zoom",
+    "deco": "lineas"
+   },
+   "caption": "Recomendá y ganá, sin vender nada 🙌\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: nexsal.com.ar/embajadores\n🔗 El link está en nuestro perfil 👆\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#trabajo #ganardinero #recomendaciones #ingresoextra #cordoba",
+   "caption_fb": "Recomendá y ganá, sin vender nada 🙌\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261214072827\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#trabajo #ganardinero #recomendaciones #ingresoextra #cordoba",
+   "link": "https://nexsal.com.ar/embajadores?src=w-r261214072827",
+   "ciudad": "Córdoba",
+   "trial": true,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "E7"
+    ],
+    [
+     "gancho",
+     "em-02"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "19:30"
+    ],
+    [
+     "voz",
+     "embajador:hombre"
+    ],
+    [
+     "tema",
+     "oceano"
+    ],
+    [
+     "anim",
+     "zoom"
+    ],
+    [
+     "deco",
+     "lineas"
+    ],
+    [
+     "variante:em-02",
+     "0"
+    ],
+    [
+     "variante:em-06",
+     "0"
+    ],
+    [
+     "variante:em-03",
+     "0"
+    ],
+    [
+     "variante:pi-02",
+     "1"
+    ],
+    [
+     "variante:em-07",
+     "0"
+    ]
+   ],
+   "par_ab": "20261214-E7",
+   "issue": 19,
+   "asset": "20261214-072827-E7-em-02.mp4"
   }
  },
  "brazos": {
@@ -2436,12 +2624,12 @@
    "12:30": {
     "ok": 2.3256,
     "mal": 2.4744,
-    "usos": 7
+    "usos": 8
    },
    "19:30": {
     "ok": 1.6381,
     "mal": 1.7619,
-    "usos": 4
+    "usos": 5
    },
    "21:30": {
     "ok": 2.1457,
@@ -2504,6 +2692,16 @@
     "ok": 0.4286,
     "mal": 0.5714,
     "usos": 2
+   },
+   "em-01": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "em-02": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "estructura": {
@@ -2656,13 +2854,58 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 0
+   },
+   "E1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "E2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "E3": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "E4": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "E5": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "E6": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "E7": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   },
+   "E8": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "E9": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "duracion": {
    "medio": {
     "ok": 3.5576999999999996,
     "mal": 3.8423000000000003,
-    "usos": 9
+    "usos": 11
    },
    "corto": {
     "ok": 1.6026999999999998,
@@ -2704,14 +2947,14 @@
    "oceano": {
     "ok": 0.3044,
     "mal": 0.3956,
-    "usos": 2
+    "usos": 4
    }
   },
   "anim": {
    "deslizar": {
     "ok": 0.7869,
     "mal": 0.7131000000000001,
-    "usos": 3
+    "usos": 4
    },
    "suave": {
     "ok": 0.5128,
@@ -2721,7 +2964,7 @@
    "zoom": {
     "ok": 1.5014,
     "mal": 1.6986000000000003,
-    "usos": 8
+    "usos": 9
    },
    "nitido": {
     "ok": 0.2535,
@@ -2733,12 +2976,12 @@
    "lineas": {
     "ok": 1.2244000000000002,
     "mal": 1.2756,
-    "usos": 5
+    "usos": 6
    },
    "puntos": {
     "ok": 1.0211,
     "mal": 1.1788999999999998,
-    "usos": 5
+    "usos": 6
    },
    "anillos": {
     "ok": 0.3614,
@@ -2819,6 +3062,11 @@
     "ok": 1.1792,
     "mal": 1.2207999999999999,
     "usos": 3
+   },
+   "embajador:hombre": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
    }
   },
   "variante:as-04": {
@@ -2908,7 +3156,7 @@
    "1": {
     "ok": 0.5119,
     "mal": 0.4881,
-    "usos": 2
+    "usos": 4
    }
   },
   "variante:as-03": {
@@ -3035,6 +3283,46 @@
    }
   },
   "variante:s4-pagounico": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "variante:em-03": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "variante:em-01": {
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "variante:em-06": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   }
+  },
+  "variante:em-07": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   }
+  },
+  "variante:em-02": {
    "0": {
     "ok": 0.0,
     "mal": 0.0,
