@@ -144,11 +144,16 @@
   "estilos": {
     "temas": [
       "noche",
+      "oceano",
       "petroleo",
       "violeta",
       "grafito",
-      "oceano",
-      "bosque"
+      "bosque",
+      "vino",
+      "medianoche",
+      "turquesa",
+      "ciruela",
+      "terracota"
     ],
     "animaciones": [
       "suave",
@@ -161,7 +166,29 @@
       "lineas",
       "anillos",
       "rejilla"
+    ],
+    "fondos": [
+      "degrade",
+      "foco",
+      "diagonal",
+      "bokeh"
     ]
+  },
+  "persona": {
+    "activo": true,
+    "personas": {
+      "laura": {
+        "voces": [
+          "mujer"
+        ],
+        "publicos": [
+          "cliente",
+          "vendedor",
+          "embajador"
+        ]
+      }
+    },
+    "_explicacion": "Persona de apoyo fotorrealista (generada con IA, no es una persona real) detrás de las tarjetas. Cada persona necesita motor/img/persona/<nombre>/ con neutra, duda, senala y sonrie (.jpg + _matte.png). El sistema alterna con y sin persona y aprende qué rinde más. Para apagarla: activo=false."
   },
   "ab_ganchos": {
     "activo": true,

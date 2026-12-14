@@ -67,6 +67,22 @@ Para apagarlo: `config.json` → `"youtube": {"activo": false}`.
 Si YouTube deja los Shorts en **privado**, el proyecto de Google todavía no pasó la auditoría de la API: el sistema te abre un
 aviso con el formulario para pedirla (gratis) y deja de subir a YouTube hasta que la aprueben.
 
+## Estética: paletas, fondos y persona de apoyo
+
+Para que ningún reel parezca de plantilla, cada uno sale con una combinación distinta (y el sistema aprende cuáles rinden más):
+
+- **11 paletas** (`config.json → estilos.temas`): cada una cambia el fondo **y** el color de acento (títulos, sellos, botones, íconos).
+  noche/dorado · océano/celeste · petróleo/menta · violeta/rosa · grafito/naranja · bosque/lima · vino/durazno ·
+  medianoche/coral · turquesa · ciruela/amarillo · terracota/salvia.
+- **4 fondos** (`estilos.fondos`): degradé, foco de estudio, diagonal, luces desenfocadas.
+- **Persona de apoyo** (`config.json → persona`): una persona fotorrealista **generada con IA (no es una persona real)** detrás de las
+  tarjetas, que cambia de pose con cada frase (duda en el gancho, señala, explica, sonríe en el cierre), a la derecha o a la izquierda,
+  teñida con el color del tema. El sistema alterna reels con y sin persona y aprende qué rinde más.
+  - Hoy: **Laura** (solo en reels con voz de mujer). Fotos en `motor/img/persona/laura/` (neutra, duda, senala, sonrie + `_matte.png`).
+  - Las fotos se generan con el Worker `nexsal-personas` de la cuenta de Cloudflare nexosaludtucuman (cuota gratis: ~1 persona por día).
+  - Para apagarla: `"persona": {"activo": false}`.
+- El motor con todo esto se arma solo en cada render a partir de `motor/sumate.html` (`nx/motor_estilos.py` + `motor/persona.js`).
+
 ## Medir ventas reales por reel (una sola vez, 10 minutos)
 
 Cada reel publica sus links con un código propio (`?src=w-r…`). Tu web ya mide todo lo que pasa con ese código
