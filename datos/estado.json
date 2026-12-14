@@ -2533,7 +2533,7 @@
   },
   "20261214-072827-E7-em-02": {
    "id": "20261214-072827-E7-em-02",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-14T07:29:17-03:00",
    "programado": "2026-12-14T19:30:00-03:00",
    "hora": "19:30",
@@ -2565,7 +2565,7 @@
    "caption_fb": "Recomendá y ganá, sin vender nada 🙌\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261214072827\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#trabajo #ganardinero #recomendaciones #ingresoextra #cordoba",
    "link": "https://nexsal.com.ar/embajadores?src=w-r261214072827",
    "ciudad": "Córdoba",
-   "trial": true,
+   "trial": false,
    "musica": "downtown-day.mp3",
    "brazos": [
     [
@@ -2624,7 +2624,13 @@
    "par_ab": "20261214-E7",
    "issue": 19,
    "asset": "20261214-072827-E7-em-02.mp4",
-   "aprobado_por_silencio": true
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-14T20:42:37-03:00",
+   "media_id": "17916432042353105",
+   "permalink": "https://www.instagram.com/reel/Dg8qJ6lBjB8/",
+   "facebook_id": "1181631497685383",
+   "youtube_id": "e6FyOucfe7E",
+   "youtube_publicado": "2026-12-14T20:42:46-03:00"
   }
  },
  "brazos": {
