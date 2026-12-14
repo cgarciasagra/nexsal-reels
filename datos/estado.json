@@ -302,7 +302,20 @@
     "comentarios_clave": 0,
     "conversiones": 0
    },
-   "puntaje_72h": 0.4821
+   "puntaje_72h": 0.4821,
+   "metricas_7d": {
+    "reach": 2,
+    "views": 3,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6554,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   }
   },
   "20261206-055718-A4-s4-experiencia": {
    "id": "20261206-055718-A4-s4-experiencia",
@@ -458,7 +471,20 @@
     "comentarios_clave": 0,
     "conversiones": 0
    },
-   "puntaje_72h": 0.4821
+   "puntaje_72h": 0.4821,
+   "metricas_7d": {
+    "reach": 5,
+    "views": 7,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4437,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   }
   },
   "20261207-063433-C7": {
    "id": "20261207-063433-C7",
@@ -859,13 +885,13 @@
     "reels_skip_rate": 100
    },
    "metricas_fb_hoy": {
-    "views": 6,
+    "views": 7,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 6188,
+    "avg_ms": 5695,
     "_error": null
    },
    "metricas_24h": {
@@ -1303,13 +1329,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 245,
+    "views": 246,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 1691,
+    "avg_ms": 1693,
     "_error": null
    },
    "metricas_24h": {
@@ -1457,13 +1483,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 14,
+    "views": 15,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 1890,
+    "avg_ms": 1881,
     "_error": null
    },
    "metricas_24h": {
@@ -1482,9 +1508,24 @@
    "puntaje_24h": 0.5071,
    "puntaje": 0.5071,
    "acreditado": [
-    "24h"
+    "24h",
+    "72h"
    ],
-   "ab_resuelto": true
+   "ab_resuelto": true,
+   "metricas_72h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5073,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5071
   },
   "20261210-071058-A12-as-03": {
    "id": "20261210-071058-A12-as-03",
@@ -1622,9 +1663,24 @@
    "puntaje_24h": 0.5,
    "puntaje": 0.5,
    "acreditado": [
-    "24h"
+    "24h",
+    "72h"
    ],
-   "ab_resuelto": true
+   "ab_resuelto": true,
+   "metricas_72h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1058,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5
   },
   "20261211-065506-A1": {
    "id": "20261211-065506-A1",
@@ -1983,15 +2039,34 @@
     "reels_skip_rate": 33.3
    },
    "metricas_fb_hoy": {
-    "views": 240,
+    "views": 245,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2180,
+    "avg_ms": 2182,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 1,
+    "views": 5,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 10930,
+    "reels_skip_rate": 33.3,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5204,
+   "puntaje": 0.5204,
+   "acreditado": [
+    "24h"
+   ],
+   "ab_resuelto": true
   },
   "20261212-062853-A13-as-04": {
    "id": "20261212-062853-A13-as-04",
@@ -2100,7 +2175,26 @@
     "saved": 0,
     "avg_ms": 1012,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.4505,
+   "puntaje": 0.4505,
+   "acreditado": [
+    "24h"
+   ],
+   "ab_resuelto": true
   },
   "20261213-065118-C4": {
    "id": "20261213-065118-C4",
@@ -2198,7 +2292,29 @@
    "publicado": "2026-12-13T13:31:55-03:00",
    "media_id": "18128655713472086",
    "permalink": "https://www.instagram.com/reel/Dg5UEjGybgL/",
-   "facebook_id": "2266946280916938"
+   "facebook_id": "2266946280916938",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 16,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 1682,
+    "_error": null
+   }
   },
   "20261213-065225-V3": {
    "id": "20261213-065225-V3",
@@ -2290,24 +2406,46 @@
    "publicado": "2026-12-13T23:18:30-03:00",
    "media_id": "17961653820297264",
    "permalink": "https://www.instagram.com/reel/Dg6XNBDMeu6/",
-   "facebook_id": "1872002653813215"
+   "facebook_id": "1872002653813215",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 7,
+    "views": 12,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4119,
+    "reels_skip_rate": 63.6
+   },
+   "metricas_fb_hoy": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 0,
+    "_error": null
+   }
   }
  },
  "brazos": {
   "hora": {
    "12:30": {
-    "ok": 1.8454,
-    "mal": 1.9546,
+    "ok": 2.3256,
+    "mal": 2.4744,
     "usos": 7
    },
    "19:30": {
-    "ok": 1.3337999999999999,
-    "mal": 1.4662,
+    "ok": 1.6381,
+    "mal": 1.7619,
     "usos": 4
    },
    "21:30": {
-    "ok": 1.9375,
-    "mal": 2.0625,
+    "ok": 2.1457,
+    "mal": 2.2543,
     "usos": 6
    }
   },
@@ -2323,23 +2461,23 @@
     "usos": 1
    },
    "as-01": {
-    "ok": 0.7714000000000001,
-    "mal": 0.6286,
+    "ok": 1.9796,
+    "mal": 0.8204,
     "usos": 3
    },
    "as-02": {
-    "ok": 0.6582,
-    "mal": 0.7418,
+    "ok": 0.9625,
+    "mal": 1.0375,
     "usos": 2
    },
    "as-03": {
-    "ok": 0.7238,
-    "mal": 0.6762,
+    "ok": 1.0238,
+    "mal": 0.9762,
     "usos": 2
    },
    "as-04": {
-    "ok": 0.4821,
-    "mal": 0.5179,
+    "ok": 0.6623,
+    "mal": 1.7377,
     "usos": 2
    },
    "s4-experiencia": {
@@ -2440,13 +2578,13 @@
     "usos": 0
    },
    "A12": {
-    "ok": 0.40280000000000005,
-    "mal": 0.3972,
+    "ok": 1.0071,
+    "mal": 0.9929000000000001,
     "usos": 2
    },
    "A13": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.38839999999999997,
+    "mal": 0.41159999999999997,
     "usos": 2
    },
    "A14": {
@@ -2522,13 +2660,13 @@
   },
   "duracion": {
    "medio": {
-    "ok": 2.9534,
-    "mal": 3.2466000000000004,
+    "ok": 3.5576999999999996,
+    "mal": 3.8423000000000003,
     "usos": 9
    },
    "corto": {
-    "ok": 1.2143,
-    "mal": 1.1857,
+    "ok": 1.6026999999999998,
+    "mal": 1.5973,
     "usos": 5
    },
    "largo": {
@@ -2539,8 +2677,8 @@
   },
   "tema": {
    "bosque": {
-    "ok": 0.3869,
-    "mal": 0.3131,
+    "ok": 0.491,
+    "mal": 0.409,
     "usos": 3
    },
    "grafito": {
@@ -2549,8 +2687,8 @@
     "usos": 5
    },
    "noche": {
-    "ok": 0.5424,
-    "mal": 0.5576,
+    "ok": 0.8445,
+    "mal": 0.8555,
     "usos": 4
    },
    "petroleo": {
@@ -2564,8 +2702,8 @@
     "usos": 0
    },
    "oceano": {
-    "ok": 0.2143,
-    "mal": 0.2857,
+    "ok": 0.3044,
+    "mal": 0.3956,
     "usos": 2
    }
   },
@@ -2576,18 +2714,18 @@
     "usos": 3
    },
    "suave": {
-    "ok": 0.4227,
-    "mal": 0.47729999999999995,
+    "ok": 0.5128,
+    "mal": 0.5871999999999999,
     "usos": 5
    },
    "zoom": {
-    "ok": 1.2473,
-    "mal": 1.4527000000000003,
+    "ok": 1.5014,
+    "mal": 1.6986000000000003,
     "usos": 8
    },
    "nitido": {
-    "ok": 0.1014,
-    "mal": 0.0986,
+    "ok": 0.2535,
+    "mal": 0.2465,
     "usos": 1
    }
   },
@@ -2598,8 +2736,8 @@
     "usos": 5
    },
    "puntos": {
-    "ok": 0.8710999999999999,
-    "mal": 1.0289,
+    "ok": 1.0211,
+    "mal": 1.1788999999999998,
     "usos": 5
    },
    "anillos": {
@@ -2608,15 +2746,15 @@
     "usos": 3
    },
    "rejilla": {
-    "ok": 0.1014,
-    "mal": 0.0986,
+    "ok": 0.4477,
+    "mal": 0.4523,
     "usos": 4
    }
   },
   "variante:as-01": {
    "1": {
-    "ok": 0.2857,
-    "mal": 0.2143,
+    "ok": 0.38980000000000004,
+    "mal": 0.3102,
     "usos": 2
    },
    "0": {
@@ -2627,8 +2765,8 @@
   },
   "variante:pi-01": {
    "0": {
-    "ok": 0.2857,
-    "mal": 0.2143,
+    "ok": 0.3758,
+    "mal": 0.3242,
     "usos": 2
    },
    "2": {
@@ -2637,15 +2775,15 @@
     "usos": 1
    },
    "1": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1041,
+    "mal": 0.0959,
     "usos": 1
    }
   },
   "variante:as-08": {
    "0": {
-    "ok": 1.3310000000000002,
-    "mal": 1.2690000000000001,
+    "ok": 1.8273000000000004,
+    "mal": 1.7727000000000002,
     "usos": 9
    }
   },
@@ -2663,8 +2801,8 @@
   },
   "voz": {
    "vendedor:mujer": {
-    "ok": 2.2146999999999997,
-    "mal": 2.5853,
+    "ok": 3.2074,
+    "mal": 3.5926000000000005,
     "usos": 9
    },
    "cliente:mujer": {
@@ -2685,20 +2823,20 @@
   },
   "variante:as-04": {
    "0": {
-    "ok": 0.241,
-    "mal": 0.259,
+    "ok": 0.3311,
+    "mal": 0.3689,
     "usos": 2
    }
   },
   "variante:as-05": {
    "1": {
-    "ok": 0.5834,
-    "mal": 0.6166,
+    "ok": 0.7355,
+    "mal": 0.7645000000000001,
     "usos": 3
    },
    "0": {
-    "ok": 0.3619,
-    "mal": 0.3381,
+    "ok": 0.5119,
+    "mal": 0.4881,
     "usos": 2
    }
   },
@@ -2763,20 +2901,20 @@
   },
   "variante:pi-02": {
    "0": {
-    "ok": 0.3291,
-    "mal": 0.3709,
+    "ok": 0.4812,
+    "mal": 0.5188,
     "usos": 2
    },
    "1": {
-    "ok": 0.3619,
-    "mal": 0.3381,
+    "ok": 0.5119,
+    "mal": 0.4881,
     "usos": 2
    }
   },
   "variante:as-03": {
    "0": {
-    "ok": 0.3619,
-    "mal": 0.3381,
+    "ok": 0.5119,
+    "mal": 0.4881,
     "usos": 2
    }
   },
@@ -2841,8 +2979,8 @@
   },
   "variante:as-02": {
    "0": {
-    "ok": 0.3291,
-    "mal": 0.3709,
+    "ok": 0.4812,
+    "mal": 0.5188,
     "usos": 2
    },
    "1": {
@@ -2872,8 +3010,8 @@
     "usos": 0
    },
    "1": {
-    "ok": 0.20140000000000002,
-    "mal": 0.1986,
+    "ok": 0.5035000000000001,
+    "mal": 0.49650000000000005,
     "usos": 2
    }
   },
@@ -2937,6 +3075,14 @@
    "b": "as-03",
    "pb": 0.4929,
    "gana": "empate"
+  },
+  {
+   "par": "20261212-A13",
+   "a": "as-01",
+   "pa": 0.5204,
+   "b": "as-04",
+   "pb": 0.4541,
+   "gana": "as-01"
   }
  ]
 }
