@@ -128,8 +128,39 @@ def armar_spec(rid, frases, variantes, tiempos, dur, publico, c, estilo=None, vo
     if caps:
         caps[0][0] = -0.3   # el primer subtítulo también está desde el cuadro 0
     sp = {"id": rid, "dur": dur, "marca_desde": -1, "caps": caps, "scenes": scenes, "marca": c.get("marca_" + publico, "")}
-    sp.update(estilo or {})
+    sp.update({k: v for k, v in (estilo or {}).items() if k not in ("persona", "lado")})
+    quien = (estilo or {}).get("persona")
+    if quien and quien != "sin":
+        sp["persona"] = persona_spec(quien, tiempos, (estilo or {}).get("lado", "der"))
     return sp
+
+
+POSES = ("neutra", "duda", "senala", "sonrie")
+
+
+def persona_spec(quien, tiempos, lado):
+    """La persona de apoyo cambia de pose con cada frase: duda en el gancho, sonrisa en el cierre, señala/explica en el medio."""
+    medio = ["senala", "neutra"]
+    poses = []
+    for i, (t0, d) in enumerate(tiempos):
+        pose = "duda" if i == 0 else ("sonrie" if i == len(tiempos) - 1 else medio[(i - 1) % 2])
+        poses.append([-1 if i == 0 else round(t0 - 0.1, 2), pose])
+    base = "img/persona/%s/" % quien
+    return {"fotos": {p: base + p + ".jpg" for p in POSES}, "mates": {p: base + p + "_matte.png" for p in POSES},
+            "poses": poses, "lado": lado, "h": 1380}
+
+
+def personas_para(c, voz, publico):
+    """Personas disponibles para esta voz y este público (config.json → persona)."""
+    P = c.get("persona", {})
+    if not P.get("activo"):
+        return []
+    out = []
+    for k, v in P.get("personas", {}).items():
+        if voz in v.get("voces", ["mujer"]) and publico in v.get("publicos", [publico]) and \
+                all(os.path.exists(os.path.join(MOTOR, "img", "persona", k, p + ".jpg")) for p in POSES):
+            out.append(k)
+    return out
 
 
 class SolapeError(Exception):
@@ -141,7 +172,11 @@ def render(rid, spec, audio, destino):
     os.makedirs(os.path.join(MOTOR, "spec"), exist_ok=True)
     with open(os.path.join(MOTOR, "spec", rid + ".js"), "w", encoding="utf-8") as f:
         f.write("window.SPEC=" + json.dumps(spec, ensure_ascii=False) + ";")
-    html = open(os.path.join(MOTOR, "sumate.html"), encoding="utf-8").read().replace("__ID__", rid)
+    if os.path.exists(os.path.join(MOTOR, "persona.js")):   # paletas completas, fondos y persona de apoyo
+        from .motor_estilos import generar
+        html = generar(MOTOR).replace("__ID__", rid)
+    else:
+        html = open(os.path.join(MOTOR, "sumate.html"), encoding="utf-8").read().replace("__ID__", rid)
     pagina = os.path.join(MOTOR, "_%s.html" % rid)
     open(pagina, "w", encoding="utf-8").write(html)
     chrome = os.environ.get("CHROME", "/usr/bin/google-chrome")
@@ -272,6 +307,12 @@ def producir_uno(c, est, hora, programado, forzar=None):
                                         if len(opciones_voz) > 1 else opciones_voz[0])
     if voz not in opciones_voz:
         voz = opciones_voz[0]
+    # fondo, persona de apoyo y de qué lado: también se aprenden (y varían para que ningún reel parezca plantilla)
+    estilo["fondo"] = aprender.elegir(est, "fondo", E.get("fondos", ["degrade"]))
+    quienes = personas_para(c, voz, publico)
+    estilo["persona"] = aprender.elegir(est, "persona", quienes + ["sin"]) if quienes else "sin"
+    if estilo["persona"] != "sin":
+        estilo["lado"] = aprender.elegir(est, "lado", ["der", "izq"])
     audio = os.path.join(SALIDA, rid + ".m4a")
     tiempos, dur, musica = armar_audio(frases, audio, c, voz)
     video = os.path.join(SALIDA, rid + ".mp4")
@@ -286,6 +327,10 @@ def producir_uno(c, est, hora, programado, forzar=None):
             variantes = [random.randrange(len(BANCO[f]["variantes"])) for f in frases]
             if intento >= 2:
                 estilo["anim"] = "suave"   # la animación más quieta nunca se pisa
+            if intento == 3 and estilo.get("persona", "sin") != "sin":
+                estilo["lado"] = "izq" if estilo.get("lado") == "der" else "der"
+            if intento >= 4:
+                estilo["persona"] = "sin"; estilo.pop("lado", None)
             clave = ek + ":" + ",".join(map(str, variantes))
     else:
         raise RuntimeError("No encontré un diseño sin superposiciones para " + ek)
@@ -297,7 +342,8 @@ def producir_uno(c, est, hora, programado, forzar=None):
     if forzar:
         trial = forzar.get("trial", trial)
     brazos = [["estructura", ek.split("/")[0]], ["gancho", frases[0]], ["duracion", aprender.bucket_duracion(dur)], ["hora", hora], ["voz", publico + ":" + voz],
-              ["tema", estilo["tema"]], ["anim", estilo["anim"]], ["deco", estilo["deco"]]] + \
+              ["tema", estilo["tema"]], ["anim", estilo["anim"]], ["deco", estilo["deco"]], ["fondo", estilo["fondo"]],
+              ["persona", estilo.get("persona", "sin")]] + ([["lado", estilo["lado"]]] if estilo.get("lado") else []) + \
              [["variante:" + f, str(v)] for f, v in zip(frases, variantes)]
     for g, k in brazos:
         aprender.marcar_uso(est, g, k)
