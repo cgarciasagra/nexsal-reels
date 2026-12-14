@@ -28,6 +28,9 @@ jobs:
       META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
       META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
       NEXSAL_REELS_CLAVE: ${{ secrets.NEXSAL_REELS_CLAVE }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
