@@ -91,13 +91,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 14,
+    "views": 15,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 5,
     "saved": 0,
-    "avg_ms": 4410,
+    "avg_ms": 4210,
     "_error": null
    },
    "metricas_24h": {
@@ -637,7 +637,20 @@
     "comentarios_clave": 0,
     "conversiones": 0
    },
-   "puntaje_72h": 0.4286
+   "puntaje_72h": 0.4286,
+   "metricas_7d": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   }
   },
   "20261207-063547-A10": {
    "id": "20261207-063547-A10",
@@ -784,7 +797,20 @@
     "comentarios_clave": 0,
     "conversiones": 0
    },
-   "puntaje_72h": 0.5238
+   "puntaje_72h": 0.5238,
+   "metricas_7d": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 14441,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   }
   },
   "20261208-061250-V1": {
    "id": "20261208-061250-V1",
@@ -1329,13 +1355,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 246,
+    "views": 247,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 1693,
+    "avg_ms": 1720,
     "_error": null
    },
    "metricas_24h": {
@@ -1483,13 +1509,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 15,
+    "views": 16,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 1881,
+    "avg_ms": 1848,
     "_error": null
    },
    "metricas_24h": {
@@ -1638,13 +1664,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 46,
+    "views": 47,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2259,
+    "avg_ms": 2246,
     "_error": null
    },
    "metricas_24h": {
@@ -1776,17 +1802,17 @@
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1070,
+    "ig_reels_avg_watch_time": 2352,
     "reels_skip_rate": 100
    },
    "metricas_fb_hoy": {
-    "views": 2,
+    "views": 3,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2904,
+    "avg_ms": 2447,
     "_error": null
    },
    "metricas_24h": {
@@ -1805,8 +1831,23 @@
    "puntaje_24h": 0.5,
    "puntaje": 0.5,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "reach": 4,
+    "views": 4,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2352,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5
   },
   "20261211-065537-C9": {
    "id": "20261211-065537-C9",
@@ -1912,13 +1953,13 @@
     "reels_skip_rate": 100
    },
    "metricas_fb_hoy": {
-    "views": 111,
+    "views": 112,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 1647,
+    "avg_ms": 1652,
     "_error": null
    },
    "metricas_24h": {
@@ -1937,8 +1978,23 @@
    "puntaje_24h": 0.506,
    "puntaje": 0.506,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "reach": 5,
+    "views": 6,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1467,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.506
   },
   "20261212-062805-A13": {
    "id": "20261212-062805-A13",
@@ -2039,13 +2095,13 @@
     "reels_skip_rate": 33.3
    },
    "metricas_fb_hoy": {
-    "views": 245,
+    "views": 248,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2182,
+    "avg_ms": 2224,
     "_error": null
    },
    "metricas_24h": {
@@ -2163,17 +2219,17 @@
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
+    "ig_reels_avg_watch_time": 6200,
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 9,
+    "views": 10,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 1012,
+    "avg_ms": 1053,
     "_error": null
    },
    "metricas_24h": {
@@ -2295,26 +2351,44 @@
    "facebook_id": "2266946280916938",
    "conversiones": 0,
    "metricas_hoy": {
-    "reach": 0,
-    "views": 0,
+    "reach": 2,
+    "views": 3,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "reels_skip_rate": 0
+    "ig_reels_avg_watch_time": 8155,
+    "reels_skip_rate": 33.3
    },
    "metricas_fb_hoy": {
-    "views": 16,
+    "views": 20,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 1682,
+    "avg_ms": 2296,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 2,
+    "views": 3,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8155,
+    "reels_skip_rate": 33.3,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5429,
+   "puntaje": 0.5429,
+   "acreditado": [
+    "24h"
+   ]
   },
   "20261213-065225-V3": {
    "id": "20261213-065225-V3",
@@ -2409,26 +2483,44 @@
    "facebook_id": "1872002653813215",
    "conversiones": 0,
    "metricas_hoy": {
-    "reach": 7,
-    "views": 12,
+    "reach": 9,
+    "views": 13,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4119,
-    "reels_skip_rate": 63.6
+    "ig_reels_avg_watch_time": 4026,
+    "reels_skip_rate": 75
    },
    "metricas_fb_hoy": {
-    "views": 0,
+    "views": 8,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 0,
+    "avg_ms": 10723,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 9,
+    "views": 13,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4026,
+    "reels_skip_rate": 75,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5446,
+   "puntaje": 0.5446,
+   "acreditado": [
+    "24h"
+   ]
   },
   "20261214-072734-E7": {
    "id": "20261214-072734-E7",
@@ -2529,7 +2621,29 @@
    "permalink": "https://www.instagram.com/reel/Dg7xUq6iwK6/",
    "facebook_id": "3047028275644964",
    "youtube_id": "97tiH7-oAQA",
-   "youtube_publicado": "2026-12-14T12:26:19-03:00"
+   "youtube_publicado": "2026-12-14T12:26:19-03:00",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 9,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 1423,
+    "_error": null
+   }
   },
   "20261214-072827-E7-em-02": {
    "id": "20261214-072827-E7-em-02",
@@ -2630,31 +2744,53 @@
    "permalink": "https://www.instagram.com/reel/Dg8qJ6lBjB8/",
    "facebook_id": "1181631497685383",
    "youtube_id": "e6FyOucfe7E",
-   "youtube_publicado": "2026-12-14T20:42:46-03:00"
+   "youtube_publicado": "2026-12-14T20:42:46-03:00",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7595,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 12,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 1797,
+    "_error": null
+   }
   }
  },
  "brazos": {
   "hora": {
    "12:30": {
-    "ok": 2.3256,
-    "mal": 2.4744,
+    "ok": 2.8428,
+    "mal": 2.9572,
     "usos": 8
    },
    "19:30": {
-    "ok": 1.6381,
-    "mal": 1.7619,
+    "ok": 1.9417,
+    "mal": 2.0583,
     "usos": 5
    },
    "21:30": {
-    "ok": 2.1457,
-    "mal": 2.2543,
+    "ok": 2.3635,
+    "mal": 2.4365,
     "usos": 6
    }
   },
   "gancho": {
    "s4-plataforma": {
-    "ok": 0.4048,
-    "mal": 1.5952,
+    "ok": 0.6226,
+    "mal": 1.7773999999999999,
     "usos": 2
    },
    "s4-cuantoganas": {
@@ -2663,8 +2799,8 @@
     "usos": 1
    },
    "as-01": {
-    "ok": 1.9796,
-    "mal": 0.8204,
+    "ok": 2.2796,
+    "mal": 1.1204,
     "usos": 3
    },
    "as-02": {
@@ -2693,8 +2829,8 @@
     "usos": 0
    },
    "cl-02": {
-    "ok": 0.2024,
-    "mal": 0.1976,
+    "ok": 0.506,
+    "mal": 0.494,
     "usos": 1
    },
    "cl-03": {
@@ -2703,8 +2839,8 @@
     "usos": 1
    },
    "cl-04": {
-    "ok": 0.4286,
-    "mal": 0.5714,
+    "ok": 0.6457999999999999,
+    "mal": 0.7542,
     "usos": 2
    },
    "em-01": {
@@ -2730,13 +2866,13 @@
     "usos": 0
    },
    "V3": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2178,
+    "mal": 0.1822,
     "usos": 1
    },
    "A1": {
-    "ok": 0.7714000000000001,
-    "mal": 0.6286,
+    "ok": 1.0714000000000001,
+    "mal": 0.9286000000000001,
     "usos": 2
    },
    "A2": {
@@ -2825,8 +2961,8 @@
     "usos": 0
    },
    "C4": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2172,
+    "mal": 0.1828,
     "usos": 1
    },
    "C5": {
@@ -2850,8 +2986,8 @@
     "usos": 1
    },
    "C9": {
-    "ok": 0.2024,
-    "mal": 0.1976,
+    "ok": 0.506,
+    "mal": 0.494,
     "usos": 1
    },
    "C10": {
@@ -2917,25 +3053,25 @@
   },
   "duracion": {
    "medio": {
-    "ok": 3.5576999999999996,
-    "mal": 3.8423000000000003,
+    "ok": 4.0790999999999995,
+    "mal": 4.3209,
     "usos": 11
    },
    "corto": {
-    "ok": 1.6026999999999998,
-    "mal": 1.5973,
+    "ok": 1.9026999999999998,
+    "mal": 1.8973,
     "usos": 5
    },
    "largo": {
-    "ok": 0.9490000000000001,
-    "mal": 1.051,
+    "ok": 1.1662000000000001,
+    "mal": 1.2338,
     "usos": 3
    }
   },
   "tema": {
    "bosque": {
-    "ok": 0.491,
-    "mal": 0.409,
+    "ok": 0.6428,
+    "mal": 0.5571999999999999,
     "usos": 3
    },
    "grafito": {
@@ -2944,13 +3080,13 @@
     "usos": 5
    },
    "noche": {
-    "ok": 0.8445,
-    "mal": 0.8555,
+    "ok": 0.9945,
+    "mal": 1.0055,
     "usos": 4
    },
    "petroleo": {
-    "ok": 0.2619,
-    "mal": 0.2381,
+    "ok": 0.47940000000000005,
+    "mal": 0.42060000000000003,
     "usos": 3
    },
    "violeta": {
@@ -2971,13 +3107,13 @@
     "usos": 4
    },
    "suave": {
-    "ok": 0.5128,
-    "mal": 0.5871999999999999,
+    "ok": 0.9232,
+    "mal": 0.9768,
     "usos": 5
    },
    "zoom": {
-    "ok": 1.5014,
-    "mal": 1.6986000000000003,
+    "ok": 1.6103,
+    "mal": 1.7897000000000003,
     "usos": 9
    },
    "nitido": {
@@ -2993,18 +3129,18 @@
     "usos": 6
    },
    "puntos": {
-    "ok": 1.0211,
-    "mal": 1.1788999999999998,
+    "ok": 1.1710999999999998,
+    "mal": 1.3288999999999997,
     "usos": 6
    },
    "anillos": {
-    "ok": 0.3614,
-    "mal": 0.3386,
+    "ok": 0.6218,
+    "mal": 0.5782,
     "usos": 3
    },
    "rejilla": {
-    "ok": 0.4477,
-    "mal": 0.4523,
+    "ok": 0.5566,
+    "mal": 0.5434,
     "usos": 4
    }
   },
@@ -3015,8 +3151,8 @@
     "usos": 2
    },
    "0": {
-    "ok": 0.1,
-    "mal": 0.1,
+    "ok": 0.25,
+    "mal": 0.25,
     "usos": 1
    }
   },
@@ -3027,8 +3163,8 @@
     "usos": 2
    },
    "2": {
-    "ok": 0.1,
-    "mal": 0.1,
+    "ok": 0.25,
+    "mal": 0.25,
     "usos": 1
    },
    "1": {
@@ -3039,8 +3175,8 @@
   },
   "variante:as-08": {
    "0": {
-    "ok": 1.8273000000000004,
-    "mal": 1.7727000000000002,
+    "ok": 1.9773000000000003,
+    "mal": 1.9227,
     "usos": 9
    }
   },
@@ -3058,23 +3194,23 @@
   },
   "voz": {
    "vendedor:mujer": {
-    "ok": 3.2074,
-    "mal": 3.5926000000000005,
+    "ok": 3.4252,
+    "mal": 3.7748000000000004,
     "usos": 9
    },
    "cliente:mujer": {
-    "ok": 0.4286,
-    "mal": 0.5714,
+    "ok": 0.6457999999999999,
+    "mal": 0.7542,
     "usos": 2
    },
    "cliente:hombre": {
-    "ok": 0.7228,
-    "mal": 0.6772,
+    "ok": 1.0264,
+    "mal": 0.9736,
     "usos": 2
    },
    "vendedor:hombre": {
-    "ok": 1.1792,
-    "mal": 1.2207999999999999,
+    "ok": 1.4792,
+    "mal": 1.5208,
     "usos": 3
    },
    "embajador:hombre": {
@@ -3118,8 +3254,8 @@
   },
   "variante:cl-04": {
    "0": {
-    "ok": 0.2143,
-    "mal": 0.2857,
+    "ok": 0.32289999999999996,
+    "mal": 0.3771,
     "usos": 2
    }
   },
@@ -3130,8 +3266,8 @@
     "usos": 2
    },
    "1": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1086,
+    "mal": 0.0914,
     "usos": 1
    }
   },
@@ -3142,8 +3278,8 @@
     "usos": 1
    },
    "1": {
-    "ok": 0.1012,
-    "mal": 0.0988,
+    "ok": 0.253,
+    "mal": 0.247,
     "usos": 1
    }
   },
@@ -3156,8 +3292,8 @@
   },
   "variante:cl-09": {
    "0": {
-    "ok": 0.5757,
-    "mal": 0.6243,
+    "ok": 0.8361000000000001,
+    "mal": 0.8639,
     "usos": 4
    }
   },
@@ -3182,8 +3318,8 @@
   },
   "variante:s4-plataforma": {
    "0": {
-    "ok": 0.2024,
-    "mal": 0.2976,
+    "ok": 0.3113,
+    "mal": 0.3887,
     "usos": 2
    }
   },
@@ -3201,8 +3337,8 @@
   },
   "variante:s4-creatucuenta": {
    "0": {
-    "ok": 0.4239,
-    "mal": 0.5761,
+    "ok": 0.5327999999999999,
+    "mal": 0.6671999999999999,
     "usos": 3
    }
   },
@@ -3215,8 +3351,8 @@
   },
   "variante:cl-07": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1086,
+    "mal": 0.0914,
     "usos": 1
    },
    "1": {
@@ -3234,8 +3370,8 @@
   },
   "variante:cl-12": {
    "0": {
-    "ok": 0.3614,
-    "mal": 0.3386,
+    "ok": 0.6218,
+    "mal": 0.5782,
     "usos": 3
    }
   },
@@ -3279,8 +3415,8 @@
   },
   "variante:cl-02": {
    "0": {
-    "ok": 0.1012,
-    "mal": 0.0988,
+    "ok": 0.253,
+    "mal": 0.247,
     "usos": 1
    },
    "1": {
@@ -3291,15 +3427,15 @@
   },
   "variante:s4-tugente": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1089,
+    "mal": 0.0911,
     "usos": 1
    }
   },
   "variante:s4-pagounico": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1089,
+    "mal": 0.0911,
     "usos": 1
    }
   },
