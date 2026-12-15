@@ -2767,6 +2767,212 @@
     "avg_ms": 1797,
     "_error": null
    }
+  },
+  "20261215-070416-A5": {
+   "id": "20261215-070416-A5",
+   "estado": "pendiente",
+   "creado": "2026-12-15T07:05:29-03:00",
+   "programado": "2026-12-15T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "vendedor",
+   "estructura": "A5",
+   "frases": [
+    "as-01",
+    "as-05",
+    "pi-03",
+    "pi-04",
+    "pi-05",
+    "as-09"
+   ],
+   "variantes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "combinacion": "A5:0,0,0,0,0,0",
+   "duracion": 19.55,
+   "voz": "mujer",
+   "estilo": {
+    "tema": "medianoche",
+    "anim": "deslizar",
+    "deco": "puntos",
+    "fondo": "foco",
+    "persona": "sin"
+   },
+   "caption": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #busquedalaboral #ingresoextra #argentina #caba",
+   "caption_fb": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261215070416\n\nActividad independiente, por comisión · Mayores de 18\n\n#trabajodesdecasa #busquedalaboral #ingresoextra #argentina #caba",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261215070416",
+   "ciudad": "CABA",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "A5"
+    ],
+    [
+     "gancho",
+     "as-01"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "tema",
+     "medianoche"
+    ],
+    [
+     "anim",
+     "deslizar"
+    ],
+    [
+     "deco",
+     "puntos"
+    ],
+    [
+     "fondo",
+     "foco"
+    ],
+    [
+     "persona",
+     "sin"
+    ],
+    [
+     "variante:as-01",
+     "0"
+    ],
+    [
+     "variante:as-05",
+     "0"
+    ],
+    [
+     "variante:pi-03",
+     "0"
+    ],
+    [
+     "variante:pi-04",
+     "0"
+    ],
+    [
+     "variante:pi-05",
+     "0"
+    ],
+    [
+     "variante:as-09",
+     "0"
+    ]
+   ],
+   "issue": 20,
+   "asset": "20261215-070416-A5.mp4"
+  },
+  "20261215-070532-A10": {
+   "id": "20261215-070532-A10",
+   "estado": "pendiente",
+   "creado": "2026-12-15T07:06:18-03:00",
+   "programado": "2026-12-15T19:30:00-03:00",
+   "hora": "19:30",
+   "publico": "vendedor",
+   "estructura": "A10",
+   "frases": [
+    "as-03",
+    "as-05",
+    "pi-02",
+    "as-08"
+   ],
+   "variantes": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "combinacion": "A10:0,0,0,0",
+   "duracion": 14.41,
+   "voz": "hombre",
+   "estilo": {
+    "tema": "petroleo",
+    "anim": "nitido",
+    "deco": "puntos",
+    "fondo": "foco",
+    "persona": "sin"
+   },
+   "caption": "Ingreso extra con tus horarios 👇\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#busquedalaboral #argentina #empleo #asesorcomercial #corrientes",
+   "caption_fb": "Ingreso extra con tus horarios 👇\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261215070532\n\nActividad independiente, por comisión · Mayores de 18\n\n#busquedalaboral #argentina #empleo #asesorcomercial #corrientes",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261215070532",
+   "ciudad": "Corrientes",
+   "trial": false,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "A10"
+    ],
+    [
+     "gancho",
+     "as-03"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "19:30"
+    ],
+    [
+     "voz",
+     "vendedor:hombre"
+    ],
+    [
+     "tema",
+     "petroleo"
+    ],
+    [
+     "anim",
+     "nitido"
+    ],
+    [
+     "deco",
+     "puntos"
+    ],
+    [
+     "fondo",
+     "foco"
+    ],
+    [
+     "persona",
+     "sin"
+    ],
+    [
+     "variante:as-03",
+     "0"
+    ],
+    [
+     "variante:as-05",
+     "0"
+    ],
+    [
+     "variante:pi-02",
+     "0"
+    ],
+    [
+     "variante:as-08",
+     "0"
+    ]
+   ],
+   "issue": 21,
+   "asset": "20261215-070532-A10.mp4"
   }
  },
  "brazos": {
@@ -2774,12 +2980,12 @@
    "12:30": {
     "ok": 2.8428,
     "mal": 2.9572,
-    "usos": 8
+    "usos": 9
    },
    "19:30": {
     "ok": 1.9417,
     "mal": 2.0583,
-    "usos": 5
+    "usos": 6
    },
    "21:30": {
     "ok": 2.3635,
@@ -2801,7 +3007,7 @@
    "as-01": {
     "ok": 2.2796,
     "mal": 1.1204,
-    "usos": 3
+    "usos": 4
    },
    "as-02": {
     "ok": 0.9625,
@@ -2811,7 +3017,7 @@
    "as-03": {
     "ok": 1.0238,
     "mal": 0.9762,
-    "usos": 2
+    "usos": 3
    },
    "as-04": {
     "ok": 0.6623,
@@ -2893,7 +3099,7 @@
    "A5": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "A6": {
     "ok": 0.0,
@@ -2918,7 +3124,7 @@
    "A10": {
     "ok": 0.5238,
     "mal": 0.4762,
-    "usos": 1
+    "usos": 2
    },
    "A11": {
     "ok": 0.0,
@@ -3055,7 +3261,7 @@
    "medio": {
     "ok": 4.0790999999999995,
     "mal": 4.3209,
-    "usos": 11
+    "usos": 13
    },
    "corto": {
     "ok": 1.9026999999999998,
@@ -3087,7 +3293,7 @@
    "petroleo": {
     "ok": 0.47940000000000005,
     "mal": 0.42060000000000003,
-    "usos": 3
+    "usos": 4
    },
    "violeta": {
     "ok": 0.0,
@@ -3098,13 +3304,18 @@
     "ok": 0.3044,
     "mal": 0.3956,
     "usos": 4
+   },
+   "medianoche": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "anim": {
    "deslizar": {
     "ok": 0.7869,
     "mal": 0.7131000000000001,
-    "usos": 4
+    "usos": 5
    },
    "suave": {
     "ok": 0.9232,
@@ -3119,7 +3330,7 @@
    "nitido": {
     "ok": 0.2535,
     "mal": 0.2465,
-    "usos": 1
+    "usos": 2
    }
   },
   "deco": {
@@ -3131,7 +3342,7 @@
    "puntos": {
     "ok": 1.1710999999999998,
     "mal": 1.3288999999999997,
-    "usos": 6
+    "usos": 8
    },
    "anillos": {
     "ok": 0.6218,
@@ -3153,7 +3364,7 @@
    "0": {
     "ok": 0.25,
     "mal": 0.25,
-    "usos": 1
+    "usos": 2
    }
   },
   "variante:pi-01": {
@@ -3177,14 +3388,14 @@
    "0": {
     "ok": 1.9773000000000003,
     "mal": 1.9227,
-    "usos": 9
+    "usos": 10
    }
   },
   "variante:pi-03": {
    "0": {
     "ok": 0.241,
     "mal": 0.259,
-    "usos": 1
+    "usos": 2
    },
    "1": {
     "ok": 0.241,
@@ -3196,7 +3407,7 @@
    "vendedor:mujer": {
     "ok": 3.4252,
     "mal": 3.7748000000000004,
-    "usos": 9
+    "usos": 10
    },
    "cliente:mujer": {
     "ok": 0.6457999999999999,
@@ -3211,7 +3422,7 @@
    "vendedor:hombre": {
     "ok": 1.4792,
     "mal": 1.5208,
-    "usos": 3
+    "usos": 4
    },
    "embajador:hombre": {
     "ok": 0.0,
@@ -3235,7 +3446,7 @@
    "0": {
     "ok": 0.5119,
     "mal": 0.4881,
-    "usos": 2
+    "usos": 4
    }
   },
   "variante:pi-04": {
@@ -3243,6 +3454,11 @@
     "ok": 0.48200000000000004,
     "mal": 0.518,
     "usos": 2
+   },
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "variante:s4-experiencia": {
@@ -3301,7 +3517,7 @@
    "0": {
     "ok": 0.4812,
     "mal": 0.5188,
-    "usos": 2
+    "usos": 3
    },
    "1": {
     "ok": 0.5119,
@@ -3313,7 +3529,7 @@
    "0": {
     "ok": 0.5119,
     "mal": 0.4881,
-    "usos": 2
+    "usos": 3
    }
   },
   "variante:s4-plataforma": {
@@ -3398,7 +3614,7 @@
    "0": {
     "ok": 0.2277,
     "mal": 0.2723,
-    "usos": 1
+    "usos": 2
    }
   },
   "variante:as-06": {
@@ -3473,6 +3689,42 @@
    }
   },
   "variante:em-02": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "fondo": {
+   "foco": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   },
+   "degrade": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "diagonal": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "bokeh": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   }
+  },
+  "persona": {
+   "sin": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   }
+  },
+  "variante:pi-05": {
    "0": {
     "ok": 0.0,
     "mal": 0.0,
