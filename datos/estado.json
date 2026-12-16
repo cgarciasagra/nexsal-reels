@@ -3239,7 +3239,7 @@
   },
   "20261216-060040-E3-em-02": {
    "id": "20261216-060040-E3-em-02",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-16T06:01:32-03:00",
    "programado": "2026-12-16T19:30:00-03:00",
    "hora": "19:30",
@@ -3273,7 +3273,7 @@
    "caption_fb": "Cobrá por recomendar algo que a tu gente le sirve 👇\n\nTus compañeros pueden pasarse a una prepaga con los aportes de su recibo. Vos compartís tu enlace y cobrás un pago único por cada alta aprobada, según su sueldo.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261216060040\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#recomendaciones #ganardinero #prepaga #trabajo #cordoba",
    "link": "https://nexsal.com.ar/embajadores?src=w-r261216060040",
    "ciudad": "Córdoba",
-   "trial": true,
+   "trial": false,
    "musica": "slick.mp3",
    "brazos": [
     [
@@ -3340,7 +3340,13 @@
    "par_ab": "20261216-E3",
    "issue": 23,
    "asset": "20261216-060040-E3-em-02.mp4",
-   "aprobado_por_silencio": true
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-16T19:57:42-03:00",
+   "media_id": "18122359453797350",
+   "permalink": "https://www.instagram.com/reel/DhBumqchFC9/",
+   "facebook_id": "2403260683753097",
+   "youtube_id": "EOwSs6kcLh4",
+   "youtube_publicado": "2026-12-16T19:57:53-03:00"
   }
  },
  "brazos": {
