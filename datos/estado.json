@@ -3125,6 +3125,214 @@
     "avg_ms": 1383,
     "_error": null
    }
+  },
+  "20261216-055920-E3": {
+   "id": "20261216-055920-E3",
+   "estado": "pendiente",
+   "creado": "2026-12-16T06:00:40-03:00",
+   "programado": "2026-12-16T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "embajador",
+   "estructura": "E3",
+   "frases": [
+    "em-01",
+    "em-06",
+    "em-04",
+    "em-05",
+    "em-07"
+   ],
+   "variantes": [
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "combinacion": "E3:0,1,0,1,0",
+   "duracion": 16.95,
+   "voz": "hombre",
+   "estilo": {
+    "tema": "turquesa",
+    "anim": "deslizar",
+    "deco": "rejilla",
+    "fondo": "bokeh",
+    "persona": "sin"
+   },
+   "caption": "Recomendá y ganá, sin vender nada 🙌\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: nexsal.com.ar/embajadores\n🔗 El link está en nuestro perfil 👆\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#trabajo #recomendaciones #ingresoextra #argentina #jujuy",
+   "caption_fb": "Recomendá y ganá, sin vender nada 🙌\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261216055920\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#trabajo #recomendaciones #ingresoextra #argentina #jujuy",
+   "link": "https://nexsal.com.ar/embajadores?src=w-r261216055920",
+   "ciudad": "Jujuy",
+   "trial": true,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "E3"
+    ],
+    [
+     "gancho",
+     "em-01"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "embajador:hombre"
+    ],
+    [
+     "tema",
+     "turquesa"
+    ],
+    [
+     "anim",
+     "deslizar"
+    ],
+    [
+     "deco",
+     "rejilla"
+    ],
+    [
+     "fondo",
+     "bokeh"
+    ],
+    [
+     "persona",
+     "sin"
+    ],
+    [
+     "variante:em-01",
+     "0"
+    ],
+    [
+     "variante:em-06",
+     "1"
+    ],
+    [
+     "variante:em-04",
+     "0"
+    ],
+    [
+     "variante:em-05",
+     "1"
+    ],
+    [
+     "variante:em-07",
+     "0"
+    ]
+   ],
+   "par_ab": "20261216-E3",
+   "issue": 22,
+   "asset": "20261216-055920-E3.mp4"
+  },
+  "20261216-060040-E3-em-02": {
+   "id": "20261216-060040-E3-em-02",
+   "estado": "pendiente",
+   "creado": "2026-12-16T06:01:32-03:00",
+   "programado": "2026-12-16T19:30:00-03:00",
+   "hora": "19:30",
+   "publico": "embajador",
+   "estructura": "E3/em-02",
+   "frases": [
+    "em-02",
+    "em-06",
+    "em-04",
+    "em-05",
+    "em-07"
+   ],
+   "variantes": [
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "combinacion": "E3/em-02:0,1,0,1,0",
+   "duracion": 17.68,
+   "voz": "hombre",
+   "estilo": {
+    "tema": "terracota",
+    "anim": "deslizar",
+    "deco": "lineas",
+    "fondo": "foco",
+    "persona": "sin"
+   },
+   "caption": "Cobrá por recomendar algo que a tu gente le sirve 👇\n\nTus compañeros pueden pasarse a una prepaga con los aportes de su recibo. Vos compartís tu enlace y cobrás un pago único por cada alta aprobada, según su sueldo.\n\n👉 Creá tu panel de Embajador: nexsal.com.ar/embajadores\n🔗 El link está en nuestro perfil 👆\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#recomendaciones #ganardinero #prepaga #trabajo #cordoba",
+   "caption_fb": "Cobrá por recomendar algo que a tu gente le sirve 👇\n\nTus compañeros pueden pasarse a una prepaga con los aportes de su recibo. Vos compartís tu enlace y cobrás un pago único por cada alta aprobada, según su sueldo.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261216060040\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#recomendaciones #ganardinero #prepaga #trabajo #cordoba",
+   "link": "https://nexsal.com.ar/embajadores?src=w-r261216060040",
+   "ciudad": "Córdoba",
+   "trial": true,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "E3"
+    ],
+    [
+     "gancho",
+     "em-02"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "19:30"
+    ],
+    [
+     "voz",
+     "embajador:hombre"
+    ],
+    [
+     "tema",
+     "terracota"
+    ],
+    [
+     "anim",
+     "deslizar"
+    ],
+    [
+     "deco",
+     "lineas"
+    ],
+    [
+     "fondo",
+     "foco"
+    ],
+    [
+     "persona",
+     "sin"
+    ],
+    [
+     "variante:em-02",
+     "0"
+    ],
+    [
+     "variante:em-06",
+     "1"
+    ],
+    [
+     "variante:em-04",
+     "0"
+    ],
+    [
+     "variante:em-05",
+     "1"
+    ],
+    [
+     "variante:em-07",
+     "0"
+    ]
+   ],
+   "par_ab": "20261216-E3",
+   "issue": 23,
+   "asset": "20261216-060040-E3-em-02.mp4"
   }
  },
  "brazos": {
@@ -3132,12 +3340,12 @@
    "12:30": {
     "ok": 3.3571999999999997,
     "mal": 3.4428,
-    "usos": 9
+    "usos": 10
    },
    "19:30": {
     "ok": 2.1147,
     "mal": 2.2853,
-    "usos": 6
+    "usos": 7
    },
    "21:30": {
     "ok": 2.6757,
@@ -3204,12 +3412,12 @@
    "em-01": {
     "ok": 0.1815,
     "mal": 0.2185,
-    "usos": 1
+    "usos": 2
    },
    "em-02": {
     "ok": 0.173,
     "mal": 0.227,
-    "usos": 1
+    "usos": 2
    }
   },
   "estructura": {
@@ -3376,7 +3584,7 @@
    "E3": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 2
    },
    "E4": {
     "ok": 0.0,
@@ -3413,7 +3621,7 @@
    "medio": {
     "ok": 4.433599999999999,
     "mal": 4.7664,
-    "usos": 13
+    "usos": 15
    },
    "corto": {
     "ok": 2.5477999999999996,
@@ -3461,13 +3669,23 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "turquesa": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "terracota": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "anim": {
    "deslizar": {
     "ok": 0.8777,
     "mal": 0.8223,
-    "usos": 5
+    "usos": 7
    },
    "suave": {
     "ok": 1.0897000000000001,
@@ -3489,7 +3707,7 @@
    "lineas": {
     "ok": 1.3109000000000002,
     "mal": 1.3891,
-    "usos": 6
+    "usos": 7
    },
    "puntos": {
     "ok": 1.2618999999999998,
@@ -3504,7 +3722,7 @@
    "rejilla": {
     "ok": 0.8792,
     "mal": 0.8208000000000001,
-    "usos": 4
+    "usos": 5
    }
   },
   "variante:as-01": {
@@ -3579,7 +3797,7 @@
    "embajador:hombre": {
     "ok": 0.3545,
     "mal": 0.4455,
-    "usos": 2
+    "usos": 4
    }
   },
   "variante:as-04": {
@@ -3824,6 +4042,11 @@
     "ok": 0.0908,
     "mal": 0.1092,
     "usos": 1
+   },
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "variante:em-06": {
@@ -3831,27 +4054,32 @@
     "ok": 0.1773,
     "mal": 0.2227,
     "usos": 2
+   },
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
    }
   },
   "variante:em-07": {
    "0": {
     "ok": 0.1773,
     "mal": 0.2227,
-    "usos": 2
+    "usos": 4
    }
   },
   "variante:em-02": {
    "0": {
     "ok": 0.0865,
     "mal": 0.1135,
-    "usos": 1
+    "usos": 2
    }
   },
   "fondo": {
    "foco": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "degrade": {
     "ok": 0.0,
@@ -3866,14 +4094,14 @@
    "bokeh": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "persona": {
    "sin": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 4
    }
   },
   "variante:pi-05": {
@@ -3881,6 +4109,25 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   }
+  },
+  "variante:em-05": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   }
+  },
+  "variante:em-04": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
    }
   }
  },
