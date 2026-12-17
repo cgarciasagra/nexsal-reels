@@ -317,9 +317,12 @@ def _imagen(prompt, E):
     url = "https://api.cloudflare.com/client/v4/accounts/%s/ai/run/%s" % (os.environ["CLOUDFLARE_ACCOUNT_ID"].strip(), E["modelo"])
     r = requests.post(url, headers={"Authorization": "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"].strip()},
                       json={"prompt": prompt, "steps": E["pasos"]}, timeout=180)
-    if r.status_code == 429 or "allocation" in r.text.lower() or "4006" in r.text:
+    # el cupo agotado se mira SOLO en las respuestas con error (una imagen buena en base64 puede contener cualquier texto)
+    if r.status_code == 429:
         raise SinCupo(r.text[:200])
     if r.status_code >= 400:
+        if "allocation" in r.text.lower() or '"code":4006' in r.text.replace(" ", ""):
+            raise SinCupo(r.text[:200])
         raise RuntimeError("Cloudflare %s: %s" % (r.status_code, r.text[:200]))
     if r.headers.get("content-type", "").startswith("image/"):
         return r.content
