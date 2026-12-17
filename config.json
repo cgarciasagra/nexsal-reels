@@ -190,6 +190,15 @@
     },
     "_explicacion": "Persona de apoyo fotorrealista (generada con IA, no es una persona real) detrás de las tarjetas. Cada persona necesita motor/img/persona/<nombre>/ con neutra, duda, senala y sonrie (.jpg + _matte.png). El sistema alterna con y sin persona y aprende qué rinde más. Para apagarla: activo=false."
   },
+  "escenas": {
+    "activo": true,
+    "cada_seg": 3,
+    "por_grupo": 4,
+    "max_por_tanda": 40,
+    "modelo": "@cf/black-forest-labs/flux-1-schnell",
+    "pasos": 4,
+    "_explicacion": "16/12 (dueño): fotos hiperrealistas de lo que dice cada frase (ej.: '¿Sos el que organiza los asados?' → un hombre con pinta de asador en la parrilla), de fondo a pantalla completa, que cambian cada cada_seg segundos. Con cualquier voz. Son generadas con IA en Cloudflare (personas inventadas) y quedan guardadas en motor/img/escena/: no se gasta cupo en cada reel. Las escenas de cada frase están en nx/fotos_escena.py. Cuando hay fotos para todas las frases del reel, van siempre y reemplazan a la persona de apoyo. Para apagarlas: activo=false."
+  },
   "ab_ganchos": {
     "activo": true,
     "cada_dias": 2,

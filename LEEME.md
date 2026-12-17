@@ -83,6 +83,26 @@ Para que ningún reel parezca de plantilla, cada uno sale con una combinación d
   - Para apagarla: `"persona": {"activo": false}`.
 - El motor con todo esto se arma solo en cada render a partir de `motor/sumate.html` (`nx/motor_estilos.py` + `motor/persona.js`).
 
+## Fotos de escena: lo que dice la voz, en imágenes (16/12)
+
+Cada frase tiene su escena hiperrealista, que va **de fondo a pantalla completa** y **cambia cada ~3 segundos**, con cualquier voz
+(mujer u hombre). Ejemplo: «¿Sos el que organiza los asados?» → un hombre con pinta de asador en la parrilla; «¿Te cansaste de tu
+obra social?» → una sala de espera llena; «los mejores sanatorios» → una clínica moderna. Arriba y abajo la foto se oscurece con
+el color del tema para que el título, las tarjetas y los subtítulos se lean siempre.
+
+- Las fotos son **generadas con IA** en Cloudflare (personas inventadas, nunca reales) y quedan guardadas en
+  `motor/img/escena/<grupo>/`: se hacen una sola vez, no en cada reel. Son 32 escenas × 4 fotos.
+- Qué muestra cada frase está en `nx/fotos_escena.py` (`GRUPOS` y `FRASE_GRUPO`).
+- Se generan solas: cada noche a las 21:20 (cuando se renueva el cupo gratis) y antes de producir. Para hacerlas ya:
+  **Actions → NexSal Reels → Run workflow → tarea fotos**.
+- Cada tanda nueva te llega en un aviso **«🖼️ Fotos de escena para revisar»**. Respondé `borrar asado-2 comentar-1`,
+  `rehacer asado-2: más joven, de remera` u `ok`.
+- Cuando todas las frases del reel tienen fotos, van siempre (y reemplazan a la persona de apoyo). Para apagarlas:
+  `config.json → "escenas": {"activo": false}`.
+- **Una sola vez:** en GitHub → Settings → Secrets and variables → Actions, crear `CLOUDFLARE_ACCOUNT_ID` y
+  `CLOUDFLARE_API_TOKEN` (cuenta de Cloudflare de NexSal → My Profile → API Tokens → plantilla «Workers AI»).
+  La tarea **diagnostico** dice si Cloudflare responde.
+
 ## Medir ventas reales por reel (una sola vez, 10 minutos)
 
 Cada reel publica sus links con un código propio (`?src=w-r…`). Tu web ya mide todo lo que pasa con ese código
