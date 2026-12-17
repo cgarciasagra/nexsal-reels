@@ -7,6 +7,1022 @@
    "modelo": "@cf/black-forest-labs/flux-1-schnell",
    "indicacion": null,
    "revisada": false
+  },
+  "asesor-1": {
+   "grupo": "asesor",
+   "n": 1,
+   "creada": "2026-12-17T00:22:41-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cambiala-1": {
+   "grupo": "cambiala",
+   "n": 1,
+   "creada": "2026-12-17T00:22:43-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "caro-1": {
+   "grupo": "caro",
+   "n": 1,
+   "creada": "2026-12-17T00:22:45-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "celular-1": {
+   "grupo": "celular",
+   "n": 1,
+   "creada": "2026-12-17T00:22:48-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "ciudad-1": {
+   "grupo": "ciudad",
+   "n": 1,
+   "creada": "2026-12-17T00:22:50-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "consultado-1": {
+   "grupo": "consultado",
+   "n": 1,
+   "creada": "2026-12-17T00:22:53-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cuanto-1": {
+   "grupo": "cuanto",
+   "n": 1,
+   "creada": "2026-12-17T00:22:55-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "experiencia-1": {
+   "grupo": "experiencia",
+   "n": 1,
+   "creada": "2026-12-17T00:22:57-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "formacion-1": {
+   "grupo": "formacion",
+   "n": 1,
+   "creada": "2026-12-17T00:22:59-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "obra-social-1": {
+   "grupo": "obra-social",
+   "n": 1,
+   "creada": "2026-12-17T00:23:02-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "plataforma-1": {
+   "grupo": "plataforma",
+   "n": 1,
+   "creada": "2026-12-17T00:23:05-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "secreto-1": {
+   "grupo": "secreto",
+   "n": 1,
+   "creada": "2026-12-17T00:23:07-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "sueldo-1": {
+   "grupo": "sueldo",
+   "n": 1,
+   "creada": "2026-12-17T00:23:10-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "asesor-2": {
+   "grupo": "asesor",
+   "n": 2,
+   "creada": "2026-12-17T00:23:12-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cambiala-2": {
+   "grupo": "cambiala",
+   "n": 2,
+   "creada": "2026-12-17T00:23:15-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "caro-2": {
+   "grupo": "caro",
+   "n": 2,
+   "creada": "2026-12-17T00:23:17-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "celular-2": {
+   "grupo": "celular",
+   "n": 2,
+   "creada": "2026-12-17T00:23:19-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "ciudad-2": {
+   "grupo": "ciudad",
+   "n": 2,
+   "creada": "2026-12-17T00:23:21-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "consultado-2": {
+   "grupo": "consultado",
+   "n": 2,
+   "creada": "2026-12-17T00:23:23-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cuanto-2": {
+   "grupo": "cuanto",
+   "n": 2,
+   "creada": "2026-12-17T00:23:26-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "experiencia-2": {
+   "grupo": "experiencia",
+   "n": 2,
+   "creada": "2026-12-17T00:23:29-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "formacion-2": {
+   "grupo": "formacion",
+   "n": 2,
+   "creada": "2026-12-17T00:23:31-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "obra-social-2": {
+   "grupo": "obra-social",
+   "n": 2,
+   "creada": "2026-12-17T00:23:33-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "plataforma-2": {
+   "grupo": "plataforma",
+   "n": 2,
+   "creada": "2026-12-17T00:23:36-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "secreto-2": {
+   "grupo": "secreto",
+   "n": 2,
+   "creada": "2026-12-17T00:23:39-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "sueldo-2": {
+   "grupo": "sueldo",
+   "n": 2,
+   "creada": "2026-12-17T00:23:41-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "asesor-3": {
+   "grupo": "asesor",
+   "n": 3,
+   "creada": "2026-12-17T00:23:43-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cambiala-3": {
+   "grupo": "cambiala",
+   "n": 3,
+   "creada": "2026-12-17T00:23:46-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "caro-3": {
+   "grupo": "caro",
+   "n": 3,
+   "creada": "2026-12-17T00:23:48-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "celular-3": {
+   "grupo": "celular",
+   "n": 3,
+   "creada": "2026-12-17T00:23:50-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "ciudad-3": {
+   "grupo": "ciudad",
+   "n": 3,
+   "creada": "2026-12-17T00:23:52-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "consultado-3": {
+   "grupo": "consultado",
+   "n": 3,
+   "creada": "2026-12-17T00:23:55-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cuanto-3": {
+   "grupo": "cuanto",
+   "n": 3,
+   "creada": "2026-12-17T00:23:57-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "experiencia-3": {
+   "grupo": "experiencia",
+   "n": 3,
+   "creada": "2026-12-17T00:24:00-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "formacion-3": {
+   "grupo": "formacion",
+   "n": 3,
+   "creada": "2026-12-17T00:24:01-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "obra-social-3": {
+   "grupo": "obra-social",
+   "n": 3,
+   "creada": "2026-12-17T00:24:04-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "plataforma-3": {
+   "grupo": "plataforma",
+   "n": 3,
+   "creada": "2026-12-17T00:24:06-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "secreto-3": {
+   "grupo": "secreto",
+   "n": 3,
+   "creada": "2026-12-17T00:24:09-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "sueldo-3": {
+   "grupo": "sueldo",
+   "n": 3,
+   "creada": "2026-12-17T00:24:11-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "asesor-4": {
+   "grupo": "asesor",
+   "n": 4,
+   "creada": "2026-12-17T00:24:13-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cambiala-4": {
+   "grupo": "cambiala",
+   "n": 4,
+   "creada": "2026-12-17T00:24:15-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "caro-4": {
+   "grupo": "caro",
+   "n": 4,
+   "creada": "2026-12-17T00:24:17-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "celular-4": {
+   "grupo": "celular",
+   "n": 4,
+   "creada": "2026-12-17T00:24:19-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "ciudad-4": {
+   "grupo": "ciudad",
+   "n": 4,
+   "creada": "2026-12-17T00:24:21-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "consultado-4": {
+   "grupo": "consultado",
+   "n": 4,
+   "creada": "2026-12-17T00:24:24-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cuanto-4": {
+   "grupo": "cuanto",
+   "n": 4,
+   "creada": "2026-12-17T00:24:26-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "experiencia-4": {
+   "grupo": "experiencia",
+   "n": 4,
+   "creada": "2026-12-17T00:24:29-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "formacion-4": {
+   "grupo": "formacion",
+   "n": 4,
+   "creada": "2026-12-17T00:24:31-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "obra-social-4": {
+   "grupo": "obra-social",
+   "n": 4,
+   "creada": "2026-12-17T00:24:33-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "plataforma-4": {
+   "grupo": "plataforma",
+   "n": 4,
+   "creada": "2026-12-17T00:24:35-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "secreto-4": {
+   "grupo": "secreto",
+   "n": 4,
+   "creada": "2026-12-17T00:24:38-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "sueldo-4": {
+   "grupo": "sueldo",
+   "n": 4,
+   "creada": "2026-12-17T00:24:40-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "certificado-1": {
+   "grupo": "certificado",
+   "n": 1,
+   "creada": "2026-12-17T00:24:42-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cobertura-1": {
+   "grupo": "cobertura",
+   "n": 1,
+   "creada": "2026-12-17T00:24:45-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cobras-1": {
+   "grupo": "cobras",
+   "n": 1,
+   "creada": "2026-12-17T00:24:47-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "comentar-1": {
+   "grupo": "comentar",
+   "n": 1,
+   "creada": "2026-12-17T00:24:49-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "comisiones-1": {
+   "grupo": "comisiones",
+   "n": 1,
+   "creada": "2026-12-17T00:24:51-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "companero-1": {
+   "grupo": "companero",
+   "n": 1,
+   "creada": "2026-12-17T00:24:54-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "desde-casa-1": {
+   "grupo": "desde-casa",
+   "n": 1,
+   "creada": "2026-12-17T00:24:56-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "en-blanco-1": {
+   "grupo": "en-blanco",
+   "n": 1,
+   "creada": "2026-12-17T00:24:59-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "horario-1": {
+   "grupo": "horario",
+   "n": 1,
+   "creada": "2026-12-17T00:25:02-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "influencia-1": {
+   "grupo": "influencia",
+   "n": 1,
+   "creada": "2026-12-17T00:25:04-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "invitacion-1": {
+   "grupo": "invitacion",
+   "n": 1,
+   "creada": "2026-12-17T00:25:06-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "libertad-1": {
+   "grupo": "libertad",
+   "n": 1,
+   "creada": "2026-12-17T00:25:08-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "link-1": {
+   "grupo": "link",
+   "n": 1,
+   "creada": "2026-12-17T00:25:10-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "mismo-dia-1": {
+   "grupo": "mismo-dia",
+   "n": 1,
+   "creada": "2026-12-17T00:25:12-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "oficina-movil-1": {
+   "grupo": "oficina-movil",
+   "n": 1,
+   "creada": "2026-12-17T00:25:14-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "recibo-1": {
+   "grupo": "recibo",
+   "n": 1,
+   "creada": "2026-12-17T00:25:17-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "tiempo-libre-1": {
+   "grupo": "tiempo-libre",
+   "n": 1,
+   "creada": "2026-12-17T00:25:19-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "tu-gente-1": {
+   "grupo": "tu-gente",
+   "n": 1,
+   "creada": "2026-12-17T00:25:21-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "certificado-2": {
+   "grupo": "certificado",
+   "n": 2,
+   "creada": "2026-12-17T00:25:24-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cobertura-2": {
+   "grupo": "cobertura",
+   "n": 2,
+   "creada": "2026-12-17T00:25:26-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cobras-2": {
+   "grupo": "cobras",
+   "n": 2,
+   "creada": "2026-12-17T00:25:28-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "comentar-2": {
+   "grupo": "comentar",
+   "n": 2,
+   "creada": "2026-12-17T00:25:30-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "comisiones-2": {
+   "grupo": "comisiones",
+   "n": 2,
+   "creada": "2026-12-17T00:25:32-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "companero-2": {
+   "grupo": "companero",
+   "n": 2,
+   "creada": "2026-12-17T00:25:34-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "desde-casa-2": {
+   "grupo": "desde-casa",
+   "n": 2,
+   "creada": "2026-12-17T00:25:36-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "en-blanco-2": {
+   "grupo": "en-blanco",
+   "n": 2,
+   "creada": "2026-12-17T00:25:39-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "horario-2": {
+   "grupo": "horario",
+   "n": 2,
+   "creada": "2026-12-17T00:25:42-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "influencia-2": {
+   "grupo": "influencia",
+   "n": 2,
+   "creada": "2026-12-17T00:25:43-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "invitacion-2": {
+   "grupo": "invitacion",
+   "n": 2,
+   "creada": "2026-12-17T00:25:46-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "libertad-2": {
+   "grupo": "libertad",
+   "n": 2,
+   "creada": "2026-12-17T00:25:48-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "link-2": {
+   "grupo": "link",
+   "n": 2,
+   "creada": "2026-12-17T00:25:50-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "mismo-dia-2": {
+   "grupo": "mismo-dia",
+   "n": 2,
+   "creada": "2026-12-17T00:25:52-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "oficina-movil-2": {
+   "grupo": "oficina-movil",
+   "n": 2,
+   "creada": "2026-12-17T00:25:55-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "recibo-2": {
+   "grupo": "recibo",
+   "n": 2,
+   "creada": "2026-12-17T00:25:57-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "tiempo-libre-2": {
+   "grupo": "tiempo-libre",
+   "n": 2,
+   "creada": "2026-12-17T00:25:59-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "tu-gente-2": {
+   "grupo": "tu-gente",
+   "n": 2,
+   "creada": "2026-12-17T00:26:01-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "certificado-3": {
+   "grupo": "certificado",
+   "n": 3,
+   "creada": "2026-12-17T00:26:03-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cobertura-3": {
+   "grupo": "cobertura",
+   "n": 3,
+   "creada": "2026-12-17T00:26:05-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cobras-3": {
+   "grupo": "cobras",
+   "n": 3,
+   "creada": "2026-12-17T00:26:08-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "comentar-3": {
+   "grupo": "comentar",
+   "n": 3,
+   "creada": "2026-12-17T00:26:09-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "comisiones-3": {
+   "grupo": "comisiones",
+   "n": 3,
+   "creada": "2026-12-17T00:26:12-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "companero-3": {
+   "grupo": "companero",
+   "n": 3,
+   "creada": "2026-12-17T00:26:14-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "desde-casa-3": {
+   "grupo": "desde-casa",
+   "n": 3,
+   "creada": "2026-12-17T00:26:16-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "en-blanco-3": {
+   "grupo": "en-blanco",
+   "n": 3,
+   "creada": "2026-12-17T00:26:18-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "horario-3": {
+   "grupo": "horario",
+   "n": 3,
+   "creada": "2026-12-17T00:26:20-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "influencia-3": {
+   "grupo": "influencia",
+   "n": 3,
+   "creada": "2026-12-17T00:26:22-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "invitacion-3": {
+   "grupo": "invitacion",
+   "n": 3,
+   "creada": "2026-12-17T00:26:24-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "libertad-3": {
+   "grupo": "libertad",
+   "n": 3,
+   "creada": "2026-12-17T00:26:27-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "link-3": {
+   "grupo": "link",
+   "n": 3,
+   "creada": "2026-12-17T00:26:31-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "mismo-dia-3": {
+   "grupo": "mismo-dia",
+   "n": 3,
+   "creada": "2026-12-17T00:26:33-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "oficina-movil-3": {
+   "grupo": "oficina-movil",
+   "n": 3,
+   "creada": "2026-12-17T00:26:36-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "recibo-3": {
+   "grupo": "recibo",
+   "n": 3,
+   "creada": "2026-12-17T00:26:37-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "tiempo-libre-3": {
+   "grupo": "tiempo-libre",
+   "n": 3,
+   "creada": "2026-12-17T00:26:40-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "tu-gente-3": {
+   "grupo": "tu-gente",
+   "n": 3,
+   "creada": "2026-12-17T00:26:42-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "certificado-4": {
+   "grupo": "certificado",
+   "n": 4,
+   "creada": "2026-12-17T00:26:44-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cobertura-4": {
+   "grupo": "cobertura",
+   "n": 4,
+   "creada": "2026-12-17T00:26:47-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "cobras-4": {
+   "grupo": "cobras",
+   "n": 4,
+   "creada": "2026-12-17T00:26:49-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "comentar-4": {
+   "grupo": "comentar",
+   "n": 4,
+   "creada": "2026-12-17T00:26:50-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "comisiones-4": {
+   "grupo": "comisiones",
+   "n": 4,
+   "creada": "2026-12-17T00:26:52-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "companero-4": {
+   "grupo": "companero",
+   "n": 4,
+   "creada": "2026-12-17T00:26:54-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "desde-casa-4": {
+   "grupo": "desde-casa",
+   "n": 4,
+   "creada": "2026-12-17T00:26:57-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "en-blanco-4": {
+   "grupo": "en-blanco",
+   "n": 4,
+   "creada": "2026-12-17T00:26:59-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "horario-4": {
+   "grupo": "horario",
+   "n": 4,
+   "creada": "2026-12-17T00:27:01-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "influencia-4": {
+   "grupo": "influencia",
+   "n": 4,
+   "creada": "2026-12-17T00:27:03-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "invitacion-4": {
+   "grupo": "invitacion",
+   "n": 4,
+   "creada": "2026-12-17T00:27:06-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "libertad-4": {
+   "grupo": "libertad",
+   "n": 4,
+   "creada": "2026-12-17T00:27:08-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "link-4": {
+   "grupo": "link",
+   "n": 4,
+   "creada": "2026-12-17T00:27:10-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "mismo-dia-4": {
+   "grupo": "mismo-dia",
+   "n": 4,
+   "creada": "2026-12-17T00:27:13-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "oficina-movil-4": {
+   "grupo": "oficina-movil",
+   "n": 4,
+   "creada": "2026-12-17T00:27:15-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "recibo-4": {
+   "grupo": "recibo",
+   "n": 4,
+   "creada": "2026-12-17T00:27:17-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "tiempo-libre-4": {
+   "grupo": "tiempo-libre",
+   "n": 4,
+   "creada": "2026-12-17T00:27:19-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "tu-gente-4": {
+   "grupo": "tu-gente",
+   "n": 4,
+   "creada": "2026-12-17T00:27:21-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "asado-2": {
+   "grupo": "asado",
+   "n": 2,
+   "creada": "2026-12-17T00:27:23-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "asado-3": {
+   "grupo": "asado",
+   "n": 3,
+   "creada": "2026-12-17T00:27:25-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  },
+  "asado-4": {
+   "grupo": "asado",
+   "n": 4,
+   "creada": "2026-12-17T00:27:27-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
   }
  },
  "issue": 24,
