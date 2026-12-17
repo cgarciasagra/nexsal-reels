@@ -1,0 +1,14 @@
+{
+ "fotos": {
+  "asado-1": {
+   "grupo": "asado",
+   "n": 1,
+   "creada": "2026-12-17T00:19:26-03:00",
+   "modelo": "@cf/black-forest-labs/flux-1-schnell",
+   "indicacion": null,
+   "revisada": false
+  }
+ },
+ "issue": 24,
+ "comentarios_vistos": []
+}
