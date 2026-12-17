@@ -3483,6 +3483,204 @@
     "avg_ms": 2146,
     "_error": null
    }
+  },
+  "20261217-055520-C2": {
+   "id": "20261217-055520-C2",
+   "estado": "pendiente",
+   "creado": "2026-12-17T05:56:43-03:00",
+   "programado": "2026-12-17T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "cliente",
+   "estructura": "C2",
+   "frases": [
+    "cl-02",
+    "cl-06",
+    "cl-08",
+    "cl-09"
+   ],
+   "variantes": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "combinacion": "C2:0,0,0,0",
+   "duracion": 18.03,
+   "voz": "hombre",
+   "estilo": {
+    "tema": "petroleo",
+    "anim": "nitido",
+    "deco": "rejilla",
+    "fondo": "degrade",
+    "persona": "sin",
+    "escena": "fotos"
+   },
+   "caption": "¿Tu prepaga te cobra muy caro? 💸\n\nCon NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n📩 Mandanos PREPAGA por mensaje y te pasamos el enlace. O cotizá directo: nexsal.com.ar\n🔗 El link está en nuestro perfil 👆\n\nSin cargo y sin compromiso · Con recibo de sueldo\n\n#salud #recibodesueldo #medicinaprepaga #prepaga #corrientes",
+   "caption_fb": "¿Tu prepaga te cobra muy caro? 💸\n\nCon NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n📩 Mandanos PREPAGA por mensaje y te pasamos el enlace. O cotizá directo: https://nexsal.com.ar/?modo=afiliacion&src=w-f261217055520\n\nSin cargo y sin compromiso · Con recibo de sueldo\n\n#salud #recibodesueldo #medicinaprepaga #prepaga #corrientes",
+   "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261217055520",
+   "ciudad": "Corrientes",
+   "trial": true,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "C2"
+    ],
+    [
+     "gancho",
+     "cl-02"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "cliente:hombre"
+    ],
+    [
+     "tema",
+     "petroleo"
+    ],
+    [
+     "anim",
+     "nitido"
+    ],
+    [
+     "deco",
+     "rejilla"
+    ],
+    [
+     "fondo",
+     "degrade"
+    ],
+    [
+     "persona",
+     "sin"
+    ],
+    [
+     "escena",
+     "fotos"
+    ],
+    [
+     "variante:cl-02",
+     "0"
+    ],
+    [
+     "variante:cl-06",
+     "0"
+    ],
+    [
+     "variante:cl-08",
+     "0"
+    ],
+    [
+     "variante:cl-09",
+     "0"
+    ]
+   ],
+   "issue": 25,
+   "asset": "20261217-055520-C2.mp4"
+  },
+  "20261217-055643-C10": {
+   "id": "20261217-055643-C10",
+   "estado": "pendiente",
+   "creado": "2026-12-17T05:57:28-03:00",
+   "programado": "2026-12-17T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "cliente",
+   "estructura": "C10",
+   "frases": [
+    "cl-01",
+    "cl-06",
+    "cl-09"
+   ],
+   "variantes": [
+    1,
+    1,
+    0
+   ],
+   "combinacion": "C10:1,1,0",
+   "duracion": 12.73,
+   "voz": "mujer",
+   "estilo": {
+    "tema": "vino",
+    "anim": "zoom",
+    "deco": "anillos",
+    "fondo": "diagonal",
+    "persona": "sin",
+    "escena": "fotos"
+   },
+   "caption": "Esto tu obra social no te lo va a contar 🤫\n\nCon NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n📩 Mandanos PREPAGA por mensaje y te pasamos el enlace. O cotizá directo: nexsal.com.ar\n🔗 El link está en nuestro perfil 👆\n\nSin cargo y sin compromiso · Con recibo de sueldo\n\n#salud #argentina #medicinaprepaga #prepaga #jujuy",
+   "caption_fb": "Esto tu obra social no te lo va a contar 🤫\n\nCon NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n📩 Mandanos PREPAGA por mensaje y te pasamos el enlace. O cotizá directo: https://nexsal.com.ar/?modo=afiliacion&src=w-f261217055643\n\nSin cargo y sin compromiso · Con recibo de sueldo\n\n#salud #argentina #medicinaprepaga #prepaga #jujuy",
+   "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261217055643",
+   "ciudad": "Jujuy",
+   "trial": false,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "estructura",
+     "C10"
+    ],
+    [
+     "gancho",
+     "cl-01"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "cliente:mujer"
+    ],
+    [
+     "tema",
+     "vino"
+    ],
+    [
+     "anim",
+     "zoom"
+    ],
+    [
+     "deco",
+     "anillos"
+    ],
+    [
+     "fondo",
+     "diagonal"
+    ],
+    [
+     "persona",
+     "sin"
+    ],
+    [
+     "escena",
+     "fotos"
+    ],
+    [
+     "variante:cl-01",
+     "1"
+    ],
+    [
+     "variante:cl-06",
+     "1"
+    ],
+    [
+     "variante:cl-09",
+     "0"
+    ]
+   ],
+   "issue": 26,
+   "asset": "20261217-055643-C10.mp4"
   }
  },
  "brazos": {
@@ -3490,7 +3688,7 @@
    "12:30": {
     "ok": 3.8606,
     "mal": 3.9394000000000005,
-    "usos": 10
+    "usos": 11
    },
    "19:30": {
     "ok": 2.3204000000000002,
@@ -3500,7 +3698,7 @@
    "21:30": {
     "ok": 2.9971,
     "mal": 3.0029,
-    "usos": 6
+    "usos": 7
    }
   },
   "gancho": {
@@ -3542,12 +3740,12 @@
    "cl-01": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "cl-02": {
     "ok": 0.506,
     "mal": 0.494,
-    "usos": 1
+    "usos": 2
    },
    "cl-03": {
     "ok": 0.5204,
@@ -3669,7 +3867,7 @@
    "C2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "C3": {
     "ok": 0.0,
@@ -3709,7 +3907,7 @@
    "C10": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "C11": {
     "ok": 0.0,
@@ -3771,12 +3969,12 @@
    "medio": {
     "ok": 5.144099999999999,
     "mal": 5.4559,
-    "usos": 15
+    "usos": 16
    },
    "corto": {
     "ok": 2.5477999999999996,
     "mal": 2.4522,
-    "usos": 5
+    "usos": 6
    },
    "largo": {
     "ok": 1.4862000000000002,
@@ -3803,7 +4001,7 @@
    "petroleo": {
     "ok": 0.903,
     "mal": 0.7969999999999999,
-    "usos": 4
+    "usos": 5
    },
    "violeta": {
     "ok": 0.0,
@@ -3829,6 +4027,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "vino": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "anim": {
@@ -3845,12 +4048,12 @@
    "zoom": {
     "ok": 2.0136,
     "mal": 2.1864000000000003,
-    "usos": 9
+    "usos": 10
    },
    "nitido": {
     "ok": 0.3564,
     "mal": 0.3436,
-    "usos": 2
+    "usos": 3
    }
   },
   "deco": {
@@ -3867,12 +4070,12 @@
    "anillos": {
     "ok": 0.7818,
     "mal": 0.7182000000000001,
-    "usos": 3
+    "usos": 4
    },
    "rejilla": {
     "ok": 1.0399,
     "mal": 0.9601000000000001,
-    "usos": 5
+    "usos": 6
    }
   },
   "variante:as-01": {
@@ -3932,12 +4135,12 @@
    "cliente:mujer": {
     "ok": 0.9658,
     "mal": 1.0342,
-    "usos": 2
+    "usos": 3
    },
    "cliente:hombre": {
     "ok": 1.0264,
     "mal": 0.9736,
-    "usos": 2
+    "usos": 3
    },
    "vendedor:hombre": {
     "ok": 1.6849,
@@ -4011,26 +4214,26 @@
    "0": {
     "ok": 0.2143,
     "mal": 0.2857,
-    "usos": 1
+    "usos": 2
    },
    "1": {
     "ok": 0.253,
     "mal": 0.247,
-    "usos": 1
+    "usos": 2
    }
   },
   "variante:cl-08": {
    "0": {
     "ok": 0.2143,
     "mal": 0.2857,
-    "usos": 1
+    "usos": 2
    }
   },
   "variante:cl-09": {
    "0": {
     "ok": 0.9961000000000001,
     "mal": 1.0039,
-    "usos": 4
+    "usos": 6
    }
   },
   "variante:pi-02": {
@@ -4153,7 +4356,7 @@
    "0": {
     "ok": 0.253,
     "mal": 0.247,
-    "usos": 1
+    "usos": 2
    },
    "1": {
     "ok": 0.0,
@@ -4234,12 +4437,12 @@
    "degrade": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "diagonal": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "bokeh": {
     "ok": 0.0,
@@ -4251,7 +4454,7 @@
    "sin": {
     "ok": 0.1946,
     "mal": 0.2054,
-    "usos": 4
+    "usos": 6
    }
   },
   "variante:pi-05": {
@@ -4278,6 +4481,25 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 2
+   }
+  },
+  "escena": {
+   "fotos": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   }
+  },
+  "variante:cl-01": {
+   "0": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   }
  },
