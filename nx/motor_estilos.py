@@ -3,6 +3,7 @@
 - PALETAS: cada tema cambia el fondo Y el color de acento (dorados, sellos, botones, íconos, flechas).
 - PERSONA de apoyo (motor/persona.js): a la derecha o a la izquierda, con el color del tema y luz de acento detrás.
 - FONDOS: degradé, foco de estudio, diagonal o luces desenfocadas.
+- FOTOS DE ESCENA (motor/escena.js, 16/12): foto hiperrealista de fondo a pantalla completa que cambia cada ~3 s.
 Se genera en cada render, así siempre sale de la última versión de sumate.html.
 """
 import re, os
@@ -62,8 +63,14 @@ def generar(MOTOR):
     body.p-izq #stage{transform:translateX(58px) scale(.86);transform-origin:100% 50%}
     body.p-izq .ttl{left:-159px;right:114px}
     body.p-izq .cap{left:330px;right:60px}
+    #escena{position:absolute;inset:0;overflow:hidden;background:#000}
+    #escena .ez{position:absolute;inset:-2%;opacity:0;transform-origin:50% 42%}
+    #escena .ez img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.04) contrast(1.05)}
+    #escena .etono{position:absolute;inset:0;mix-blend-mode:color;opacity:.20}
+    #escena .evelo{position:absolute;inset:0}
+    body.con-escena #glow,body.con-escena #dots,body.con-escena #fx,body.con-escena #deco,body.con-escena #pglow{display:none}
     """
     s = s.replace("</style>", css + "</style>", 1)
     s = s.replace('<div id="deco"></div>', '<div id="fx"></div><div id="deco"></div><div id="pglow"></div><div id="persona"></div><div id="pfade"></div>', 1)
-    s = s.replace("</script></body></html>", "</script>\n<script src=\"persona.js\"></script></body></html>")
+    s = s.replace("</script></body></html>", "</script>\n<script src=\"persona.js\"></script>\n<script src=\"escena.js\"></script></body></html>")
     return s

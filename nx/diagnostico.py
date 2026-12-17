@@ -39,6 +39,19 @@ def main():
         except Exception as e:
             ok = False
             print("ERROR:", e)
+    print("\n== Fotos de escena (Cloudflare) ==")
+    from . import fotos_escena
+    por, falta = fotos_escena.resumen()
+    print("Secretos de Cloudflare:", "OK" if fotos_escena.activo() else "FALTAN (CLOUDFLARE_ACCOUNT_ID y CLOUDFLARE_API_TOKEN)")
+    print("Fotos listas: %d · faltan %d · grupos sin ninguna: %s" % (sum(por.values()), falta,
+          ", ".join(g for g, n in por.items() if not n) or "ninguno"))
+    if fotos_escena.activo():
+        try:
+            fotos_escena._imagen("a small green plant on a wooden table, soft daylight", fotos_escena.conf(c))
+            print("Cloudflare responde: OK")
+        except Exception as e:
+            ok = False
+            print("ERROR de Cloudflare:", str(e)[:200])
     print("\nRESULTADO:", "✅ Todo en orden" if ok else "❌ Hay que revisar lo de arriba")
     if not ok:
         raise SystemExit(1)

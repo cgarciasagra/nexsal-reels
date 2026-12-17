@@ -12,7 +12,7 @@ Uso:  python -m nx.producir [cantidad]
 import os, sys, json, random, subprocess, time, glob
 from .comun import RAIZ, VOCES, MOTOR, SALIDA, cfg, leer_estado, guardar_estado, ahora, iso, desde_iso, duracion, log
 from .banco import BANCO, ESTRUCTURAS
-from . import escenas, aprender, textos
+from . import escenas, aprender, textos, fotos_escena
 
 FPS = 30
 
@@ -105,7 +105,7 @@ def pausas_internas(archivo):
     return [((a + b) / 2) / d for a, b in zip(ini, fin) if 0.15 < a / d and b / d < 0.92]
 
 
-def armar_spec(rid, frases, variantes, tiempos, dur, publico, c, estilo=None, voz="mujer"):
+def armar_spec(rid, frases, variantes, tiempos, dur, publico, c, estilo=None, voz="mujer", fotos=None):
     kick = None
     scenes, caps = [], []
     for f, vi, (t0, d) in zip(frases, variantes, tiempos):
@@ -128,7 +128,9 @@ def armar_spec(rid, frases, variantes, tiempos, dur, publico, c, estilo=None, vo
     if caps:
         caps[0][0] = -0.3   # el primer subtítulo también está desde el cuadro 0
     sp = {"id": rid, "dur": dur, "marca_desde": -1, "caps": caps, "scenes": scenes, "marca": c.get("marca_" + publico, "")}
-    sp.update({k: v for k, v in (estilo or {}).items() if k not in ("persona", "lado")})
+    sp.update({k: v for k, v in (estilo or {}).items() if k not in ("persona", "lado", "escena")})
+    if fotos:   # 16/12: fotos hiperrealistas de lo que se dice, de fondo, cambiando cada ~3 s (nx/fotos_escena.py)
+        sp["escena"] = {"fotos": fotos}
     quien = (estilo or {}).get("persona")
     if quien and quien != "sin":
         sp["persona"] = persona_spec(quien, tiempos, (estilo or {}).get("lado", "der"))
@@ -315,10 +317,16 @@ def producir_uno(c, est, hora, programado, forzar=None):
         estilo["lado"] = aprender.elegir(est, "lado", ["der", "izq"])
     audio = os.path.join(SALIDA, rid + ".m4a")
     tiempos, dur, musica = armar_audio(frases, audio, c, voz)
+    # 16/12 (dueño): fotos hiperrealistas de lo que dice cada frase, que cambian cada ~3 s, con cualquier voz.
+    # Cuando hay fotos para todas las frases van siempre, y reemplazan a la persona de apoyo (no se pisan).
+    fotos = fotos_escena.para_reel(frases, tiempos, c)
+    estilo["escena"] = "fotos" if fotos else "sin"
+    if fotos:
+        estilo["persona"] = "sin"; estilo.pop("lado", None)
     video = os.path.join(SALIDA, rid + ".mp4")
     t0 = time.time()
     for intento in range(6):
-        spec = armar_spec(rid, frases, variantes, tiempos, dur, publico, c, estilo, voz)
+        spec = armar_spec(rid, frases, variantes, tiempos, dur, publico, c, estilo, voz, fotos)
         try:
             render(rid, spec, audio, video)
             break
@@ -343,7 +351,7 @@ def producir_uno(c, est, hora, programado, forzar=None):
         trial = forzar.get("trial", trial)
     brazos = [["estructura", ek.split("/")[0]], ["gancho", frases[0]], ["duracion", aprender.bucket_duracion(dur)], ["hora", hora], ["voz", publico + ":" + voz],
               ["tema", estilo["tema"]], ["anim", estilo["anim"]], ["deco", estilo["deco"]], ["fondo", estilo["fondo"]],
-              ["persona", estilo.get("persona", "sin")]] + ([["lado", estilo["lado"]]] if estilo.get("lado") else []) + \
+              ["persona", estilo.get("persona", "sin")], ["escena", estilo.get("escena", "sin")]] + ([["lado", estilo["lado"]]] if estilo.get("lado") else []) + \
              [["variante:" + f, str(v)] for f, v in zip(frases, variantes)]
     for g, k in brazos:
         aprender.marcar_uso(est, g, k)

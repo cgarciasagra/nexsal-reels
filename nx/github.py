@@ -80,10 +80,11 @@ def borrar_asset(nombre):
             _req("DELETE", "/repos/%s/releases/assets/%s" % (repo(), a["id"]))
 
 
-def crear_issue(titulo, cuerpo, etiquetas):
+def crear_issue(titulo, cuerpo, etiquetas, pie=None):
     # se asigna al dueño y lo menciona: así GitHub le manda el mail de aviso (los Issues de un robot no avisan solos)
     duenio = repo().split("/")[0]
-    cuerpo = cuerpo + "\n\n---\n📩 @" + duenio + " · respondé **publicar**, **ahora** o **descartar: motivo** (también podés responder este mail)."
+    pie = pie or "respondé **publicar**, **ahora** o **descartar: motivo**"
+    cuerpo = cuerpo + "\n\n---\n📩 @" + duenio + " · " + pie + " (también podés responder este mail)."
     try:
         return _req("POST", "/repos/%s/issues" % repo(), json={"title": titulo, "body": cuerpo, "labels": etiquetas, "assignees": [duenio]})
     except Exception:
@@ -104,6 +105,17 @@ def cerrar(num, etiquetas):
 
 def editar(num, **kw):
     return _req("PATCH", "/repos/%s/issues/%s" % (repo(), num), json=kw)
+
+
+def avisar_o_sumar(titulo, texto):
+    """Como avisar(), pero si ya hay un aviso abierto con ese título le agrega un comentario (así te llega otro mail)."""
+    if not activo():
+        log("AVISO:", titulo, texto); return
+    abiertos = _req("GET", "/repos/%s/issues?state=open&labels=aviso&per_page=50" % repo())
+    for i in abiertos:
+        if i["title"] == titulo:
+            comentar(i["number"], texto); return
+    crear_issue(titulo, texto, ["aviso"])
 
 
 def avisar(titulo, texto):
