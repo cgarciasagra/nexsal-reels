@@ -3695,6 +3695,236 @@
    "facebook_id": "1045064807907432",
    "youtube_id": "-sPNUCY_Ol8",
    "youtube_publicado": "2026-12-17T13:02:40-03:00"
+  },
+  "20261218-165412-as-03": {
+   "id": "20261218-165412-as-03",
+   "estado": "pendiente",
+   "creado": "2026-12-18T16:55:22-03:00",
+   "programado": "2026-12-18T19:30:00-03:00",
+   "hora": "19:30",
+   "publico": "vendedor",
+   "estructura": "F:as-03+as-05+as-10",
+   "frases": [
+    "as-03",
+    "as-05",
+    "as-10"
+   ],
+   "variantes": [
+    0,
+    0,
+    0
+   ],
+   "combinacion": "F:as-03+as-05+as-10",
+   "duracion": 10.7,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "Un trabajo que podés empezar desde tu celular 📱\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#argentina #busquedalaboral #asesorcomercial #empleo #caba",
+   "caption_fb": "Un trabajo que podés empezar desde tu celular 📱\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261218165412\n\nActividad independiente, por comisión · Mayores de 18\n\n#argentina #busquedalaboral #asesorcomercial #empleo #caba",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261218165412",
+   "ciudad": "CABA",
+   "trial": true,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "gancho",
+     "as-03"
+    ],
+    [
+     "cuerpo",
+     "as-05"
+    ],
+    [
+     "cierre",
+     "as-10"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "19:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/ciudad/5.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/mismo-dia/2.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/comentar/3.jpg"
+    ]
+   ],
+   "par_ab": "20261218-F-as-05",
+   "issue": 27,
+   "asset": "20261218-165412-as-03.mp4"
+  },
+  "20261218-165522-s4-cuantoganas": {
+   "id": "20261218-165522-s4-cuantoganas",
+   "estado": "pendiente",
+   "creado": "2026-12-18T16:56:17-03:00",
+   "programado": "2026-12-18T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "vendedor",
+   "estructura": "F:s4-cuantoganas+as-05+as-10",
+   "frases": [
+    "s4-cuantoganas",
+    "as-05",
+    "as-10"
+   ],
+   "variantes": [
+    0,
+    0,
+    0
+   ],
+   "combinacion": "F:s4-cuantoganas+as-05+as-10",
+   "duracion": 8.97,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n\n#ingresoextra #asesorcomercial #empleo #trabajodesdecasa #larioja",
+   "caption_fb": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261218165522\n\nActividad independiente, por comisión · Mayores de 18\n\n#ingresoextra #asesorcomercial #empleo #trabajodesdecasa #larioja",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261218165522",
+   "ciudad": "La Rioja",
+   "trial": true,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "gancho",
+     "s4-cuantoganas"
+    ],
+    [
+     "cuerpo",
+     "as-05"
+    ],
+    [
+     "cierre",
+     "as-10"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/cuanto/2.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/mismo-dia/2.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/comentar/4.jpg"
+    ]
+   ],
+   "par_ab": "20261218-F-as-05",
+   "issue": 28,
+   "asset": "20261218-165522-s4-cuantoganas.mp4"
+  },
+  "20261218-165622-cl-02": {
+   "id": "20261218-165622-cl-02",
+   "estado": "pendiente",
+   "creado": "2026-12-18T16:57:24-03:00",
+   "programado": "2026-12-19T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "cliente",
+   "estructura": "F:cl-02+cl-12+cl-09",
+   "frases": [
+    "cl-02",
+    "cl-12",
+    "cl-09"
+   ],
+   "variantes": [
+    0,
+    0,
+    0
+   ],
+   "combinacion": "F:cl-02+cl-12+cl-09",
+   "duracion": 10.06,
+   "voz": "hombre",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Tu prepaga no te cubre nada? Cambiala 👇\n\nCon NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n📩 Mandanos PREPAGA por mensaje y te pasamos el enlace. O cotizá directo: nexsal.com.ar\n🔗 El link está en nuestro perfil 👆\n\nSin cargo y sin compromiso · Con recibo de sueldo\n\n#aportes #salud #medicinaprepaga #prepaga #jujuy",
+   "caption_fb": "¿Tu prepaga no te cubre nada? Cambiala 👇\n\nCon NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n📩 Mandanos PREPAGA por mensaje y te pasamos el enlace. O cotizá directo: https://nexsal.com.ar/?modo=afiliacion&src=w-f261218165622\n\nSin cargo y sin compromiso · Con recibo de sueldo\n\n#aportes #salud #medicinaprepaga #prepaga #jujuy",
+   "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261218165622",
+   "ciudad": "Jujuy",
+   "trial": false,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "gancho",
+     "cl-02"
+    ],
+    [
+     "cuerpo",
+     "cl-12"
+    ],
+    [
+     "cierre",
+     "cl-09"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "cliente:hombre"
+    ],
+    [
+     "foto",
+     "img/escena/caro/2.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/sueldo/2.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/comentar/3.jpg"
+    ]
+   ],
+   "issue": 29,
+   "asset": "20261218-165622-cl-02.mp4"
   }
  },
  "brazos": {
@@ -3702,17 +3932,17 @@
    "12:30": {
     "ok": 3.8606,
     "mal": 3.9394000000000005,
-    "usos": 11
+    "usos": 12
    },
    "19:30": {
     "ok": 2.3204000000000002,
     "mal": 2.4796,
-    "usos": 7
+    "usos": 8
    },
    "21:30": {
     "ok": 2.9971,
     "mal": 3.0029,
-    "usos": 7
+    "usos": 8
    }
   },
   "gancho": {
@@ -3724,7 +3954,7 @@
    "s4-cuantoganas": {
     "ok": 1.4429,
     "mal": 0.5570999999999999,
-    "usos": 1
+    "usos": 2
    },
    "as-01": {
     "ok": 2.7752,
@@ -3739,7 +3969,7 @@
    "as-03": {
     "ok": 1.2295,
     "mal": 1.1704999999999999,
-    "usos": 3
+    "usos": 4
    },
    "as-04": {
     "ok": 0.9952,
@@ -3759,7 +3989,7 @@
    "cl-02": {
     "ok": 0.506,
     "mal": 0.494,
-    "usos": 2
+    "usos": 3
    },
    "cl-03": {
     "ok": 0.5204,
@@ -3988,7 +4218,7 @@
    "corto": {
     "ok": 2.5477999999999996,
     "mal": 2.4522,
-    "usos": 6
+    "usos": 9
    },
    "largo": {
     "ok": 1.4862000000000002,
@@ -4144,7 +4374,7 @@
    "vendedor:mujer": {
     "ok": 4.575099999999999,
     "mal": 4.8248999999999995,
-    "usos": 10
+    "usos": 12
    },
    "cliente:mujer": {
     "ok": 0.9658,
@@ -4154,7 +4384,7 @@
    "cliente:hombre": {
     "ok": 1.0264,
     "mal": 0.9736,
-    "usos": 3
+    "usos": 4
    },
    "vendedor:hombre": {
     "ok": 1.6849,
@@ -4511,6 +4741,89 @@
     "usos": 0
    },
    "1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "formato": {
+   "foto": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 3
+   }
+  },
+  "cuerpo": {
+   "as-05": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   },
+   "cl-05": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "cl-08": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "cl-12": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "cierre": {
+   "as-10": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   },
+   "cl-09": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "cl-11": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   }
+  },
+  "foto": {
+   "img/escena/ciudad/5.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/mismo-dia/2.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   },
+   "img/escena/comentar/3.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   },
+   "img/escena/cuanto/2.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/comentar/4.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/caro/2.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/sueldo/2.jpg": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
