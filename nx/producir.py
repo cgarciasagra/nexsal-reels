@@ -12,7 +12,7 @@ Uso:  python -m nx.producir [cantidad]
 import os, sys, json, random, subprocess, time, glob
 from .comun import RAIZ, VOCES, MOTOR, SALIDA, cfg, leer_estado, guardar_estado, ahora, iso, desde_iso, duracion, log
 from .banco import BANCO, ESTRUCTURAS
-from . import escenas, aprender, textos, fotos_escena
+from . import escenas, aprender, textos, fotos_escena, formato_foto
 
 FPS = 30
 
@@ -174,7 +174,9 @@ def render(rid, spec, audio, destino):
     os.makedirs(os.path.join(MOTOR, "spec"), exist_ok=True)
     with open(os.path.join(MOTOR, "spec", rid + ".js"), "w", encoding="utf-8") as f:
         f.write("window.SPEC=" + json.dumps(spec, ensure_ascii=False) + ";")
-    if os.path.exists(os.path.join(MOTOR, "persona.js")):   # paletas completas, fondos y persona de apoyo
+    if spec.get("motor") == "foto":   # formato "foto protagonista" (18/12): motor/foto.html
+        html = open(os.path.join(MOTOR, "foto.html"), encoding="utf-8").read().replace("__ID__", rid)
+    elif os.path.exists(os.path.join(MOTOR, "persona.js")):   # formato anterior: paletas, fondos y persona de apoyo
         from .motor_estilos import generar
         html = generar(MOTOR).replace("__ID__", rid)
     else:
@@ -183,7 +185,7 @@ def render(rid, spec, audio, destino):
     open(pagina, "w", encoding="utf-8").write(html)
     chrome = os.environ.get("CHROME", "/usr/bin/google-chrome")
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-", "-i", audio,
-           "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "6000k", "-bufsize", "12000k",
+           "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-maxrate", "9000k", "-bufsize", "18000k",
            "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "copy", "-shortest", "-movflags", "+faststart", destino]
     errores = []
     with sync_playwright() as p:
@@ -209,7 +211,7 @@ def render(rid, spec, audio, destino):
         n = int(spec["dur"] * FPS) + 1
         for i in range(n):
             pg.evaluate("render(%f)" % (i / FPS))
-            ff.stdin.write(pg.screenshot(type="jpeg", quality=92))
+            ff.stdin.write(pg.screenshot(type="jpeg", quality=96))
         # portada: un cuadro con el gancho bien visible
         pg.evaluate("render(%f)" % min(2.0, spec["dur"] / 3))
         pg.screenshot(path=destino.replace(".mp4", ".jpg"), type="jpeg", quality=85)
@@ -271,8 +273,87 @@ def elegir_estructura(est, ests, c):
     return max(ests, key=valor)
 
 
+def es_formato_foto(c):
+    return (c.get("formato") or {}).get("motor") == "foto"
+
+
+def producir_uno_foto(c, est, hora, programado, forzar=None):
+    """Formato "foto protagonista" (nx/formato_foto.py + motor/foto.html): gancho + cuerpo + cierre, 8 a 12 s, foto entera."""
+    recientes = sorted(est["reels"].values(), key=lambda r: r["creado"])[-6:]
+    if forzar:
+        publico, frases = forzar["publico"], list(forzar["frases"])
+        voz = forzar.get("voz") or (voces_para(frases) or ["mujer"])[0]
+    else:
+        publico = elegir_publico(c, est)
+        if recientes and recientes[-1]["publico"] == publico:
+            publico = elegir_publico(c, est)          # segunda tirada: así se alternan los públicos
+        opciones_voz = [v for v in VOZ_CARPETAS if voces_disponibles(v)] or ["mujer"]
+        voz = aprender.elegir(est, "voz", [publico + ":" + v for v in opciones_voz]).split(":")[-1] \
+            if len(opciones_voz) > 1 else opciones_voz[0]
+        combos = formato_foto.combinaciones(publico, voz, c, lambda f: duracion(ruta_voz(f, voz)))
+        if not combos:
+            raise RuntimeError("No hay combinaciones de %s con voz de %s que duren entre %s y %s s" % (
+                publico, voz, formato_foto.conf(c)["duracion_min"], formato_foto.conf(c)["duracion_max"]))
+        frases = list(formato_foto.elegir(est, combos, recientes)[0])
+    ek = "F:" + "+".join(frases)
+    rid = ahora().strftime("%Y%m%d-%H%M%S") + "-" + frases[0]
+    os.makedirs(SALIDA, exist_ok=True)
+    audio = os.path.join(SALIDA, rid + ".m4a")
+    tiempos, dur, musica = armar_audio(frases, audio, c, voz)
+    fotos = fotos_escena.para_reel(frases, tiempos, c)
+    if not fotos:
+        raise RuntimeError("Faltan fotos de escena para %s (python -m nx.fotos_escena generar)" % ", ".join(frases))
+    video = os.path.join(SALIDA, rid + ".mp4")
+    t0 = time.time()
+    render(rid, formato_foto.armar_spec(rid, frases, tiempos, dur, publico, c, voz, fotos), audio, video)
+    os.remove(audio)
+    ciudad = random.choice(list(c["ciudades"])) if c.get("ciudades") else None
+    link = textos.link_para(publico, c, rid, ciudad)
+    caption, caption_fb = textos.armar_ambos(publico, c, rid, ciudad)
+    trial = random.random() < c["trial_reels"]["proporcion"] if c["trial_reels"]["activo"] else False
+    if forzar:
+        trial = forzar.get("trial", trial)
+    brazos = [["formato", "foto"], ["gancho", frases[0]], ["cuerpo", frases[1]], ["cierre", frases[-1]],
+              ["duracion", aprender.bucket_duracion(dur)], ["hora", hora], ["voz", publico + ":" + voz]]
+    brazos += [["foto", x[1]] for x in fotos]      # cada foto aprende cuánto rinde (las peores se renuevan primero)
+    for g, k in brazos:
+        aprender.marcar_uso(est, g, k)
+    modo = c["aprobacion"]["modo"]
+    est["reels"][rid] = {
+        "id": rid, "estado": "aprobado" if modo == "automatico" else "pendiente", "creado": iso(), "programado": iso(programado),
+        "hora": hora, "publico": publico, "estructura": ek, "frases": frases, "variantes": [0] * len(frases), "combinacion": ek,
+        "duracion": dur, "voz": voz, "formato": "foto", "estilo": {"formato": "foto"}, "caption": caption, "caption_fb": caption_fb,
+        "link": link, "ciudad": ciudad, "trial": trial, "musica": musica, "brazos": brazos,
+    }
+    if forzar and forzar.get("par_ab"):
+        est["reels"][rid]["par_ab"] = forzar["par_ab"]
+    log("Reel %s listo (formato foto, %.1fs, render %ds) para las %s" % (rid, dur, time.time() - t0, hora))
+    return rid
+
+
+def armar_par_ab_foto(c, est):
+    """A/B de gancho en el formato nuevo: mismo cuerpo y cierre, dos ganchos distintos (los dos entre 8 y 12 s)."""
+    publico = elegir_publico(c, est)
+    voz = (voces_para([f for f in BANCO if BANCO[f]["publico"] in (publico, "todos")]) or ["mujer"])[0]
+    combos = formato_foto.combinaciones(publico, voz, c, lambda f: duracion(ruta_voz(f, voz)))
+    por_resto = {}
+    for (g, cu, ci), _ in combos:
+        por_resto.setdefault((cu, ci), []).append(g)
+    pares = [(k, v) for k, v in por_resto.items() if len(v) >= 2]
+    if not pares:
+        return None
+    (cu, ci), ganchos = random.choice(pares)
+    a = max(ganchos, key=lambda g: aprender.muestra(est, "gancho", g))
+    b = min([g for g in ganchos if g != a], key=lambda g: est["brazos"].get("gancho", {}).get(g, {}).get("usos", 0) + random.random())
+    pid = ahora().strftime("%Y%m%d") + "-F-" + cu
+    return [dict(publico=publico, frases=[a, cu, ci], trial=True, par_ab=pid, voz=voz),
+            dict(publico=publico, frases=[b, cu, ci], trial=True, par_ab=pid, voz=voz)]
+
+
 def producir_uno(c, est, hora, programado, forzar=None):
     """forzar: dict(publico, ek, frases, trial, par_ab) para las pruebas A/B de gancho."""
+    if es_formato_foto(c):
+        return producir_uno_foto(c, est, hora, programado, forzar)
     recientes = sorted(est["reels"].values(), key=lambda r: r["creado"])[-4:]
     if forzar:
         publico, ek, frases = forzar["publico"], forzar["ek"], forzar["frases"]
@@ -391,12 +472,14 @@ def main():
     c, est = cfg(), leer_estado()
     if c.get("pausado"):
         log("Sistema en pausa (config.json → \"pausado\": true). No se produce nada."); return []
+    if c.get("produccion_pausada"):
+        log("Producción en pausa (config.json → \"produccion_pausada\": true)."); return []
     n = int(sys.argv[1]) if len(sys.argv) > 1 else cuantos_hoy(c, est)
     hechos = []
     huecos = huecos_del_dia(c, est, n)
     ab = c.get("ab_ganchos", {})
     if ab.get("activo") and len(huecos) >= 2 and ahora().timetuple().tm_yday % max(1, ab.get("cada_dias", 2)) == 0:
-        par = armar_par_ab(c, est)
+        par = armar_par_ab_foto(c, est) if es_formato_foto(c) else armar_par_ab(c, est)
         if par:
             for (hora, dt), forzar in zip(huecos[:2], par):
                 hechos.append(producir_uno(c, est, hora, dt, forzar))

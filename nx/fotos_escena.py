@@ -28,24 +28,33 @@ from .comun import RAIZ, MOTOR, cfg, log, iso
 CARPETA = os.path.join(MOTOR, "img", "escena")
 INDICE = os.path.join(RAIZ, "datos", "fotos_escena.json")
 ANCHO, ALTO = 1080, 1920
+ALTO_CARA_MAX = 0.30   # franja libre del formato foto durante el cuerpo: ~670 px de 1920 entre el gancho y los subtítulos
 
 # Todo en POSITIVO (flux no entiende negaciones: lo que se nombra, aparece). Centrado, para que el recorte vertical no corte a nadie.
 ESTILO = ("hyperrealistic photograph, candid lifestyle photo in Argentina, shot on a full-frame camera with a 35mm lens, natural "
-          "light, shallow depth of field, realistic skin and textures, warm natural colors, everyday clothes, vertical portrait "
-          "framing with the main subject in the center of the frame, plain unmarked walls and surfaces")
+          "light, shallow depth of field, realistic skin and textures, warm natural colors, everyday clothes, medium-wide shot "
+          "showing people from the waist up with plenty of space above their heads, faces small and placed in the vertical "
+          "middle of the frame, main subject in the horizontal center, plain unmarked walls and surfaces")
+# 18/12: composición pedida para el formato foto. El texto va arriba (gancho) y abajo (subtítulos): las caras tienen que
+# entrar en la franja del medio. Las fotos con la cara demasiado grande se rehacen solas (ver revisar_composicion).
+VERSION_ESTILO = 2
 
 # grupo → escenas (cada una es una foto distinta). Personas inventadas, argentinas, variadas en edad y género.
 GRUPOS = {
     # ---------- EMBAJADORES ----------
-    "asado": [
-        "a cheerful Argentine man in his forties with a short beard and an apron over a polo shirt, tending a charcoal parrilla "
-        "full of sizzling beef ribs and chorizos in a backyard at sunset, smoke rising",
-        "a smiling Argentine man holding grilling tongs next to a brick barbecue grill with steaks and sausages, friends laughing "
-        "softly blurred behind him, warm evening light",
-        "a group of Argentine friends and coworkers around a long wooden table at an outdoor asado, plates of grilled meat, bread "
-        "and salad, everyone laughing, string lights overhead",
-        "an Argentine man in his thirties proudly carrying a wooden board with freshly grilled meat toward a table of friends, "
-        "golden hour in a garden",
+    "asado": [   # 18/12 (dueño): el MISMO personaje en las 4 fotos, para que coincida con "¿Sos el compañero que organiza los asados?"
+        "a friendly chubby Argentine man about 45 years old with a warm kind smile, short dark hair with some gray and a short "
+        "beard, wearing a classic brown leather grill apron over a light blue shirt, standing at a charcoal parrilla full of "
+        "sizzling beef ribs and chorizos in a backyard at sunset, smoke rising",
+        "a friendly chubby Argentine man about 45 years old with a warm kind smile, short dark hair with some gray and a short "
+        "beard, wearing a brown leather grill apron, holding grilling tongs and turning a big piece of beef on a brick parrilla, "
+        "friends laughing softly blurred behind him, warm evening light",
+        "a friendly chubby Argentine man about 45 years old with a warm kind smile, short dark hair with some gray and a short "
+        "beard, wearing a brown leather grill apron, proudly carrying a wooden board of freshly grilled meat toward a long "
+        "table of happy friends in a garden at golden hour",
+        "a friendly chubby Argentine man about 45 years old with a warm kind smile, short dark hair with some gray and a short "
+        "beard, wearing a brown leather grill apron, laughing and raising a glass of red wine next to his parrilla, string "
+        "lights and friends softly blurred behind",
     ],
     "consultado": [
         "a friendly Argentine man in his thirties showing his smartphone to two curious coworkers in an office break room, "
@@ -241,6 +250,30 @@ GRUPOS = {
     ],
 }
 
+# 18/12 (dueño): "para que no se repitan, generalas mientras haya cupo". Cada foto nueva de una escena toma una de sus
+# escenas base y le suma una variación (lugar, luz, ángulo, momento). El personaje de la escena (por ejemplo el asador)
+# está descripto en la escena base, así que se mantiene.
+VARIACIONES = [
+    "seen from a slightly lower camera angle", "seen from the side at three quarters", "in soft morning light",
+    "in warm golden hour light", "in a cozy indoor setting with warm lamps", "outdoors on a sunny day with a blue sky",
+    "on a cloudy day with soft diffused light", "with a lively background of other people softly blurred",
+    "in a quiet calm moment", "laughing naturally in the middle of a conversation", "with a big genuine smile",
+    "in a more colorful setting with plants around", "in a modern minimalist setting", "in a traditional Argentine home",
+    "in summer clothes", "in winter clothes with a light sweater", "candid moment, as if not posing",
+    "looking toward the camera with confidence",
+]
+
+
+def pedido(g, n, nota=None, semilla=None):
+    """Texto que se le pide al modelo para la foto n de la escena g (n = 1..4: escenas base; desde 5: base + variación)."""
+    base = GRUPOS[g][(n - 1) % len(GRUPOS[g])]
+    var = ""
+    if n > len(GRUPOS[g]) or semilla:
+        rnd = random.Random("%s-%s-%s" % (g, n, semilla or ""))
+        var = ", " + rnd.choice(VARIACIONES)
+    return base + var + (". " + nota if nota else "") + ". " + ESTILO
+
+
 FRASE_GRUPO = {
     "em-01": "asado", "em-02": "consultado", "em-03": "influencia", "em-04": "recibo", "em-05": "cobras",
     "em-06": "tiempo-libre", "em-07": "invitacion", "em-08": "comentar",
@@ -251,14 +284,14 @@ FRASE_GRUPO = {
     "cl-06": "cobertura", "cl-07": "cobertura", "cl-08": "desde-casa", "cl-09": "comentar", "cl-10": "comentar",
     "cl-11": "companero", "cl-12": "sueldo",
     "s4-plataforma": "plataforma", "s4-experiencia": "experiencia", "s4-capacita": "formacion", "s4-tugente": "tu-gente",
-    "s4-cuantoganas": "cuanto", "s4-pagounico": "comisiones", "s4-ejemplo": "en-blanco", "s4-creatucuenta": "mismo-dia",
+    "s4-cuantoganas": "cuanto", "s4-pagounico": "comisiones", "s4-ejemplo": "comisiones", "s4-creatucuenta": "mismo-dia",
 }
 
 
 def conf(c=None):
     c = c or cfg()
-    E = dict({"activo": True, "cada_seg": 3.0, "por_grupo": 4, "max_por_tanda": 40,
-              "modelo": "@cf/black-forest-labs/flux-1-schnell", "pasos": 4}, **(c.get("escenas") or {}))
+    E = dict({"activo": True, "cada_seg": 3.0, "por_grupo": 8, "max_por_tanda": 40, "renovar_por_dia": 10,
+              "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "ancho": 1088, "alto": 1920, "pasos": 4}, **(c.get("escenas") or {}))
     return E
 
 
@@ -298,7 +331,7 @@ def faltantes(E=None):
                "celular", "plataforma", "experiencia", "cuanto", "sueldo"}
     out = []
     for g in GRUPOS:
-        for n in range(1, min(E["por_grupo"], len(GRUPOS[g])) + 1):
+        for n in range(1, E["por_grupo"] + 1):
             if not os.path.exists(ruta(g, n)):
                 out.append((len(disponibles(g)) > 0, g not in ganchos, n, g))
     return [(g, n) for _, _, n, g in sorted(out)]
@@ -314,9 +347,17 @@ class SinCupo(Exception):
 
 
 def _imagen(prompt, E):
+    """FLUX.2 (klein/dev) se pide en formulario multipart y sale VERTICAL NATIVA (1088×1920): nada de recortar y agrandar.
+    flux-1-schnell (el anterior) solo daba cuadradas de 1024 y había que agrandarlas casi al doble: se veían blandas."""
     url = "https://api.cloudflare.com/client/v4/accounts/%s/ai/run/%s" % (os.environ["CLOUDFLARE_ACCOUNT_ID"].strip(), E["modelo"])
-    r = requests.post(url, headers={"Authorization": "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"].strip()},
-                      json={"prompt": prompt, "steps": E["pasos"]}, timeout=180)
+    cab = {"Authorization": "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"].strip()}
+    if "flux-2" in E["modelo"]:
+        campos = {"prompt": (None, prompt), "width": (None, str(E["ancho"])), "height": (None, str(E["alto"]))}
+        if "klein-4b" not in E["modelo"]:      # el klein 4B tiene los pasos fijos en 4
+            campos["steps"] = (None, str(E.get("pasos_flux2", 25 if "dev" in E["modelo"] else 4)))
+        r = requests.post(url, headers=cab, files=campos, timeout=240)
+    else:
+        r = requests.post(url, headers=cab, json={"prompt": prompt, "steps": E["pasos"]}, timeout=180)
     # el cupo agotado se mira SOLO en las respuestas con error (una imagen buena en base64 puede contener cualquier texto)
     if r.status_code == 429:
         raise SinCupo(r.text[:200])
@@ -326,11 +367,13 @@ def _imagen(prompt, E):
         raise RuntimeError("Cloudflare %s: %s" % (r.status_code, r.text[:200]))
     if r.headers.get("content-type", "").startswith("image/"):
         return r.content
-    return base64.b64decode(r.json()["result"]["image"])
+    j = r.json()
+    img = (j.get("result") or {}).get("image") if isinstance(j.get("result"), dict) else None
+    return base64.b64decode(img or j.get("image"))
 
 
 def _vertical(datos, destino):
-    """La foto del modelo (cuadrada) → 1080×1920 centrada, con un toque de nitidez para que no quede blanda."""
+    """La foto del modelo → 1080×1920 centrada. Con FLUX.2 ya viene vertical y en tamaño: solo se recortan 4 px por lado."""
     from PIL import Image, ImageFilter
     im = Image.open(BytesIO(datos)).convert("RGB")
     w, h = im.size
@@ -341,9 +384,30 @@ def _vertical(datos, destino):
     else:
         nh = int(w / objetivo); y = (h - nh) // 2
         im = im.crop((0, y, w, y + nh))
-    im = im.resize((ANCHO, ALTO), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=1.6, percent=55, threshold=2))
+    agrandar = ANCHO / im.size[0]
+    im = im.resize((ANCHO, ALTO), Image.LANCZOS)
+    if agrandar > 1.15:     # solo si hubo que agrandar mucho (modelo viejo) se le da un toque de nitidez
+        im = im.filter(ImageFilter.UnsharpMask(radius=1.6, percent=55, threshold=2))
     os.makedirs(os.path.dirname(destino), exist_ok=True)
-    im.save(destino, quality=86, optimize=False, progressive=True)
+    im.save(destino, quality=88, optimize=False, progressive=True)   # ~250 KB: cuida el tamaño del repositorio
+
+
+def revisar_composicion(ind, E):
+    """Borra (para rehacer) las fotos cuya cara es tan grande que algún texto la taparía. Hasta 3 intentos por foto;
+    después se deja la mejor que salió y el reel la evita mientras haya otras del mismo grupo."""
+    borradas = []
+    for g in GRUPOS:
+        for rel in disponibles(g):
+            n = int(os.path.basename(rel).split(".")[0]); clave = "%s-%d" % (g, n)
+            info = ind["fotos"].setdefault(clave, {"grupo": g, "n": n})
+            k = cara(rel, ind)
+            if k and k[2] > ALTO_CARA_MAX and info.get("rehechas_cara", 0) < 3:
+                info["rehechas_cara"] = info.get("rehechas_cara", 0) + 1
+                _borrar(clave, ind)
+                borradas.append(clave)
+    if borradas:
+        log("Fotos de escena: %d con la cara demasiado grande (el texto la taparía) se rehacen: %s" % (len(borradas), ", ".join(borradas)))
+    return borradas
 
 
 def generar(cantidad=None):
@@ -355,11 +419,13 @@ def generar(cantidad=None):
         return []
     cantidad = int(cantidad or E["max_por_tanda"])
     ind = indice()
+    revisar_composicion(ind, E)
+    guardar(ind)
     hechas = []
     for g, n in faltantes(E)[:cantidad]:
         clave = "%s-%d" % (g, n)
         nota = (ind["fotos"].get(clave) or {}).get("indicacion")
-        prompt = GRUPOS[g][n - 1] + (". " + nota if nota else "") + ". " + ESTILO
+        prompt = pedido(g, n, nota, (ind["fotos"].get(clave) or {}).get("renovada"))
         try:
             datos = _imagen(prompt, E)
         except SinCupo as e:
@@ -369,14 +435,83 @@ def generar(cantidad=None):
             log("Fotos de escena: %s no salió (%s)" % (clave, str(e)[:150]))
             continue
         _vertical(datos, ruta(g, n))
-        ind["fotos"][clave] = {"grupo": g, "n": n, "creada": iso(), "modelo": E["modelo"], "indicacion": nota, "revisada": False}
+        ind.setdefault("caras", {}).pop("img/escena/%s/%d.jpg" % (g, n), None)
+        ind["fotos"][clave] = {"grupo": g, "n": n, "creada": iso(), "modelo": E["modelo"], "indicacion": nota, "revisada": False,
+                               "version": VERSION_ESTILO}
         hechas.append(clave)
         log("🖼️  Foto de escena %s lista" % clave)
         time.sleep(0.5)
+    # después, las fotos hechas con el modelo o el estilo anterior se rehacen EN EL LUGAR (la vieja sirve hasta que llega la nueva)
+    sin_cupo = False
+    viejas = [(g, int(os.path.basename(r).split(".")[0])) for g in GRUPOS for r in disponibles(g)
+              if (ind["fotos"].get("%s-%s" % (g, os.path.basename(r).split(".")[0])) or {}).get("version", 1) < VERSION_ESTILO]
+    primero = ["asado", "obra-social", "consultado", "caro", "cambiala", "secreto", "asesor", "formacion", "ciudad", "celular",
+               "plataforma", "experiencia", "cuanto", "sueldo"]
+    viejas.sort(key=lambda x: (primero.index(x[0]) if x[0] in primero else 99, x[1]))
+    for g, n in viejas[:max(0, cantidad - len(hechas))]:
+        clave = "%s-%d" % (g, n)
+        nota = (ind["fotos"].get(clave) or {}).get("indicacion")
+        try:
+            datos = _imagen(pedido(g, n, nota), E)
+        except SinCupo:
+            log("Fotos de escena: se terminó el cupo de hoy; las que faltan mejorar siguen mañana."); break
+        except Exception as e:
+            log("Fotos de escena: %s no salió (%s)" % (clave, str(e)[:150])); continue
+        _vertical(datos, ruta(g, n))
+        ind.setdefault("caras", {}).pop("img/escena/%s/%d.jpg" % (g, n), None)
+        ind["fotos"][clave] = dict(ind["fotos"].get(clave) or {}, grupo=g, n=n, creada=iso(), modelo=E["modelo"], version=VERSION_ESTILO)
+        hechas.append(clave)
+        log("🖼️  Foto de escena %s mejorada (modelo nuevo, vertical nativa)" % clave)
+    # con el banco completo y todavía cupo: se renuevan unas cuantas por día (salen las que peor rindieron o las más viejas)
+    if not faltantes(E) and len(hechas) < cantidad:
+        hechas += renovar(ind, E, min(E["renovar_por_dia"], cantidad - len(hechas)))
     guardar(ind)
     if hechas:
         avisar_nuevas(hechas, ind)
-    log("Fotos de escena: %d nuevas · faltan %d" % (len(hechas), len(faltantes(E))))
+    log("Fotos de escena: %d nuevas o mejoradas · faltan %d · quedan %d del modelo anterior" % (
+        len(hechas), len(faltantes(E)), max(0, len(viejas) - (len(hechas)))))
+    return hechas
+
+
+def renovar(ind, E, cuantas):
+    """Reemplaza `cuantas` fotos por fotos nuevas de la misma escena (otra variación). Por escena, de a una y por turno
+    (las escenas que hace más que no se renuevan, primero). Dentro de la escena sale la que peor rindió en los reels
+    (con 3 usos o más) y, si ninguna tiene datos, la más vieja. Así las fotos no se repiten y el repositorio no crece sin fin."""
+    from .comun import leer_estado
+    try:
+        brazos = (leer_estado().get("brazos") or {}).get("foto", {})
+    except Exception:
+        brazos = {}
+    ult = ind.setdefault("renovacion", {})
+    hechas = []
+    for g in sorted(GRUPOS, key=lambda g: ult.get(g, "")):
+        if len(hechas) >= cuantas:
+            break
+        fotos = disponibles(g)
+        if len(fotos) < E["por_grupo"]:
+            continue
+        def nota_de(rel):
+            b = brazos.get(rel) or {}
+            if b.get("usos", 0) >= 3:
+                return (0, (1 + b.get("ok", 0)) / (2 + b.get("ok", 0) + b.get("mal", 0)))
+            info = ind["fotos"].get("%s-%s" % (g, os.path.basename(rel).split(".")[0])) or {}
+            return (1, info.get("creada", ""))
+        sale = min(fotos, key=nota_de)
+        n = int(os.path.basename(sale).split(".")[0]); clave = "%s-%d" % (g, n)
+        semilla = iso()
+        try:
+            datos = _imagen(pedido(g, n, None, semilla), E)
+        except SinCupo:
+            log("Fotos de escena: se terminó el cupo de hoy; la renovación sigue mañana."); break
+        except Exception as e:
+            log("Fotos de escena: no salió la renovación de %s (%s)" % (clave, str(e)[:150])); continue
+        _vertical(datos, ruta(g, n))
+        ind.setdefault("caras", {}).pop(sale, None)
+        ind["fotos"][clave] = {"grupo": g, "n": n, "creada": iso(), "modelo": E["modelo"], "version": VERSION_ESTILO,
+                               "renovada": semilla, "revisada": False}
+        ult[g] = iso()
+        hechas.append(clave)
+        log("🖼️  Foto de escena %s renovada (salió la que %s)" % (clave, "peor rindió" if nota_de(sale)[0] == 0 else "era más vieja"))
     return hechas
 
 
@@ -417,6 +552,7 @@ def avisar_nuevas(claves, ind):
 
 def _borrar(clave, ind, indicacion=None):
     g, n = clave.rsplit("-", 1)
+    ind.setdefault("caras", {}).pop("img/escena/%s/%s.jpg" % (g, n), None)
     p = ruta(g, int(n))
     if os.path.exists(p):
         os.remove(p)
@@ -468,6 +604,41 @@ def revisar():
     guardar(ind)
 
 
+# ----------------------------------------------------------------------------- dónde está la cara
+_CASCADA = None
+def cara(rel, ind=None):
+    """Caja de la cara más grande de la foto, normalizada [cx, cy, alto] (0-1), o None si no hay cara.
+    El motor usa esto para correr la foto y que NINGÚN texto tape un rostro (pedido del dueño, 18/12).
+    Se calcula una vez por foto y queda guardado en datos/fotos_escena.json."""
+    global _CASCADA
+    guardar_al_final = ind is None
+    ind = ind if ind is not None else indice()
+    caras = ind.setdefault("caras", {})
+    if rel in caras:
+        return caras[rel]
+    import cv2
+    if _CASCADA is None:
+        _CASCADA = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    im = cv2.imread(os.path.join(MOTOR, rel))
+    res = None
+    if im is not None:
+        g = cv2.equalizeHist(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY))
+        H, W = g.shape
+        fs = _CASCADA.detectMultiScale(g, scaleFactor=1.08, minNeighbors=6, minSize=(int(W * 0.08), int(W * 0.08)))
+        if len(fs):
+            # todas las caras que importan (las chicas del fondo, desenfocadas, no): la franja que va del pelo al mentón
+            mayor = max(f[2] * f[3] for f in fs)
+            sig = [f for f in fs if f[2] * f[3] >= 0.3 * mayor]
+            arriba = min(y - 0.35 * h for x, y, w, h in sig)
+            abajo = max(y + 1.15 * h for x, y, w, h in sig)
+            cx = sum(x + w / 2 for x, y, w, h in sig) / len(sig)
+            res = [round(float(cx / W), 4), round(float((arriba + abajo) / 2 / H), 4), round(float((abajo - arriba) / H), 4)]
+    caras[rel] = res
+    if guardar_al_final:
+        guardar(ind)
+    return res
+
+
 # ----------------------------------------------------------------------------- para el reel
 def para_reel(frases, tiempos, c=None):
     """Lista [[t, foto], ...]: una foto nueva cada ~cada_seg segundos, siempre de la escena de la frase que se está diciendo.
@@ -475,10 +646,17 @@ def para_reel(frases, tiempos, c=None):
     E = conf(c)
     if not E["activo"]:
         return None
+    ind = indice()
     pools = []
     for f in frases:
         g = grupo_de(f)
         fotos = disponibles(g) if g else []
+        # una cara tan grande que no entra en la franja libre (entre el gancho y los subtítulos) quedaría tapada: esa foto no va
+        buenas = [x for x in fotos if not (cara(x, ind) and cara(x, ind)[2] > ALTO_CARA_MAX)]
+        fotos = buenas or fotos
+        # si el grupo ya tiene fotos del modelo nuevo (vertical nativa), se usan solo esas
+        nuevas = [x for x in fotos if (ind["fotos"].get("%s-%s" % (g, os.path.basename(x).split(".")[0])) or {}).get("version", 1) >= VERSION_ESTILO]
+        fotos = nuevas or fotos
         if not fotos:
             return None
         pools.append(fotos)
@@ -492,7 +670,8 @@ def para_reel(frases, tiempos, c=None):
             if cambios and cambios[-1][1] == foto:
                 continue
             usadas.add(foto)
-            cambios.append([-1 if not cambios else round(t0 + k * d / n - (0.15 if k == 0 else 0), 2), foto])
+            cambios.append([-1 if not cambios else round(t0 + k * d / n - (0.15 if k == 0 else 0), 2), foto, cara(foto, ind)])
+    guardar(ind)
     return cambios
 
 

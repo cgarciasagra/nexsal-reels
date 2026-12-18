@@ -154,6 +154,21 @@ def publicar_listos():
         log("Sistema en pausa: no se publica."); return
     if github.activo():
         leer_respuestas(est); guardar_estado(est)
+    if (c.get("formato") or {}).get("motor") == "foto":
+        # 18/12: se rehízo el formato de raíz. Los reels del formato anterior que quedaron en la cola no salen más.
+        for r in est["reels"].values():
+            if r["estado"] in ("pendiente", "aprobado") and r.get("formato") != "foto":
+                r["estado"] = "descartado"; r["descartado_por"] = "formato anterior"
+                if r.get("issue") and github.activo():
+                    try:
+                        github.comentar(r["issue"], "🗑️ Descartado: es del formato anterior (se rehízo el formato de raíz el 18/12).")
+                        github.cerrar(r["issue"], ["descartado"])
+                    except Exception as e:
+                        log("No pude cerrar el aviso de", r["id"], e)
+                log("Descartado (formato anterior):", r["id"])
+        guardar_estado(est)
+    if c.get("publicacion_pausada"):
+        log("Publicación en pausa (config.json → \"publicacion_pausada\": true): los reels nuevos esperan tu OK."); return
     margen = ahora() + datetime.timedelta(minutes=20)
     listos = sorted([r for r in est["reels"].values() if r["estado"] == "aprobado" and desde_iso(r["programado"]) <= margen],
                     key=lambda r: r["programado"])
