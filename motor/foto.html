@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<!-- NEXSAL · FORMATO "FOTO PROTAGONISTA" v2 (18/12: el dueño pidió calidad profesional, rehecho de raíz)
+     · Foto vertical COMPLETA a pantalla entera, con sus colores reales, movimiento de cámara lento y fundidos suaves.
+     · Gancho arriba (Montserrat Black): cada palabra entra con desenfoque al ritmo de la voz; las palabras clave llevan
+       un resaltador amarillo que se dibuja de izquierda a derecha.
+     · Subtítulos abajo (2-4 palabras): una pastilla verde se desliza detrás de la palabra que suena.
+     · Cierre: tarjeta de vidrio esmerilado con logo, frase y botón con el link.
+     · NINGÚN TEXTO TAPA UNA CARA: cada foto se corre lo justo para que las caras queden en la franja libre.
+     · Todo dentro de la zona segura de Instagram. -->
+<style>
+@font-face{font-family:M;src:url(mont800.woff2);font-weight:800}
+@font-face{font-family:M;src:url(mont900.woff2);font-weight:900}
+@font-face{font-family:I;src:url(intertight.woff2);font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#fotos{position:absolute;inset:0;overflow:hidden}
+#fotos .f{position:absolute;inset:0;opacity:0;will-change:transform,opacity}
+#fotos .f img{width:100%;height:100%;object-fit:cover;display:block;filter:contrast(1.05) saturate(1.06)}
+#vin{position:absolute;inset:0;background:radial-gradient(ellipse 85% 70% at 50% 46%,rgba(0,0,0,0) 55%,rgba(0,0,0,.38) 100%)}
+#somb_t{position:absolute;left:0;right:0;top:0;height:820px;
+  background:linear-gradient(180deg,rgba(6,8,12,.78) 0%,rgba(6,8,12,.55) 26%,rgba(6,8,12,.22) 58%,rgba(6,8,12,0) 100%)}
+#somb_b{position:absolute;left:0;right:0;bottom:0;height:980px;
+  background:linear-gradient(0deg,rgba(6,8,12,.86) 0%,rgba(6,8,12,.62) 32%,rgba(6,8,12,.22) 66%,rgba(6,8,12,0) 100%)}
+#marca{position:absolute;left:60px;top:112px;display:flex;align-items:center;gap:14px;padding:10px 22px 10px 10px;border-radius:999px;
+  background:rgba(255,255,255,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1.5px solid rgba(255,255,255,.22);
+  color:#fff;font:700 30px I,sans-serif;letter-spacing:.2px}
+#marca img{width:52px;height:52px;border-radius:50%;background:#fff;padding:5px}
+#marca small{font:600 22px I,sans-serif;letter-spacing:2.4px;text-transform:uppercase;opacity:.85}
+#titulo{position:absolute;left:62px;right:62px;top:218px;color:#fff;font:900 96px/1.06 M,sans-serif;letter-spacing:-2px}
+#titulo .w{display:inline-block;position:relative;isolation:isolate;margin-right:.24em;white-space:nowrap;text-shadow:0 4px 22px rgba(0,0,0,.45)}
+#titulo .w .hl{position:absolute;left:-.12em;right:-.12em;top:.1em;bottom:.02em;background:#FFD43B;border-radius:.16em;z-index:-1;
+  transform-origin:0 50%;transform:scaleX(0)}
+#titulo .w.em{color:#0b1220;text-shadow:none}
+#titulo .w.sigue .hl{right:-.38em}   /* palabras resaltadas seguidas: un solo trazo continuo */
+#titulo .w .tx{position:relative}
+#cap{position:absolute;left:70px;right:150px;top:1238px;height:300px}
+.cap{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:#fff;
+  font:800 80px/1.12 M,sans-serif;letter-spacing:-1px;opacity:0}
+.cap .w{display:inline-block;position:relative;margin:0 .13em;padding:0 .08em;z-index:1;
+  text-shadow:0 3px 14px rgba(0,0,0,.55),0 0 2px rgba(0,0,0,.6)}
+.cap .w.em{color:#FFD43B}
+.cap .w.on{color:#fff;text-shadow:none}
+.cap .pill{position:absolute;z-index:0;background:#16B455;border-radius:18px;box-shadow:0 10px 30px rgba(22,180,85,.35);opacity:0}
+#cta{position:absolute;left:54px;right:54px;top:1150px;border-radius:46px;padding:40px 44px 44px;opacity:0;
+  background:rgba(14,18,26,.42);backdrop-filter:blur(26px) saturate(1.3);-webkit-backdrop-filter:blur(26px) saturate(1.3);
+  border:1.5px solid rgba(255,255,255,.24);box-shadow:0 30px 80px rgba(0,0,0,.45);color:#fff}
+#cta .cab{display:flex;align-items:center;gap:16px;font:800 32px I,sans-serif}
+#cta .cab img{width:64px;height:64px;border-radius:50%;background:#fff;padding:6px}
+#cta .cab small{display:block;font:600 21px I,sans-serif;letter-spacing:2.4px;text-transform:uppercase;opacity:.8}
+#cta .txt{margin-top:24px;font:900 66px/1.08 M,sans-serif;letter-spacing:-1.4px}
+#cta .txt .w{display:inline-block;margin-right:.22em}
+#cta .txt .w.em{color:#FFD43B}
+#cta .btn{position:relative;overflow:hidden;margin-top:30px;display:flex;align-items:center;justify-content:center;gap:14px;
+  background:linear-gradient(180deg,#1fcf63,#13a64c);border-radius:999px;height:104px;font:800 38px I,sans-serif;color:#fff;
+  box-shadow:0 14px 36px rgba(19,166,76,.45),inset 0 1px 0 rgba(255,255,255,.35)}
+#cta .btn .brillo{position:absolute;top:0;bottom:0;width:180px;left:-220px;
+  background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.45),rgba(255,255,255,0));transform:skewX(-18deg)}
+#cta .acl{margin-top:18px;text-align:center;font:500 21px I,sans-serif;opacity:.72}
+</style></head><body>
+<div id="fotos"></div><div id="vin"></div><div id="somb_t"></div><div id="somb_b"></div>
+<div id="marca"><img src="logo.png"><span>NexSal</span><small id="marca_txt"></small></div>
+<div id="titulo"></div>
+<div id="cap"></div>
+<div id="cta"><div class="cab"><img src="logo.png"><div>NexSal<small id="cta_marca"></small></div></div>
+  <div class="txt" id="cta_txt"></div><div class="btn" id="cta_btn"><span id="cta_link"></span><i class="brillo"></i></div>
+  <div class="acl" id="cta_acl"></div></div>
+<script src="spec/__ID__.js"></script>
+<script>
+const SP = window.SPEC;
+const $ = id => document.getElementById(id);
+const cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const sm = v => { v = cl(v); return v * v * (3 - 2 * v); };
+const out3 = v => 1 - Math.pow(1 - cl(v), 3);
+const out5 = v => 1 - Math.pow(1 - cl(v), 5);
+const back = v => { v = cl(v); const c1 = 1.5, c3 = c1 + 1; return 1 + c3 * Math.pow(v - 1, 3) + c1 * Math.pow(v - 1, 2); };
+function palabras(el, lista, conResaltador) {
+  return lista.map(([t, w, em]) => {
+    const s = document.createElement('span'); s.className = 'w' + (em ? ' em' : '');
+    if (conResaltador && em) { const h = document.createElement('i'); h.className = 'hl'; s.appendChild(h); }
+    const x = document.createElement('span'); x.className = 'tx'; x.textContent = w; s.appendChild(x);
+    el.appendChild(s); return { el: s, hl: s.querySelector('.hl'), t: t, em: em };
+  }).map((w, i, a) => { if (w.em && a[i + 1] && a[i + 1].em) w.el.classList.add('sigue'); return w; });
+}
+// ---------------------------------------------------------------- piezas
+$('marca_txt').textContent = SP.marca || '';
+$('cta_marca').textContent = SP.marca || '';
+const T = palabras($('titulo'), SP.titulo.palabras, true);
+const C = SP.caps.map(([t0, t1, ws]) => {
+  const d = document.createElement('div'); d.className = 'cap'; $('cap').appendChild(d);
+  const pill = document.createElement('i'); pill.className = 'pill'; d.appendChild(pill);
+  return { el: d, pill: pill, t0: t0, t1: t1, ws: palabras(d, ws, false) };
+});
+const K = SP.cierre;
+palabras($('cta_txt'), K.palabras, false);
+$('cta_link').textContent = K.link ? K.link + '  →' : 'Sumate →';
+$('cta_acl').textContent = K.aclaracion || '';
+let F = [], ZONA = [0, 0], PRIMER_SUB = 0;
+const XF = 0.5;
+function iniciar() {
+// el gancho se achica solo si no entra en 3 renglones
+(function () {
+  const el = $('titulo'); let fs = parseFloat(getComputedStyle(el).fontSize);
+  while (el.scrollHeight > 3.4 * fs * 1.06 && fs > 66) { fs -= 3; el.style.fontSize = fs + 'px'; }
+})();
+// el trazo continuo del resaltador solo entre palabras del mismo renglón
+T.forEach((w, i) => { if (T[i + 1] && w.el.offsetTop !== T[i + 1].el.offsetTop) w.el.classList.remove('sigue'); });
+// cajas de cada palabra de los subtítulos (para la pastilla que se desliza) y dónde empiezan las letras de los subtítulos
+let CAP_ARRIBA = 1920;
+for (const c of C) {
+  c.el.style.opacity = 1;
+  const base = c.el.getBoundingClientRect();
+  CAP_ARRIBA = Math.min(CAP_ARRIBA, base.top);
+  c.cajas = c.ws.map(w => { const r = w.el.getBoundingClientRect(); return [r.left - base.left, r.top - base.top, r.width, r.height]; });
+  c.el.style.opacity = 0;
+}
+// ---------------------------------------------------------------- fotos: ninguna cara debajo de un texto
+const T_ABAJO = $('titulo').offsetTop + $('titulo').scrollHeight + 30;
+ZONA = [T_ABAJO, $('cta').offsetTop - 24];
+PRIMER_SUB = C.length ? C[0].t0 : K.t;
+F = SP.fotos.map(([t0, src, cara], i) => {
+  const d = document.createElement('div'); d.className = 'f'; const im = document.createElement('img'); im.src = src; d.appendChild(im);
+  $('fotos').appendChild(d);
+  const f = { el: d, t0: t0, t1: i + 1 < SP.fotos.length ? SP.fotos[i + 1][0] : SP.dur + 1, cara: cara, s: 1.04, dy: 0, tapa: false, dir: i % 2 ? -1 : 1 };
+  const W = 1080, H = 1920;
+  if (cara) {
+    const cx = cara[0] * W, cy = cara[1] * H, alto = cara[2] * H;
+    // la franja libre depende de lo que hay en pantalla mientras se ve esta foto
+    const Z = [T_ABAJO, f.t1 > K.t + 0.05 ? $('cta').offsetTop - 24 : f.t1 > PRIMER_SUB + 0.05 ? CAP_ARRIBA - 22 : 1690];
+    const necesita = dd => dd >= 0 ? 1 + dd / cy : 1 + (-dd) / (H - cy);
+    let dy = 0, sc = 1.06;
+    for (let it = 0; it < 3; it++) {
+      const obj = Math.min((Z[0] + Z[1]) / 2, Z[0] + 20 + alto * (sc + 0.06) / 2);
+      dy = obj - cy;
+      if (necesita(dy) > 1.6) dy = Math.sign(dy) * 0.6 * (dy >= 0 ? cy : H - cy);
+      sc = Math.max(1, necesita(dy)) + 0.04;
+    }
+    f.s = sc; f.dy = dy; d.style.transformOrigin = cx.toFixed(0) + 'px ' + cy.toFixed(0) + 'px';
+    const smax = sc + 0.008 * Math.max(0, f.t1 - Math.max(0, f.t0)) + 0.02;
+    f.tapa = cy + dy - alto * smax / 2 < Z[0] || cy + dy + alto * smax / 2 > Z[1];
+  } else d.style.transformOrigin = '50% 45%';
+  return f;
+});
+}
+// ---------------------------------------------------------------- cuadro a cuadro
+window.render = function (t) {
+  let tapada = 0;
+  for (const f of F) {
+    const ini = f.t0 < 0 ? -9 : f.t0;
+    if (t < ini || t > f.t1 + XF) { f.el.style.opacity = 0; continue; }
+    const a = f.t0 < 0 ? 1 : sm((t - ini) / XF);
+    const p = Math.max(0, t - Math.max(0, f.t0));
+    const entra = f.t0 < 0 ? 0 : 0.035 * (1 - out3(p / 0.9));          // entra un poco más cerca y se asienta
+    const s = f.s + entra + 0.008 * p;                                  // acercamiento lento, siempre centrado en la cara
+    const dx = f.cara ? 0 : f.dir * 5 * p;
+    f.el.style.opacity = a;
+    f.el.style.transform = 'translate(' + dx.toFixed(2) + 'px,' + f.dy.toFixed(2) + 'px) scale(' + s.toFixed(4) + ')';
+    if (f.tapa) tapada = Math.max(tapada, a);
+  }
+  // gancho
+  const vis = (1 - sm((t - K.t) / 0.35)) * (1 - tapada);
+  $('titulo').style.opacity = vis;
+  for (const w of T) {
+    const p = w.t < 0 ? 1 : (t - w.t) / 0.34;
+    const e = out5(p);
+    w.el.style.opacity = cl(p * 1.6);
+    w.el.style.filter = e >= 1 ? 'none' : 'blur(' + ((1 - e) * 14).toFixed(1) + 'px)';
+    w.el.style.transform = 'translateY(' + ((1 - back(p)) * 46).toFixed(1) + 'px)';
+    if (w.hl) w.hl.style.transform = 'scaleX(' + out3(w.t < 0 ? 1 : (t - w.t - 0.12) / 0.32).toFixed(3) + ')';
+  }
+  // subtítulos con pastilla que sigue a la palabra que suena
+  for (const c of C) {
+    const v = t >= c.t0 && t < c.t1 + 0.12 ? Math.min(out3((t - c.t0) / 0.16), 1 - sm((t - c.t1) / 0.12)) : 0;
+    c.el.style.opacity = v;
+    if (!v) continue;
+    c.el.style.transform = 'translateY(calc(-50% + ' + ((1 - back((t - c.t0) / 0.3)) * 28).toFixed(1) + 'px)) scale(' + (0.94 + 0.06 * out3((t - c.t0) / 0.25)).toFixed(3) + ')';
+    let i = -1;
+    c.ws.forEach((w, k) => { if (t >= w.t - 0.02) i = k; });
+    if (i < 0) { c.pill.style.opacity = 0; c.ws.forEach(w => w.el.classList.remove('on')); continue; }
+    const prev = i > 0 ? c.cajas[i - 1] : c.cajas[0], cur = c.cajas[i];
+    const m = out5((t - c.ws[i].t + 0.02) / 0.12);
+    const activa = m > 0.55 || i === 0 ? i : i - 1;      // el color cambia cuando la pastilla ya llegó a la palabra
+    c.ws.forEach((w, k) => w.el.classList.toggle('on', k === activa));
+    const L = (a, b) => a + (b - a) * m;
+    const bx = [L(prev[0], cur[0]), L(prev[1], cur[1]), L(prev[2], cur[2]), L(prev[3], cur[3])];
+    const pad = 12;
+    c.pill.style.opacity = 1;
+    c.pill.style.left = (bx[0] - pad) + 'px'; c.pill.style.top = (bx[1] + 6) + 'px';
+    c.pill.style.width = (bx[2] + 2 * pad) + 'px'; c.pill.style.height = (bx[3] - 8) + 'px';
+  }
+  // cierre: tarjeta que sube con rebote suave, botón con brillo que pasa
+  const k = (t - K.t) / 0.55;
+  $('cta').style.opacity = t < K.t ? 0 : cl(k * 2.2);
+  $('cta').style.transform = 'translateY(' + ((1 - back(k)) * 160).toFixed(1) + 'px) scale(' + (0.96 + 0.04 * out3(k)).toFixed(3) + ')';
+  const pb = ((t - K.t - 0.8) % 1.9) / 0.9;
+  $('cta_btn').querySelector('.brillo').style.left = (t < K.t + 0.8 ? -220 : -220 + cl(pb) * 1200) + 'px';
+  $('cta_btn').style.transform = 'scale(' + (1 + 0.025 * Math.sin(Math.max(0, t - K.t - 0.6) * 5.2)).toFixed(4) + ')';
+  $('marca').style.opacity = 1 - sm((t - K.t) / 0.3);
+};
+window.solapes = function () { return []; };   // cada pieza tiene su zona fija: nada se pisa
+const imgs = [...document.images];
+window.__ready = Promise.all([document.fonts.load('900 96px M'), document.fonts.load('800 80px M'), document.fonts.load('800 30px I'),
+  document.fonts.ready].concat(imgs.map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; }))))
+  .then(() => { iniciar(); const fx = [...document.images].filter(i => !i.complete);
+    return Promise.all(fx.map(i => new Promise(r => { i.onload = i.onerror = r; }))); })
+  .then(() => { render(0); return true; });
+</script></body></html>
