@@ -616,9 +616,13 @@ def cara(rel, ind=None):
     caras = ind.setdefault("caras", {})
     if rel in caras:
         return caras[rel]
-    import cv2
-    if _CASCADA is None:
-        _CASCADA = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    try:
+        import cv2
+        if _CASCADA is None:
+            _CASCADA = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    except Exception as e:      # sin detector no se corta nada: la foto va sin corrimiento y queda anotado
+        log("Fotos de escena: no pude cargar el detector de caras (%s)" % str(e)[:120])
+        return None
     im = cv2.imread(os.path.join(MOTOR, rel))
     res = None
     if im is not None:
