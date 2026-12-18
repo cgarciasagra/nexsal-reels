@@ -83,6 +83,27 @@ Para que ningún reel parezca de plantilla, cada uno sale con una combinación d
   - Para apagarla: `"persona": {"activo": false}`.
 - El motor con todo esto se arma solo en cada render a partir de `motor/sumate.html` (`nx/motor_estilos.py` + `motor/persona.js`).
 
+## Formato "foto protagonista" (18/12): los reels rehechos de raíz
+
+Cada reel dura **8 a 12 segundos** y tiene 3 frases: **gancho + cuerpo + cierre**.
+
+- **Fondo:** la foto hiperrealista de lo que se dice, **entera y con sus colores reales**, cambia cada ~3 s.
+- **Arriba:** el gancho en letra grande, palabra por palabra al ritmo de la voz, visible desde el primer cuadro.
+- **Abajo:** subtítulos grandes de 2 a 4 palabras; la que suena se marca en amarillo.
+- **Al final:** tarjeta blanca con el logo, la frase de cierre y el link.
+- **Un solo estilo de color** (blanco con contorno negro): se lee sobre cualquier foto. Se acabaron las paletas que no se veían.
+- **Ningún texto tapa una cara:** el sistema detecta dónde están las caras de cada foto y la corre lo justo para que queden
+  en la franja libre del medio. Las fotos con la cara demasiado grande se rehacen solas (hasta 3 veces).
+- El sistema aprende qué gancho, qué cuerpo y qué cierre rinden más, y no repite combinaciones recientes.
+- Letra Montserrat Black/ExtraBold e Inter Tight (licencia libre OFL, en `motor/`). El gancho entra palabra por palabra con
+  desenfoque y las palabras clave llevan resaltador amarillo; en los subtítulos, una pastilla verde sigue a la palabra que suena;
+  el cierre es una tarjeta de vidrio esmerilado con botón. Video a calidad alta (x264 CRF 17).
+- **Fotos verticales nativas** con FLUX.2 [klein] (1088×1920, sin recortar ni agrandar). Las del modelo anterior se rehacen
+  solas en el lugar, unas 30 por noche con el cupo gratis; mientras tanto se usan las viejas.
+- Motor: `motor/foto.html` · guion: `nx/formato_foto.py` · ajustes: `config.json → "formato"`.
+- **Publicación en pausa** hasta que apruebes el formato nuevo: los reels se producen y te llegan por mail, pero no salen.
+  Para soltarla: `config.json → "publicacion_pausada": false`. Los reels del formato anterior que quedaron en la cola se descartan solos.
+
 ## Fotos de escena: lo que dice la voz, en imágenes (16/12)
 
 Cada frase tiene su escena hiperrealista, que va **de fondo a pantalla completa** y **cambia cada ~3 segundos**, con cualquier voz

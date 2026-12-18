@@ -2,3 +2,4 @@ playwright==1.49.1
 requests>=2.31
 cryptography>=42
 Pillow>=10
+opencv-python-headless>=4.9

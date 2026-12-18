@@ -190,14 +190,27 @@
     },
     "_explicacion": "Persona de apoyo fotorrealista (generada con IA, no es una persona real) detrás de las tarjetas. Cada persona necesita motor/img/persona/<nombre>/ con neutra, duda, senala y sonrie (.jpg + _matte.png). El sistema alterna con y sin persona y aprende qué rinde más. Para apagarla: activo=false."
   },
+  "formato": {
+    "motor": "foto",
+    "duracion_min": 8.0,
+    "duracion_max": 12.0,
+    "_explicacion": "18/12 (dueño): reels rehechos de raíz. Foto entera de fondo que cambia cada ~3 s, gancho grande arriba palabra por palabra, subtítulos grandes abajo, tarjeta final con logo y link. Un solo estilo de color, legible sobre cualquier foto. Guion: gancho + cuerpo + cierre de 8 a 12 s. Motor: motor/foto.html · guion: nx/formato_foto.py. Para volver al formato anterior: motor = \"anterior\"."
+  },
+  "publicacion_pausada": true,
+  "_publicacion_pausada": "18/12: en pausa mientras se aprueba el formato nuevo. Los reels se siguen produciendo y te llegan por mail; cuando te gusten, poner false.",
   "escenas": {
     "activo": true,
     "cada_seg": 3,
-    "por_grupo": 4,
+    "por_grupo": 8,
     "max_por_tanda": 40,
-    "modelo": "@cf/black-forest-labs/flux-1-schnell",
+    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
     "pasos": 4,
-    "_explicacion": "16/12 (dueño): fotos hiperrealistas de lo que dice cada frase (ej.: '¿Sos el que organiza los asados?' → un hombre con pinta de asador en la parrilla), de fondo a pantalla completa, que cambian cada cada_seg segundos. Con cualquier voz. Son generadas con IA en Cloudflare (personas inventadas) y quedan guardadas en motor/img/escena/: no se gasta cupo en cada reel. Las escenas de cada frase están en nx/fotos_escena.py. Cuando hay fotos para todas las frases del reel, van siempre y reemplazan a la persona de apoyo. Para apagarlas: activo=false."
+    "_explicacion": "16/12 (dueño): fotos hiperrealistas de lo que dice cada frase (ej.: '¿Sos el que organiza los asados?' → un hombre con pinta de asador en la parrilla), de fondo a pantalla completa, que cambian cada cada_seg segundos. Con cualquier voz. Son generadas con IA en Cloudflare (personas inventadas) y quedan guardadas en motor/img/escena/: no se gasta cupo en cada reel. Las escenas de cada frase están en nx/fotos_escena.py. Cuando hay fotos para todas las frases del reel, van siempre y reemplazan a la persona de apoyo. Para apagarlas: activo=false.",
+    "ancho": 1088,
+    "alto": 1920,
+    "_modelo": "18/12: FLUX.2 [klein] 4B, fotos verticales nativas 1088×1920 (antes flux-1-schnell: cuadradas agrandadas, se veían blandas). Con el cupo gratis salen ~30 por día. Para la máxima calidad: @cf/black-forest-labs/flux-2-klein-9b (necesita el plan pago de Workers).",
+    "renovar_por_dia": 10,
+    "_renovacion": "18/12 (dueño): para que las fotos no se repitan. Primero se completan 8 fotos por escena; después, cada noche, se renuevan unas 10 (salen las que peor rindieron en los reels o las más viejas) con otro ángulo, lugar o momento. Se frena ahí para que el repositorio de GitHub no pase de 1 GB."
   },
   "ab_ganchos": {
     "activo": true,
