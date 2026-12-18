@@ -346,6 +346,17 @@ class SinCupo(Exception):
     pass
 
 
+def _imagen_con_reintento(prompt_de, E):
+    """El filtro automático de Cloudflare a veces rechaza fotos inocentes ("output has been flagged"). En ese caso se pide
+    de nuevo con otra variación (otro lugar, luz o ángulo), hasta 2 veces, en lugar de insistir con el mismo pedido."""
+    for intento in range(3):
+        try:
+            return _imagen(prompt_de(None if intento == 0 else "reintento-%d-%s" % (intento, iso())), E)
+        except RuntimeError as e:
+            if "flagged" not in str(e).lower() or intento == 2:
+                raise
+
+
 def _imagen(prompt, E):
     """FLUX.2 (klein/dev) se pide en formulario multipart y sale VERTICAL NATIVA (1088×1920): nada de recortar y agrandar.
     flux-1-schnell (el anterior) solo daba cuadradas de 1024 y había que agrandarlas casi al doble: se veían blandas."""
@@ -425,9 +436,9 @@ def generar(cantidad=None):
     for g, n in faltantes(E)[:cantidad]:
         clave = "%s-%d" % (g, n)
         nota = (ind["fotos"].get(clave) or {}).get("indicacion")
-        prompt = pedido(g, n, nota, (ind["fotos"].get(clave) or {}).get("renovada"))
+        semilla0 = (ind["fotos"].get(clave) or {}).get("renovada")
         try:
-            datos = _imagen(prompt, E)
+            datos = _imagen_con_reintento(lambda sem: pedido(g, n, nota, sem or semilla0), E)
         except SinCupo as e:
             log("Fotos de escena: se terminó el cupo gratis de hoy de Cloudflare (%s). Sigue en la próxima tanda." % str(e)[:80])
             break
@@ -452,7 +463,7 @@ def generar(cantidad=None):
         clave = "%s-%d" % (g, n)
         nota = (ind["fotos"].get(clave) or {}).get("indicacion")
         try:
-            datos = _imagen(pedido(g, n, nota), E)
+            datos = _imagen_con_reintento(lambda sem: pedido(g, n, nota, sem), E)
         except SinCupo:
             log("Fotos de escena: se terminó el cupo de hoy; las que faltan mejorar siguen mañana."); break
         except Exception as e:
@@ -500,7 +511,7 @@ def renovar(ind, E, cuantas):
         n = int(os.path.basename(sale).split(".")[0]); clave = "%s-%d" % (g, n)
         semilla = iso()
         try:
-            datos = _imagen(pedido(g, n, None, semilla), E)
+            datos = _imagen_con_reintento(lambda sem: pedido(g, n, None, sem or semilla), E)
         except SinCupo:
             log("Fotos de escena: se terminó el cupo de hoy; la renovación sigue mañana."); break
         except Exception as e:
