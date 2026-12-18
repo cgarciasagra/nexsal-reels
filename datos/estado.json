@@ -3775,7 +3775,7 @@
   },
   "20261218-165522-s4-cuantoganas": {
    "id": "20261218-165522-s4-cuantoganas",
-   "estado": "pendiente",
+   "estado": "descartado",
    "creado": "2026-12-18T16:56:17-03:00",
    "programado": "2026-12-18T21:30:00-03:00",
    "hora": "21:30",
@@ -3848,7 +3848,8 @@
    ],
    "par_ab": "20261218-F-as-05",
    "issue": 28,
-   "asset": "20261218-165522-s4-cuantoganas.mp4"
+   "asset": "20261218-165522-s4-cuantoganas.mp4",
+   "motivo_descarte": "descartar: es casi igual al #27 (par A/B); no conviene que salgan dos reels casi iguales la misma noche"
   },
   "20261218-165622-cl-02": {
    "id": "20261218-165622-cl-02",
@@ -3941,7 +3942,7 @@
    },
    "21:30": {
     "ok": 2.9971,
-    "mal": 3.0029,
+    "mal": 4.0029,
     "usos": 8
    }
   },
@@ -3953,7 +3954,7 @@
    },
    "s4-cuantoganas": {
     "ok": 1.4429,
-    "mal": 0.5570999999999999,
+    "mal": 1.5571,
     "usos": 2
    },
    "as-01": {
@@ -4217,7 +4218,7 @@
    },
    "corto": {
     "ok": 2.5477999999999996,
-    "mal": 2.4522,
+    "mal": 3.4522,
     "usos": 9
    },
    "largo": {
@@ -4373,7 +4374,7 @@
   "voz": {
    "vendedor:mujer": {
     "ok": 4.575099999999999,
-    "mal": 4.8248999999999995,
+    "mal": 5.8248999999999995,
     "usos": 12
    },
    "cliente:mujer": {
@@ -4749,14 +4750,14 @@
   "formato": {
    "foto": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 1.0,
     "usos": 3
    }
   },
   "cuerpo": {
    "as-05": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 1.0,
     "usos": 2
    },
    "cl-05": {
@@ -4778,7 +4779,7 @@
   "cierre": {
    "as-10": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 1.0,
     "usos": 2
    },
    "cl-09": {
@@ -4800,7 +4801,7 @@
    },
    "img/escena/mismo-dia/2.jpg": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 1.0,
     "usos": 2
    },
    "img/escena/comentar/3.jpg": {
@@ -4810,12 +4811,12 @@
    },
    "img/escena/cuanto/2.jpg": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 1.0,
     "usos": 1
    },
    "img/escena/comentar/4.jpg": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 1.0,
     "usos": 1
    },
    "img/escena/caro/2.jpg": {
