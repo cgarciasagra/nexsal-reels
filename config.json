@@ -196,8 +196,8 @@
     "duracion_max": 12.0,
     "_explicacion": "18/12 (dueño): reels rehechos de raíz. Foto entera de fondo que cambia cada ~3 s, gancho grande arriba palabra por palabra, subtítulos grandes abajo, tarjeta final con logo y link. Un solo estilo de color, legible sobre cualquier foto. Guion: gancho + cuerpo + cierre de 8 a 12 s. Motor: motor/foto.html · guion: nx/formato_foto.py. Para volver al formato anterior: motor = \"anterior\"."
   },
-  "publicacion_pausada": true,
-  "_publicacion_pausada": "18/12: en pausa mientras se aprueba el formato nuevo. Los reels se siguen produciendo y te llegan por mail; cuando te gusten, poner false.",
+  "publicacion_pausada": false,
+  "_publicacion_pausada": "18/12: el dueño soltó la pausa: se publica con el formato nuevo (foto protagonista). Para volver a frenar: true.",
   "escenas": {
     "activo": true,
     "cada_seg": 3,
