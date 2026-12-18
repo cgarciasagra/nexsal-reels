@@ -3486,7 +3486,7 @@
   },
   "20261217-055520-C2": {
    "id": "20261217-055520-C2",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-17T05:56:43-03:00",
    "programado": "2026-12-17T21:30:00-03:00",
    "hora": "21:30",
@@ -3519,7 +3519,7 @@
    "caption_fb": "¿Tu prepaga te cobra muy caro? 💸\n\nCon NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n📩 Mandanos PREPAGA por mensaje y te pasamos el enlace. O cotizá directo: https://nexsal.com.ar/?modo=afiliacion&src=w-f261217055520\n\nSin cargo y sin compromiso · Con recibo de sueldo\n\n#salud #recibodesueldo #medicinaprepaga #prepaga #corrientes",
    "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261217055520",
    "ciudad": "Corrientes",
-   "trial": true,
+   "trial": false,
    "musica": "slick.mp3",
    "brazos": [
     [
@@ -3585,7 +3585,13 @@
    ],
    "issue": 25,
    "asset": "20261217-055520-C2.mp4",
-   "aprobado_por_silencio": true
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-17T22:30:55-03:00",
+   "media_id": "17956460412048866",
+   "permalink": "https://www.instagram.com/reel/DhEk7Tjq4-c/",
+   "facebook_id": "1847243733271148",
+   "youtube_id": "0zv-r-IooW4",
+   "youtube_publicado": "2026-12-17T22:31:10-03:00"
   },
   "20261217-055643-C10": {
    "id": "20261217-055643-C10",
