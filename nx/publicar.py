@@ -190,6 +190,18 @@ def publicar_listos():
                 log("No encuentro el video de", r["id"]); r["estado"] = "error"; continue
         try:
             res = meta.publicar_instagram(local, r["caption"], tok, trial=r.get("trial", False), ia=c["meta"]["marcar_como_ia"], thumb_ms=400)
+            if r.get("trial") and not res["trial"]:
+                # Instagram no deja publicar reels de prueba en esta cuenta: se avisa UNA vez y se deja de pedir por 7 días
+                if not est.get("trial_no_disponible"):
+                    github.avisar("ℹ️ Instagram no permite reels de prueba en @%s" % c["meta"].get("instagram_usuario", ""),
+                                  "Instagram rechazó la opción de reel de prueba (\"la app no tiene permiso\"). Pasa cuando la cuenta "
+                                  "tiene menos de 200 seguidores o Instagram no la está recomendando.\n\nRevisá en la app: "
+                                  "Configuración → Estado de la cuenta → ¿Se puede recomendar tu contenido?\n\nMientras tanto el "
+                                  "sistema publica reels comunes y no arma pruebas A/B (dos reels casi iguales el mismo día bajan el alcance). "
+                                  "Cada 7 días vuelve a probar solo.")
+                est["trial_no_disponible"] = iso()
+            elif res["trial"]:
+                est.pop("trial_no_disponible", None)
             r.update({"estado": "publicado", "publicado": iso(), "media_id": res["id"], "permalink": res.get("permalink"), "trial": res["trial"]})
             log("Publicado en Instagram:", res.get("permalink"))
             if c["meta"]["publicar_en_facebook"]:

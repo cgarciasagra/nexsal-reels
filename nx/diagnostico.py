@@ -23,6 +23,16 @@ def main():
         p = meta.llamar("GET", c["meta"]["pagina_id"], tok, {"fields": "name,instagram_business_account{username}"})
         print("Página:", p.get("name"), "· Instagram:", p.get("instagram_business_account", {}).get("username"))
         print("Límite de publicación:", meta.limite_publicacion(tok))
+        # 18/12: los reels de prueba piden 200 seguidores y que la cuenta se pueda recomendar
+        ig = meta.llamar("GET", c["meta"]["instagram_id"], tok, {"fields": "username,followers_count,follows_count,media_count"})
+        print("Instagram @%s: %s seguidores · %s publicaciones" % (ig.get("username"), ig.get("followers_count"), ig.get("media_count")))
+        if (ig.get("followers_count") or 0) < 200:
+            print("  → Con menos de 200 seguidores Instagram no permite reels de prueba.")
+        try:
+            pg = meta.llamar("GET", c["meta"]["pagina_id"], tok, {"fields": "followers_count,fan_count"})
+            print("Facebook: %s seguidores de la página" % (pg.get("followers_count") or pg.get("fan_count")))
+        except Exception as e:
+            print("Facebook seguidores: no disponible (%s)" % str(e)[:80])
     except Exception as e:
         ok = False
         print("ERROR:", e)
@@ -49,6 +59,8 @@ def main():
         try:
             fotos_escena._imagen("a small green plant on a wooden table, soft daylight", fotos_escena.conf(c))
             print("Cloudflare responde: OK")
+        except fotos_escena.SinCupo:
+            print("Cloudflare responde: OK (el cupo gratis de hoy ya se usó; se renueva a las 21:00)")
         except Exception as e:
             ok = False
             print("ERROR de Cloudflare:", str(e)[:200])

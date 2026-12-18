@@ -310,7 +310,7 @@ def producir_uno_foto(c, est, hora, programado, forzar=None):
     ciudad = random.choice(list(c["ciudades"])) if c.get("ciudades") else None
     link = textos.link_para(publico, c, rid, ciudad)
     caption, caption_fb = textos.armar_ambos(publico, c, rid, ciudad)
-    trial = random.random() < c["trial_reels"]["proporcion"] if c["trial_reels"]["activo"] else False
+    trial = random.random() < c["trial_reels"]["proporcion"] if c["trial_reels"]["activo"] and not trial_no_disponible(est) else False
     if forzar:
         trial = forzar.get("trial", trial)
     brazos = [["formato", "foto"], ["gancho", frases[0]], ["cuerpo", frases[1]], ["cierre", frases[-1]],
@@ -468,6 +468,14 @@ def armar_par_ab(c, est):
             dict(publico=publico, ek=ek + "/" + rival, frases=[rival] + frases[1:], trial=True, par_ab=pid, voz=voz)]
 
 
+def trial_no_disponible(est, dias=7):
+    """Fecha en que Instagram rechazó por última vez un reel de prueba, si fue hace menos de `dias` días (después se vuelve a probar)."""
+    f = est.get("trial_no_disponible")
+    if f and (ahora() - desde_iso(f)).days < dias:
+        return f
+    return None
+
+
 def main():
     c, est = cfg(), leer_estado()
     if c.get("pausado"):
@@ -478,7 +486,12 @@ def main():
     hechos = []
     huecos = huecos_del_dia(c, est, n)
     ab = c.get("ab_ganchos", {})
-    if ab.get("activo") and len(huecos) >= 2 and ahora().timetuple().tm_yday % max(1, ab.get("cada_dias", 2)) == 0:
+    # 18/12: si Instagram no deja publicar reels de prueba (cuenta con menos de 200 seguidores o fuera de recomendaciones),
+    # los pares A/B salían como dos reels comunes casi iguales el mismo día: eso parece contenido repetido y baja el alcance.
+    sin_trial = trial_no_disponible(est)
+    if sin_trial:
+        log("Instagram no permite reels de prueba en esta cuenta (desde %s): no se arman pares A/B." % sin_trial[:10])
+    if ab.get("activo") and not sin_trial and len(huecos) >= 2 and ahora().timetuple().tm_yday % max(1, ab.get("cada_dias", 2)) == 0:
         par = armar_par_ab_foto(c, est) if es_formato_foto(c) else armar_par_ab(c, est)
         if par:
             for (hora, dt), forzar in zip(huecos[:2], par):
