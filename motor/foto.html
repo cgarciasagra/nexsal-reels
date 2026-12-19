@@ -17,6 +17,9 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 #fotos{position:absolute;inset:0;overflow:hidden}
 #fotos .f{position:absolute;inset:0;opacity:0;will-change:transform,opacity}
 #fotos .f img{width:100%;height:100%;object-fit:cover;display:block;filter:contrast(1.05) saturate(1.06)}
+#luz{position:absolute;inset:-20%;mix-blend-mode:screen;opacity:.5;pointer-events:none;
+  background:radial-gradient(ellipse 38% 30% at 50% 50%,rgba(255,214,160,.42) 0%,rgba(255,190,120,.16) 45%,rgba(255,190,120,0) 75%)}
+#grano{position:absolute;inset:0;mix-blend-mode:overlay;opacity:.10;pointer-events:none}
 #vin{position:absolute;inset:0;background:radial-gradient(ellipse 85% 70% at 50% 46%,rgba(0,0,0,0) 55%,rgba(0,0,0,.38) 100%)}
 #somb_t{position:absolute;left:0;right:0;top:0;height:820px;
   background:linear-gradient(180deg,rgba(6,8,12,.78) 0%,rgba(6,8,12,.55) 26%,rgba(6,8,12,.22) 58%,rgba(6,8,12,0) 100%)}
@@ -58,7 +61,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
   background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.45),rgba(255,255,255,0));transform:skewX(-18deg)}
 #cta .acl{margin-top:18px;text-align:center;font:500 21px I,sans-serif;opacity:.72}
 </style></head><body>
-<div id="fotos"></div><div id="vin"></div><div id="somb_t"></div><div id="somb_b"></div>
+<div id="fotos"></div><div id="luz"></div><div id="grano"></div><div id="vin"></div><div id="somb_t"></div><div id="somb_b"></div>
 <div id="marca"><img src="logo.png"><span>NexSal</span><small id="marca_txt"></small></div>
 <div id="titulo"></div>
 <div id="cap"></div>
@@ -96,6 +99,17 @@ palabras($('cta_txt'), K.palabras, false);
 $('cta_link').textContent = K.link ? K.link + '  →' : 'Sumate →';
 $('cta_acl').textContent = K.aclaracion || '';
 let F = [], ZONA = [0, 0], PRIMER_SUB = 0;
+// textura de grano: ruido fino hecho una sola vez (512 × 512) y repetido
+const GRANO = (function () {
+  try {
+    const cv = document.createElement('canvas'); cv.width = cv.height = 512; const x = cv.getContext('2d');
+    const img = x.createImageData(512, 512); let seed = 7;
+    for (let k = 0; k < img.data.length; k += 4) { seed = (seed * 16807) % 2147483647; const v = 128 + ((seed % 255) - 127) * 0.9;
+      img.data[k] = img.data[k + 1] = img.data[k + 2] = v; img.data[k + 3] = 255; }
+    x.putImageData(img, 0, 0); const url = cv.toDataURL('image/png');
+    document.getElementById('grano').style.backgroundImage = 'url(' + url + ')'; return true;
+  } catch (e) { return false; }
+})();
 const XF = 0.5;
 function iniciar() {
 // el gancho se achica solo si no entra en 3 renglones
@@ -118,27 +132,50 @@ for (const c of C) {
 const T_ABAJO = $('titulo').offsetTop + $('titulo').scrollHeight + 30;
 ZONA = [T_ABAJO, $('cta').offsetTop - 24];
 PRIMER_SUB = C.length ? C[0].t0 : K.t;
-F = SP.fotos.map(([t0, src, cara], i) => {
+const SANAS = SP.fotos.filter(([t0, src]) => FOTO_OK[src] !== false);
+window.FOTOS_DESCARTADAS = SP.fotos.length - SANAS.length;
+if (SANAS.length && SANAS[0][0] >= 0) SANAS[0] = [-1, SANAS[0][1], SANAS[0][2]];   // la primera que sirve arranca en el cuadro 0
+F = SANAS.map(([t0, src, cara], i) => {
   const d = document.createElement('div'); d.className = 'f'; const im = document.createElement('img'); im.src = src; d.appendChild(im);
   $('fotos').appendChild(d);
-  const f = { el: d, t0: t0, t1: i + 1 < SP.fotos.length ? SP.fotos[i + 1][0] : SP.dur + 1, cara: cara, s: 1.04, dy: 0, tapa: false, dir: i % 2 ? -1 : 1 };
+  const f = { el: d, t0: t0, t1: i + 1 < SANAS.length ? SANAS[i + 1][0] : SP.dur + 1, cara: cara, s: 1.04, dy: 0, tapa: false, dir: i % 2 ? -1 : 1 };
   const W = 1080, H = 1920;
+  // 18/12 (dueño): "que la imagen no parezca tan estática". Cada foto tiene su movimiento de cámara, en este orden:
+  // acercar, paneo, alejar, paneo para el otro lado. ZOOM = cuánto crece o se achica; PANEO = píxeles de recorrido.
+  f.mov = ['acercar', 'paneo', 'alejar', 'paneo'][i % 4];
+  f.panDir = (i % 8) < 4 ? 1 : -1;
+  f.ZOOM = 0.10; f.PANEO = f.mov === 'paneo' ? 70 : 0;
+  const cxp = cara ? cara[0] * W : W / 2;
+  f.sPan = 1 + (f.PANEO / 2 + 4) / Math.max(120, Math.min(cxp, W - cxp));   // agrandar lo justo para que el paneo no muestre bordes
   if (cara) {
     const cx = cara[0] * W, cy = cara[1] * H, alto = cara[2] * H;
     // la franja libre depende de lo que hay en pantalla mientras se ve esta foto
     const Z = [T_ABAJO, f.t1 > K.t + 0.05 ? $('cta').offsetTop - 24 : f.t1 > PRIMER_SUB + 0.05 ? CAP_ARRIBA - 22 : 1690];
     const necesita = dd => dd >= 0 ? 1 + dd / cy : 1 + (-dd) / (H - cy);
-    let dy = 0, sc = 1.06;
-    for (let it = 0; it < 3; it++) {
-      const obj = Math.min((Z[0] + Z[1]) / 2, Z[0] + 20 + alto * (sc + 0.06) / 2);
+    const extra = () => (f.mov === 'paneo' ? 0.02 : f.ZOOM) + 0.045;   // lo que crece la foto durante su movimiento
+    // el movimiento se adapta a la cara: si con el acercamiento la cara no entra en la franja libre, se acerca menos;
+    // si ni así entra, esa foto hace un paneo (no agranda la cara). El gancho NUNCA se esconde por el movimiento.
+    let dy = 0, sc = Math.max(1.04, f.sPan);
+    for (let it = 0; it < 4; it++) {
+      const cabe = (Z[1] - Z[0] - 24) / Math.max(1, alto);       // escala máxima a la que la cara entra en la franja libre
+      if (f.mov !== 'paneo') {
+        f.ZOOM = Math.max(0, Math.min(0.10, cabe - sc - 0.045));
+        if (f.ZOOM < 0.035) {
+          f.mov = 'paneo'; f.PANEO = 70; f.ZOOM = 0;
+          f.sPan = 1 + (f.PANEO / 2 + 4) / Math.max(120, Math.min(cx, W - cx));
+        }
+      }
+      const smaxIt = sc + extra();
+      // la cara queda pegada debajo del gancho (con aire) en su punto más grande, sin pasar del medio de la franja libre
+      const obj = Math.min((Z[0] + Z[1]) / 2, Z[0] + 18 + alto * smaxIt / 2);
       dy = obj - cy;
       if (necesita(dy) > 1.6) dy = Math.sign(dy) * 0.6 * (dy >= 0 ? cy : H - cy);
-      sc = Math.max(1, necesita(dy)) + 0.04;
+      sc = Math.max(1, necesita(dy) + 0.04, f.sPan);
     }
     f.s = sc; f.dy = dy; d.style.transformOrigin = cx.toFixed(0) + 'px ' + cy.toFixed(0) + 'px';
-    const smax = sc + 0.008 * Math.max(0, f.t1 - Math.max(0, f.t0)) + 0.02;
+    const smax = sc + extra();
     f.tapa = cy + dy - alto * smax / 2 < Z[0] || cy + dy + alto * smax / 2 > Z[1];
-  } else d.style.transformOrigin = '50% 45%';
+  } else { d.style.transformOrigin = '50% 45%'; f.s = Math.max(1.04, f.sPan); }
   return f;
 });
 }
@@ -149,14 +186,25 @@ window.render = function (t) {
     const ini = f.t0 < 0 ? -9 : f.t0;
     if (t < ini || t > f.t1 + XF) { f.el.style.opacity = 0; continue; }
     const a = f.t0 < 0 ? 1 : sm((t - ini) / XF);
-    const p = Math.max(0, t - Math.max(0, f.t0));
-    const entra = f.t0 < 0 ? 0 : 0.035 * (1 - out3(p / 0.9));          // entra un poco más cerca y se asienta
-    const s = f.s + entra + 0.008 * p;                                  // acercamiento lento, siempre centrado en la cara
-    const dx = f.cara ? 0 : f.dir * 5 * p;
+    const L = Math.max(1.2, f.t1 + XF - Math.max(0, f.t0));
+    const q = cl((t - Math.max(0, f.t0)) / L);                          // avance del movimiento de esta foto (0 → 1, parejo)
+    const entra = f.t0 < 0 ? 0 : 0.04 * (1 - out3((t - f.t0) / 0.8));   // entra un poco más cerca y se asienta
+    let s = f.s + entra, dx = 0;
+    if (f.mov === 'acercar') s += f.ZOOM * q;
+    else if (f.mov === 'alejar') s += f.ZOOM * (1 - q);
+    else { s += 0.02 * q; dx = f.panDir * f.PANEO * (q - 0.5); }
     f.el.style.opacity = a;
+    // cambio de foco: la foto nueva entra levemente desenfocada y se aclara
+    const foco = f.t0 < 0 ? 0 : (1 - sm((t - f.t0) / (XF * 1.1))) * 9;
+    f.el.style.filter = foco > 0.05 ? 'blur(' + foco.toFixed(1) + 'px)' : 'none';
     f.el.style.transform = 'translate(' + dx.toFixed(2) + 'px,' + f.dy.toFixed(2) + 'px) scale(' + s.toFixed(4) + ')';
     if (f.tapa) tapada = Math.max(tapada, a);
   }
+  // la luz cálida cruza la pantalla en diagonal, despacio, durante todo el reel
+  const u = t / Math.max(6, SP.dur);
+  $('luz').style.transform = 'translate(' + ((u - 0.5) * 70).toFixed(1) + '%,' + ((0.5 - u) * 30).toFixed(1) + '%)';
+  // grano de película: cambia en cada cuadro (como una cámara de verdad)
+  if (GRANO) $('grano').style.backgroundPosition = ((t * 9301) % 512 | 0) + 'px ' + ((t * 4973) % 512 | 0) + 'px';
   // gancho
   const vis = (1 - sm((t - K.t) / 0.35)) * (1 - tapada);
   $('titulo').style.opacity = vis;
@@ -199,8 +247,29 @@ window.render = function (t) {
 };
 window.solapes = function () { return []; };   // cada pieza tiene su zona fija: nada se pisa
 const imgs = [...document.images];
+// cada foto se carga y se revisa ANTES de armar el reel: si no carga, o es casi toda negra o de un solo color, no se usa
+const FOTO_OK = {};
+function revisarFoto(src) {
+  return new Promise(r => {
+    const im = new Image();
+    im.onload = () => {
+      try {
+        const cv = document.createElement('canvas'); cv.width = 48; cv.height = 86; const x = cv.getContext('2d');
+        x.drawImage(im, 0, 0, 48, 86); const d = x.getImageData(0, 0, 48, 86).data;
+        let s = 0, s2 = 0, n = 0;
+        for (let k = 0; k < d.length; k += 4) { const v = 0.3 * d[k] + 0.59 * d[k + 1] + 0.11 * d[k + 2]; s += v; s2 += v * v; n++; }
+        const media = s / n, desvio = Math.sqrt(Math.max(0, s2 / n - media * media));
+        FOTO_OK[src] = im.naturalWidth > 0 && media > 18 && desvio > 10;
+      } catch (e) { FOTO_OK[src] = im.naturalWidth > 0; }
+      r();
+    };
+    im.onerror = () => { FOTO_OK[src] = false; r(); };
+    im.src = src;
+  });
+}
 window.__ready = Promise.all([document.fonts.load('900 96px M'), document.fonts.load('800 80px M'), document.fonts.load('800 30px I'),
-  document.fonts.ready].concat(imgs.map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; }))))
+  document.fonts.ready].concat(imgs.map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; })))
+  .concat(SP.fotos.map(([t0, src]) => revisarFoto(src))))
   .then(() => { iniciar(); const fx = [...document.images].filter(i => !i.complete);
     return Promise.all(fx.map(i => new Promise(r => { i.onload = i.onerror = r; }))); })
   .then(() => { render(0); return true; });
