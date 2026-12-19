@@ -26,8 +26,8 @@ def activo():
     return bool(_h() and repo())
 
 
-def _req(m, ruta, **kw):
-    r = requests.request(m, API + ruta, headers=_h(), timeout=120, **kw)
+def _req(m, ruta, headers=None, **kw):
+    r = requests.request(m, API + ruta, headers=headers or _h(), timeout=120, **kw)
     if r.status_code >= 400:
         raise RuntimeError("GitHub %s %s: %s" % (m, ruta, r.text[:300]))
     return r.json() if r.content else {}
@@ -126,3 +126,47 @@ def avisar(titulo, texto):
     if any(i["title"] == titulo for i in abiertos):
         return
     crear_issue(titulo, texto, ["aviso"])
+
+
+# ----------------------------------------------------------------------------- videos de muestra públicos (19/12)
+# El repositorio del sistema es privado: desde el mail del celular, sin sesión de GitHub, el link daba "Not found".
+# La muestra liviana de cada reel va a un repositorio PÚBLICO aparte (solo videos, con nombre difícil de adivinar),
+# que se descarga desde cualquier celular sin iniciar sesión. Se borra sola cuando el reel se publica o se descarta.
+# Necesita el secreto PREVIAS_TOKEN (permiso de GitHub solo para ese repositorio). Sin él, se usa el link privado.
+def previas_repo():
+    return os.environ.get("PREVIAS_REPO") or "cgarciasagra/nexsal-previas"
+
+
+def _hp():
+    tok = os.environ.get("PREVIAS_TOKEN")
+    return {"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"} if tok else None
+
+
+def previas_activo():
+    return bool(_hp())
+
+
+def _release_previas():
+    try:
+        return _req("GET", "/repos/%s/releases/tags/muestras" % previas_repo(), headers=_hp())
+    except RuntimeError:
+        return _req("POST", "/repos/%s/releases" % previas_repo(), headers=_hp(), json={
+            "tag_name": "muestras", "name": "Muestras", "prerelease": True,
+            "body": "Muestras de reels para revisar. Se borran solas."})
+
+
+def subir_previa(ruta, nombre):
+    rel = _release_previas()
+    url = rel["upload_url"].split("{")[0] + "?name=" + nombre
+    with open(ruta, "rb") as f:
+        r = requests.post(url, headers=dict(_hp(), **{"Content-Type": "video/mp4"}), data=f, timeout=600)
+    if r.status_code >= 400:
+        raise RuntimeError("No se pudo subir la muestra %s: %s" % (nombre, r.text[:200]))
+    return r.json()["browser_download_url"]
+
+
+def borrar_previa(nombre):
+    rel = _release_previas()
+    for a in rel.get("assets", []):
+        if a["name"] == nombre:
+            _req("DELETE", "/repos/%s/releases/assets/%s" % (previas_repo(), a["id"]), headers=_hp())

@@ -5,7 +5,7 @@ PUBLICAR · aprobaciones y publicación
 modo "subir":     sube los reels recién producidos a GitHub y abre un Issue para que los apruebes.
 modo "publicar":  lee tus respuestas en los Issues y publica en Instagram (y Facebook y YouTube Shorts) los aprobados cuya hora llegó.
 """
-import os, sys, re, datetime, traceback
+import os, sys, re, datetime, traceback, secrets, subprocess
 from .comun import SALIDA, cfg, leer_estado, guardar_estado, ahora, iso, desde_iso, log
 from . import github, meta, textos, youtube
 
@@ -53,12 +53,47 @@ def subir_pendientes():
         jpg = mp4.replace(".mp4", ".jpg")
         p = github.subir_asset(jpg) if os.path.exists(jpg) else None
         titulo = "%s Reel %s · %s" % ("✅" if r["estado"] == "aprobado" else "🕐", desde_iso(r["programado"]).strftime("%d/%m %H:%M"), r["estructura"])
-        iss = github.crear_issue(titulo, _cuerpo_issue(r, a["browser_download_url"], p["browser_download_url"] if p else None),
-                                 ["pendiente"])
+        url = a["browser_download_url"]
+        previa = _subir_previa(r, mp4)
+        if previa:
+            url = previa
+        iss = github.crear_issue(titulo, _cuerpo_issue(r, url, p["browser_download_url"] if p else None), ["pendiente"])
         r["issue"] = iss["number"]
         r["asset"] = os.path.basename(mp4)
         guardar_estado(est)
         log("Issue #%s abierto para %s" % (iss["number"], r["id"]))
+
+
+def _subir_previa(r, mp4):
+    """Muestra liviana (720p, ~2-4 MB) en el repositorio público de muestras: se descarga desde el celular sin sesión."""
+    if not github.previas_activo():
+        return None
+    liviano = mp4.replace(".mp4", "-muestra.mp4")
+    try:
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", mp4, "-vf", "scale=720:-2", "-c:v", "libx264", "-preset", "veryfast",
+                        "-crf", "26", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", liviano], check=True)
+        nombre = "%s-%s.mp4" % (r["id"], secrets.token_hex(6))
+        url = github.subir_previa(liviano, nombre)
+        r["previa"] = nombre
+        return url
+    except Exception as e:
+        log("No pude subir la muestra pública (queda el link privado):", e)
+        return None
+    finally:
+        if os.path.exists(liviano):
+            os.remove(liviano)
+
+
+def limpiar_previas(est):
+    """Borra las muestras públicas de los reels que ya se publicaron o se descartaron."""
+    if not github.previas_activo():
+        return
+    for r in est["reels"].values():
+        if r.get("previa") and r["estado"] not in ("pendiente", "aprobado"):
+            try:
+                github.borrar_previa(r["previa"]); r.pop("previa")
+            except Exception as e:
+                log("No pude borrar la muestra", r["previa"], e)
 
 
 def leer_respuestas(est):
@@ -184,6 +219,7 @@ def publicar_listos():
                         log("No pude cerrar el aviso de", r["id"], e)
                 log("Descartado (guion poco claro):", r["id"])
         guardar_estado(est)
+    limpiar_previas(est); guardar_estado(est)
     if c.get("publicacion_pausada"):
         log("Publicación en pausa (config.json → \"publicacion_pausada\": true): los reels nuevos esperan tu OK."); return
     margen = ahora() + datetime.timedelta(minutes=20)
