@@ -20,6 +20,8 @@ def _cuerpo_issue(r, url_video, url_portada):
     nota = {"aprobar": "No se publica nada sin tu OK.",
             "silencio": "Si no respondés en %d horas, se publica solo." % c["aprobacion"]["horas_silencio"],
             "automatico": "Modo automático: se publica solo."}[modo]
+    if r.get("solo_con_ok"):
+        nota = "Reel de prueba: no se publica nada sin tu OK."
     return "\n".join([
         "### 🎬 [Ver el video](%s)" % url_video,
         "",
@@ -89,6 +91,8 @@ def leer_respuestas(est):
                 if decision[0] == "ahora":
                     r["programado"] = iso()
                 log("Aprobado", r["id"])
+        elif r.get("solo_con_ok"):
+            pass          # reel de prueba pedido a mano: espera tu respuesta, nunca se publica solo
         elif c["aprobacion"]["modo"] == "silencio":
             horas = (ahora() - desde_iso(r["creado"])).total_seconds() / 3600
             if horas >= c["aprobacion"]["horas_silencio"]:

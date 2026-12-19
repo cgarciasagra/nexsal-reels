@@ -383,10 +383,43 @@ def _imagen(prompt, E):
     return base64.b64decode(img or j.get("image"))
 
 
+def es_foto_valida(im):
+    """Una foto sirve si no es casi toda negra, ni blanca, ni de un solo color (pasa si el modelo devuelve una imagen vacía)."""
+    from PIL import ImageStat
+    g = im.convert("L").resize((54, 96))
+    st = ImageStat.Stat(g)
+    media, desvio = st.mean[0], st.stddev[0]
+    return 18 < media < 245 and desvio > 10
+
+
+def sana(rel, ind):
+    """Revisa (una vez por archivo) que la foto guardada abra y no esté negra o vacía. Las que no sirven no van a ningún reel."""
+    from PIL import Image
+    p = os.path.join(MOTOR, rel)
+    try:
+        firma = "%d-%d" % (os.path.getsize(p), int(os.path.getmtime(p)))
+    except OSError:
+        return False
+    cache = ind.setdefault("sanas", {})
+    if cache.get(rel, [None])[0] == firma:
+        return cache[rel][1]
+    try:
+        with Image.open(p) as im:
+            ok = es_foto_valida(im)
+    except Exception:
+        ok = False
+    cache[rel] = [firma, ok]
+    if not ok:
+        log("Fotos de escena: %s está negra, vacía o rota: no se usa y se rehace en la próxima tanda" % rel)
+    return ok
+
+
 def _vertical(datos, destino):
     """La foto del modelo → 1080×1920 centrada. Con FLUX.2 ya viene vertical y en tamaño: solo se recortan 4 px por lado."""
     from PIL import Image, ImageFilter
     im = Image.open(BytesIO(datos)).convert("RGB")
+    if not es_foto_valida(im):
+        raise RuntimeError("la foto salió negra o vacía; se pide de nuevo")
     w, h = im.size
     objetivo = ANCHO / ALTO
     if w / h > objetivo:
@@ -411,6 +444,8 @@ def revisar_composicion(ind, E):
         for rel in disponibles(g):
             n = int(os.path.basename(rel).split(".")[0]); clave = "%s-%d" % (g, n)
             info = ind["fotos"].setdefault(clave, {"grupo": g, "n": n})
+            if not sana(rel, ind):                        # negra, vacía o rota: se borra y se hace de nuevo
+                _borrar(clave, ind); borradas.append(clave); continue
             k = cara(rel, ind)
             if k and k[2] > ALTO_CARA_MAX and info.get("rehechas_cara", 0) < 3:
                 info["rehechas_cara"] = info.get("rehechas_cara", 0) + 1
@@ -445,7 +480,10 @@ def generar(cantidad=None):
         except Exception as e:
             log("Fotos de escena: %s no salió (%s)" % (clave, str(e)[:150]))
             continue
-        _vertical(datos, ruta(g, n))
+        try:
+            _vertical(datos, ruta(g, n))
+        except RuntimeError as e:          # salió negra o vacía: no se guarda, se vuelve a pedir en la próxima tanda
+            log("Fotos de escena: %s %s" % (clave, e)); continue
         ind.setdefault("caras", {}).pop("img/escena/%s/%d.jpg" % (g, n), None)
         ind["fotos"][clave] = {"grupo": g, "n": n, "creada": iso(), "modelo": E["modelo"], "indicacion": nota, "revisada": False,
                                "version": VERSION_ESTILO}
@@ -468,7 +506,10 @@ def generar(cantidad=None):
             log("Fotos de escena: se terminó el cupo de hoy; las que faltan mejorar siguen mañana."); break
         except Exception as e:
             log("Fotos de escena: %s no salió (%s)" % (clave, str(e)[:150])); continue
-        _vertical(datos, ruta(g, n))
+        try:
+            _vertical(datos, ruta(g, n))
+        except RuntimeError as e:          # salió negra o vacía: no se guarda, se vuelve a pedir en la próxima tanda
+            log("Fotos de escena: %s %s" % (clave, e)); continue
         ind.setdefault("caras", {}).pop("img/escena/%s/%d.jpg" % (g, n), None)
         ind["fotos"][clave] = dict(ind["fotos"].get(clave) or {}, grupo=g, n=n, creada=iso(), modelo=E["modelo"], version=VERSION_ESTILO)
         hechas.append(clave)
@@ -516,7 +557,10 @@ def renovar(ind, E, cuantas):
             log("Fotos de escena: se terminó el cupo de hoy; la renovación sigue mañana."); break
         except Exception as e:
             log("Fotos de escena: no salió la renovación de %s (%s)" % (clave, str(e)[:150])); continue
-        _vertical(datos, ruta(g, n))
+        try:
+            _vertical(datos, ruta(g, n))
+        except RuntimeError as e:          # salió negra o vacía: no se guarda, se vuelve a pedir en la próxima tanda
+            log("Fotos de escena: %s %s" % (clave, e)); continue
         ind.setdefault("caras", {}).pop(sale, None)
         ind["fotos"][clave] = {"grupo": g, "n": n, "creada": iso(), "modelo": E["modelo"], "version": VERSION_ESTILO,
                                "renovada": semilla, "revisada": False}
@@ -665,7 +709,7 @@ def para_reel(frases, tiempos, c=None):
     pools = []
     for f in frases:
         g = grupo_de(f)
-        fotos = disponibles(g) if g else []
+        fotos = [x for x in (disponibles(g) if g else []) if sana(x, ind)]
         # una cara tan grande que no entra en la franja libre (entre el gancho y los subtítulos) quedaría tapada: esa foto no va
         buenas = [x for x in fotos if not (cara(x, ind) and cara(x, ind)[2] > ALTO_CARA_MAX)]
         fotos = buenas or fotos

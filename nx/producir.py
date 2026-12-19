@@ -273,6 +273,30 @@ def elegir_estructura(est, ests, c):
     return max(ests, key=valor)
 
 
+def revisar_video(video, dur, puntos=(0.05, 0.3, 0.55, 0.8, 0.97)):
+    """Control final antes de mandarte el reel: mira 5 cuadros del video terminado. Si alguno sale negro o de un solo color
+    (una foto que no cargó, un error del motor), el reel NO se sube: se borra y se avisa en el registro."""
+    from PIL import Image, ImageStat
+    import io as _io
+    malos = []
+    for p in puntos:
+        t = max(0.0, min(dur - 0.1, dur * p))
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", "%.2f" % t, "-i", video, "-frames:v", "1", "-vf", "scale=108:192",
+                            "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True)
+        try:
+            st = ImageStat.Stat(Image.open(_io.BytesIO(r.stdout)).convert("L"))
+            if st.mean[0] < 14 or st.stddev[0] < 6:
+                malos.append("%.1fs" % t)
+        except Exception:
+            malos.append("%.1fs (no se pudo leer)" % t)
+    if malos:
+        try:
+            os.remove(video)
+        except OSError:
+            pass
+        raise RuntimeError("El video salió con cuadros negros o vacíos en %s: no se sube" % ", ".join(malos))
+
+
 def es_formato_foto(c):
     return (c.get("formato") or {}).get("motor") == "foto"
 
@@ -307,6 +331,7 @@ def producir_uno_foto(c, est, hora, programado, forzar=None):
     t0 = time.time()
     render(rid, formato_foto.armar_spec(rid, frases, tiempos, dur, publico, c, voz, fotos), audio, video)
     os.remove(audio)
+    revisar_video(video, dur)
     ciudad = random.choice(list(c["ciudades"])) if c.get("ciudades") else None
     link = textos.link_para(publico, c, rid, ciudad)
     caption, caption_fb = textos.armar_ambos(publico, c, rid, ciudad)
@@ -485,6 +510,25 @@ def main():
     n = int(sys.argv[1]) if len(sys.argv) > 1 else cuantos_hoy(c, est)
     hechos = []
     huecos = huecos_del_dia(c, est, n)
+    # 18/12: reel de prueba con frases elegidas a mano, por ejemplo "1 em-01,em-05,em-07" en el campo cantidad del workflow
+    if len(sys.argv) > 2 and huecos:
+        frases = [f.strip() for f in sys.argv[2].split(",") if f.strip()]
+        faltan = [f for f in frases if f not in BANCO]
+        if faltan:
+            raise SystemExit("Estas frases no existen en el banco: %s" % ", ".join(faltan))
+        p = BANCO[frases[0]]["publico"]
+        publico = p if p != "todos" else next((BANCO[f]["publico"] for f in frases if BANCO[f]["publico"] != "todos"), "vendedor")
+        hora, dt = huecos[0]
+        forzar = dict(publico=publico, frases=frases)
+        if len(sys.argv) > 3 and sys.argv[3] in VOZ_CARPETAS:      # voz elegida: "1 em-01,em-05,em-07 hombre"
+            forzar["voz"] = sys.argv[3]
+        rid = producir_uno(c, est, hora, dt, forzar)
+        est["reels"][rid]["solo_con_ok"] = True      # reel de prueba: espera tu OK, nunca se aprueba por silencio
+        est["reels"][rid]["estado"] = "pendiente"
+        hechos.append(rid)
+        guardar_estado(est)
+        log("Reel de prueba con frases elegidas:", ", ".join(frases))
+        return hechos
     ab = c.get("ab_ganchos", {})
     # 18/12: si Instagram no deja publicar reels de prueba (cuenta con menos de 200 seguidores o fuera de recomendaciones),
     # los pares A/B salían como dos reels comunes casi iguales el mismo día: eso parece contenido repetido y baja el alcance.
@@ -500,7 +544,12 @@ def main():
             huecos = huecos[2:]
             log("Prueba A/B de ganchos: %s contra %s" % (par[0]["frases"][0], par[1]["frases"][0]))
     for hora, dt in huecos:
-        hechos.append(producir_uno(c, est, hora, dt))
+        for intento in range(2):      # si un reel no pasa el control final, se arma otro con otra combinación
+            try:
+                hechos.append(producir_uno(c, est, hora, dt))
+                break
+            except Exception as e:
+                log("Reel de las %s no salió (%s)%s" % (hora, str(e)[:200], ": pruebo con otra combinación" if intento == 0 else ": queda ese horario libre"))
         guardar_estado(est)
     log("Producidos:", len(hechos))
     return hechos
