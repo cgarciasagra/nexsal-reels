@@ -3698,7 +3698,7 @@
   },
   "20261218-165412-as-03": {
    "id": "20261218-165412-as-03",
-   "estado": "pendiente",
+   "estado": "publicado",
    "creado": "2026-12-18T16:55:22-03:00",
    "programado": "2026-12-18T19:30:00-03:00",
    "hora": "19:30",
@@ -3725,7 +3725,7 @@
    "caption_fb": "Un trabajo que podés empezar desde tu celular 📱\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261218165412\n\nActividad independiente, por comisión · Mayores de 18\n\n#argentina #busquedalaboral #asesorcomercial #empleo #caba",
    "link": "https://nexsal.com.ar/sumate?src=w-r261218165412",
    "ciudad": "CABA",
-   "trial": true,
+   "trial": false,
    "musica": "slick.mp3",
    "brazos": [
     [
@@ -3771,7 +3771,14 @@
    ],
    "par_ab": "20261218-F-as-05",
    "issue": 27,
-   "asset": "20261218-165412-as-03.mp4"
+   "asset": "20261218-165412-as-03.mp4",
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-18T22:30:18-03:00",
+   "media_id": "18118389221579895",
+   "permalink": "https://www.instagram.com/reel/DhHJqkSyM4z/",
+   "facebook_id": "1758491705988561",
+   "youtube_id": "q4yezbXf4as",
+   "youtube_publicado": "2026-12-18T22:30:33-03:00"
   },
   "20261218-165522-s4-cuantoganas": {
    "id": "20261218-165522-s4-cuantoganas",
@@ -3853,7 +3860,7 @@
   },
   "20261218-165622-cl-02": {
    "id": "20261218-165622-cl-02",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "creado": "2026-12-18T16:57:24-03:00",
    "programado": "2026-12-19T12:30:00-03:00",
    "hora": "12:30",
@@ -3925,7 +3932,8 @@
     ]
    ],
    "issue": 29,
-   "asset": "20261218-165622-cl-02.mp4"
+   "asset": "20261218-165622-cl-02.mp4",
+   "aprobado_por_silencio": true
   }
  },
  "brazos": {
@@ -4881,5 +4889,6 @@
    "pb": 0.4325,
    "gana": "empate"
   }
- ]
+ ],
+ "trial_no_disponible": "2026-12-18T22:30:18-03:00"
 }
