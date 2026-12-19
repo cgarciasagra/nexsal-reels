@@ -4011,6 +4011,94 @@
    "solo_con_ok": true,
    "issue": 31,
    "asset": "20261218-233150-em-01.mp4"
+  },
+  "20261219-005902-em-01": {
+   "id": "20261219-005902-em-01",
+   "estado": "pendiente",
+   "creado": "2026-12-19T01:01:42-03:00",
+   "programado": "2026-12-19T19:30:00-03:00",
+   "hora": "19:30",
+   "publico": "embajador",
+   "estructura": "F:em-01+em-09+em-11+em-07",
+   "frases": [
+    "em-01",
+    "em-09",
+    "em-11",
+    "em-07"
+   ],
+   "variantes": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "combinacion": "F:em-01+em-09+em-11+em-07",
+   "duracion": 13.73,
+   "voz": "hombre",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "Recomendá y ganá, sin vender nada 🙌\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: nexsal.com.ar/embajadores\n🔗 El link está en nuestro perfil 👆\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#trabajo #ingresoextra #ganardinero #prepaga #corrientes",
+   "caption_fb": "Recomendá y ganá, sin vender nada 🙌\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261219005902\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#trabajo #ingresoextra #ganardinero #prepaga #corrientes",
+   "link": "https://nexsal.com.ar/embajadores?src=w-r261219005902",
+   "ciudad": "Corrientes",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "E-asado-ganas"
+    ],
+    [
+     "gancho",
+     "em-01"
+    ],
+    [
+     "cuerpo",
+     "em-09"
+    ],
+    [
+     "cierre",
+     "em-07"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "19:30"
+    ],
+    [
+     "voz",
+     "embajador:hombre"
+    ],
+    [
+     "foto",
+     "img/escena/asado/5.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/companero/1.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/cobras/4.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/invitacion/2.jpg"
+    ]
+   ],
+   "solo_con_ok": true,
+   "previa": "20261219-005902-em-01-0ee05a83a214.mp4",
+   "issue": 32,
+   "asset": "20261219-005902-em-01.mp4"
   }
  },
  "brazos": {
@@ -4023,7 +4111,7 @@
    "19:30": {
     "ok": 2.3204000000000002,
     "mal": 2.4796,
-    "usos": 8
+    "usos": 9
    },
    "21:30": {
     "ok": 2.9971,
@@ -4090,7 +4178,7 @@
    "em-01": {
     "ok": 0.1815,
     "mal": 0.2185,
-    "usos": 3
+    "usos": 4
    },
    "em-02": {
     "ok": 0.173,
@@ -4299,7 +4387,7 @@
    "medio": {
     "ok": 5.144099999999999,
     "mal": 5.4559,
-    "usos": 16
+    "usos": 17
    },
    "corto": {
     "ok": 2.5477999999999996,
@@ -4480,7 +4568,7 @@
    "embajador:hombre": {
     "ok": 0.3545,
     "mal": 0.4455,
-    "usos": 5
+    "usos": 6
    }
   },
   "variante:as-04": {
@@ -4836,7 +4924,7 @@
    "foto": {
     "ok": 0.0,
     "mal": 1.0,
-    "usos": 4
+    "usos": 5
    }
   },
   "cuerpo": {
@@ -4864,6 +4952,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "em-09": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "cierre": {
@@ -4885,7 +4978,7 @@
    "em-07": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "foto": {
@@ -4935,6 +5028,28 @@
     "usos": 1
    },
    "img/escena/invitacion/2.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 2
+   },
+   "img/escena/asado/5.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/companero/1.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/cobras/4.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "guion": {
+   "E-asado-ganas": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
