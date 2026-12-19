@@ -98,7 +98,7 @@ const K = SP.cierre;
 palabras($('cta_txt'), K.palabras, false);
 $('cta_link').textContent = K.link ? K.link + '  →' : 'Sumate →';
 $('cta_acl').textContent = K.aclaracion || '';
-let F = [], ZONA = [0, 0], PRIMER_SUB = 0;
+let F = [], PRIMER_SUB = 0, FIN_G = 0, CAP_TOP = 1238, CAP_TOP_ALT = 160;
 // textura de grano: ruido fino hecho una sola vez (512 × 512) y repetido
 const GRANO = (function () {
   try {
@@ -120,68 +120,94 @@ function iniciar() {
 // el trazo continuo del resaltador solo entre palabras del mismo renglón
 T.forEach((w, i) => { if (T[i + 1] && w.el.offsetTop !== T[i + 1].el.offsetTop) w.el.classList.remove('sigue'); });
 // cajas de cada palabra de los subtítulos (para la pastilla que se desliza) y dónde empiezan las letras de los subtítulos
-let CAP_ARRIBA = 1920;
+let CAP_ARRIBA = 1920, CAP_ABAJO = 0;
 for (const c of C) {
   c.el.style.opacity = 1;
   const base = c.el.getBoundingClientRect();
-  CAP_ARRIBA = Math.min(CAP_ARRIBA, base.top);
+  CAP_ARRIBA = Math.min(CAP_ARRIBA, base.top); CAP_ABAJO = Math.max(CAP_ABAJO, base.bottom);
   c.cajas = c.ws.map(w => { const r = w.el.getBoundingClientRect(); return [r.left - base.left, r.top - base.top, r.width, r.height]; });
   c.el.style.opacity = 0;
 }
 // ---------------------------------------------------------------- fotos: ninguna cara debajo de un texto
-const T_ABAJO = $('titulo').offsetTop + $('titulo').scrollHeight + 30;
-ZONA = [T_ABAJO, $('cta').offsetTop - 24];
+// 19/12 (dueño): "cuando ya no está en pantalla el asador muestra el texto" y "ningún texto tape el rostro".
+// El gancho va SOLO con sus fotos (se va cuando empieza el cuerpo) y, si la cara de su foto queda arriba,
+// el gancho baja a la parte de abajo de la pantalla (ahí todavía no hay subtítulos). Así nunca se esconde ni tapa.
 PRIMER_SUB = C.length ? C[0].t0 : K.t;
+const FIN_GANCHO = PRIMER_SUB - 0.05; FIN_G = PRIMER_SUB - 0.25;
+const MARCA_ABAJO = $('marca').offsetTop + $('marca').offsetHeight + 22;
+const TH = $('titulo').scrollHeight;
+const MARCA_DER = $('marca').offsetLeft + $('marca').offsetWidth + 24;
+// arriba de todo solo está la pastillita de la marca: si una cara llega ahí, la marca se oculta mientras se ve esa foto
+const POS = { arriba: { top: 218, zona: [218 + TH + 30, 1690] }, abajo: { top: 1660 - TH, zona: [36, 1660 - TH - 30] } };
 const SANAS = SP.fotos.filter(([t0, src]) => FOTO_OK[src] !== false);
 window.FOTOS_DESCARTADAS = SP.fotos.length - SANAS.length;
 if (SANAS.length && SANAS[0][0] >= 0) SANAS[0] = [-1, SANAS[0][1], SANAS[0][2]];   // la primera que sirve arranca en el cuadro 0
+const W = 1080, H = 1920;
+CAP_TOP = $("cap").offsetTop; CAP_TOP_ALT = MARCA_ABAJO - 40;
+// cómo se mueve una foto para que su cara quede entera dentro de la franja libre Z (sin texto encima)
+function ajustar(i, cara, Z) {
+  const f = { mov: ['acercar', 'paneo', 'alejar', 'paneo'][i % 4], panDir: cara ? (cara[0] < 0.5 ? 1 : -1) : ((i % 8) < 4 ? 1 : -1), ZOOM: 0.10 };   // el paneo lleva la cara hacia el centro, nunca hacia el borde
+  f.PANEO = f.mov === 'paneo' ? 70 : 0;
+  const cxp = cara ? cara[0] * W : W / 2;
+  f.sPan = 1 + (f.PANEO / 2 + 4) / Math.max(120, Math.min(cxp, W - cxp));   // agrandar lo justo para que el paneo no muestre bordes
+  if (!cara) { f.s = Math.max(1.04, f.sPan); f.dy = 0; f.tapa = false; f.origen = '50% 45%'; return f; }
+  const cx = cara[0] * W, cy = cara[1] * H, alto = cara[2] * H;
+  const necesita = dd => dd >= 0 ? 1 + dd / cy : 1 + (-dd) / (H - cy);
+  const extra = () => (f.mov === 'paneo' ? 0.02 : f.ZOOM) + 0.045;     // lo que crece la foto durante su movimiento
+  let dy = 0, sc = Math.max(1.04, f.sPan);
+  for (let it = 0; it < 4; it++) {
+    const cabe = (Z[1] - Z[0] - 24) / Math.max(1, alto);
+    if (f.mov !== 'paneo') {
+      f.ZOOM = Math.max(0, Math.min(0.10, cabe - sc - 0.045));
+      if (f.ZOOM < 0.035) { f.mov = 'paneo'; f.PANEO = 70; f.ZOOM = 0; f.sPan = 1 + (f.PANEO / 2 + 4) / Math.max(120, Math.min(cx, W - cx)); }
+    }
+    const smaxIt = sc + extra();
+    // la cara se lleva al centro de la franja libre (o lo más cerca posible de donde ya está)
+    const lo = Z[0] + 12 + alto * smaxIt / 2, hi = Z[1] - 12 - alto * smaxIt / 2;
+    const obj = lo <= hi ? Math.min(Math.max(cy, lo), hi) : (Z[0] + Z[1]) / 2;
+    dy = obj - cy;
+    if (necesita(dy) > 1.6) dy = Math.sign(dy) * 0.6 * (dy >= 0 ? cy : H - cy);
+    sc = Math.max(1, necesita(dy) + 0.04, f.sPan);
+  }
+  const smax = sc + extra();
+  f.s = sc; f.dy = dy; f.origen = cx.toFixed(0) + 'px ' + cy.toFixed(0) + 'px';
+  f.tapa = cy + dy - alto * smax / 2 < Z[0] - 2 || cy + dy + alto * smax / 2 > Z[1] + 2;
+  f.margen = Math.min(cy + dy - alto * smax / 2 - Z[0], Z[1] - (cy + dy + alto * smax / 2));
+  const ancho = alto * 0.8 * smax;
+  f.ocultaMarca = cy + dy - alto * smax / 2 < MARCA_ABAJO && cx - ancho / 2 < MARCA_DER;
+  return f;
+}
+const t1De = i => i + 1 < SANAS.length ? SANAS[i + 1][0] : SP.dur + 1;
+const delGancho = i => SANAS[i][0] < FIN_G;
+// dónde va el gancho: arriba, salvo que alguna de sus fotos solo entre con el gancho abajo
+let lugar = 'arriba';
+{
+  const puntaje = l => SANAS.reduce((acc, x, i) => delGancho(i) ? acc + (ajustar(i, x[2], POS[l].zona).tapa ? 1000 : 0) : acc, 0);
+  if (puntaje('arriba') > 0 && puntaje('abajo') < puntaje('arriba')) lugar = 'abajo';
+}
+$('titulo').style.top = POS[lugar].top + 'px';
+window.LUGAR_GANCHO = lugar;
 F = SANAS.map(([t0, src, cara], i) => {
   const d = document.createElement('div'); d.className = 'f'; const im = document.createElement('img'); im.src = src; d.appendChild(im);
   $('fotos').appendChild(d);
-  const f = { el: d, t0: t0, t1: i + 1 < SANAS.length ? SANAS[i + 1][0] : SP.dur + 1, cara: cara, s: 1.04, dy: 0, tapa: false, dir: i % 2 ? -1 : 1 };
-  const W = 1080, H = 1920;
-  // 18/12 (dueño): "que la imagen no parezca tan estática". Cada foto tiene su movimiento de cámara, en este orden:
-  // acercar, paneo, alejar, paneo para el otro lado. ZOOM = cuánto crece o se achica; PANEO = píxeles de recorrido.
-  f.mov = ['acercar', 'paneo', 'alejar', 'paneo'][i % 4];
-  f.panDir = (i % 8) < 4 ? 1 : -1;
-  f.ZOOM = 0.10; f.PANEO = f.mov === 'paneo' ? 70 : 0;
-  const cxp = cara ? cara[0] * W : W / 2;
-  f.sPan = 1 + (f.PANEO / 2 + 4) / Math.max(120, Math.min(cxp, W - cxp));   // agrandar lo justo para que el paneo no muestre bordes
-  if (cara) {
-    const cx = cara[0] * W, cy = cara[1] * H, alto = cara[2] * H;
-    // la franja libre depende de lo que hay en pantalla mientras se ve esta foto
-    const Z = [T_ABAJO, f.t1 > K.t + 0.05 ? $('cta').offsetTop - 24 : f.t1 > PRIMER_SUB + 0.05 ? CAP_ARRIBA - 22 : 1690];
-    const necesita = dd => dd >= 0 ? 1 + dd / cy : 1 + (-dd) / (H - cy);
-    const extra = () => (f.mov === 'paneo' ? 0.02 : f.ZOOM) + 0.045;   // lo que crece la foto durante su movimiento
-    // el movimiento se adapta a la cara: si con el acercamiento la cara no entra en la franja libre, se acerca menos;
-    // si ni así entra, esa foto hace un paneo (no agranda la cara). El gancho NUNCA se esconde por el movimiento.
-    let dy = 0, sc = Math.max(1.04, f.sPan);
-    for (let it = 0; it < 4; it++) {
-      const cabe = (Z[1] - Z[0] - 24) / Math.max(1, alto);       // escala máxima a la que la cara entra en la franja libre
-      if (f.mov !== 'paneo') {
-        f.ZOOM = Math.max(0, Math.min(0.10, cabe - sc - 0.045));
-        if (f.ZOOM < 0.035) {
-          f.mov = 'paneo'; f.PANEO = 70; f.ZOOM = 0;
-          f.sPan = 1 + (f.PANEO / 2 + 4) / Math.max(120, Math.min(cx, W - cx));
-        }
-      }
-      const smaxIt = sc + extra();
-      // la cara queda pegada debajo del gancho (con aire) en su punto más grande, sin pasar del medio de la franja libre
-      const obj = Math.min((Z[0] + Z[1]) / 2, Z[0] + 18 + alto * smaxIt / 2);
-      dy = obj - cy;
-      if (necesita(dy) > 1.6) dy = Math.sign(dy) * 0.6 * (dy >= 0 ? cy : H - cy);
-      sc = Math.max(1, necesita(dy) + 0.04, f.sPan);
-    }
-    f.s = sc; f.dy = dy; d.style.transformOrigin = cx.toFixed(0) + 'px ' + cy.toFixed(0) + 'px';
-    const smax = sc + extra();
-    f.tapa = cy + dy - alto * smax / 2 < Z[0] || cy + dy + alto * smax / 2 > Z[1];
-  } else { d.style.transformOrigin = '50% 45%'; f.s = Math.max(1.04, f.sPan); }
-  return f;
+  const t1 = t1De(i);
+  // la franja libre depende de lo que hay en pantalla mientras se ve esta foto
+  const Z = delGancho(i) ? POS[lugar].zona
+          : [36, t1 > K.t + 0.05 ? $('cta').offsetTop - 24 : CAP_ARRIBA - 22];
+  if (delGancho(i) && t1 > PRIMER_SUB + 0.05) Z[1] = Math.min(Z[1], CAP_ARRIBA - 22);   // sigue cuando aparecen los subtítulos
+  let a = ajustar(i, cara, Z);
+  // si la cara de una foto del cuerpo choca con los subtítulos, mientras se ve esa foto los subtítulos suben arriba
+  if (!delGancho(i) && a.tapa && t1 <= K.t + 0.05) {
+    const b = ajustar(i, cara, [CAP_ABAJO - CAP_TOP + CAP_TOP_ALT + 22, 1884]);
+    if (!b.tapa || b.margen > a.margen) { a = b; a.capsArriba = true; }
+  }
+  d.style.transformOrigin = a.origen;
+  return Object.assign(a, { el: d, t0: t0, t1: t1, cara: cara, gancho: delGancho(i) });
 });
 }
 // ---------------------------------------------------------------- cuadro a cuadro
 window.render = function (t) {
-  let tapada = 0;
+  let tapada = 0, sinMarca = 0, capsArriba = 0, mayor = -1;
   for (const f of F) {
     const ini = f.t0 < 0 ? -9 : f.t0;
     if (t < ini || t > f.t1 + XF) { f.el.style.opacity = 0; continue; }
@@ -198,7 +224,9 @@ window.render = function (t) {
     const foco = f.t0 < 0 ? 0 : (1 - sm((t - f.t0) / (XF * 1.1))) * 9;
     f.el.style.filter = foco > 0.05 ? 'blur(' + foco.toFixed(1) + 'px)' : 'none';
     f.el.style.transform = 'translate(' + dx.toFixed(2) + 'px,' + f.dy.toFixed(2) + 'px) scale(' + s.toFixed(4) + ')';
-    if (f.tapa) tapada = Math.max(tapada, a);
+    if (f.tapa && f.gancho) tapada = Math.max(tapada, a);
+    if (f.ocultaMarca) sinMarca = Math.max(sinMarca, a);
+    if (a > mayor) { mayor = a; capsArriba = f.capsArriba ? 1 : 0; }   // último recurso: el gancho no tapa una cara
   }
   // la luz cálida cruza la pantalla en diagonal, despacio, durante todo el reel
   const u = t / Math.max(6, SP.dur);
@@ -206,7 +234,8 @@ window.render = function (t) {
   // grano de película: cambia en cada cuadro (como una cámara de verdad)
   if (GRANO) $('grano').style.backgroundPosition = ((t * 9301) % 512 | 0) + 'px ' + ((t * 4973) % 512 | 0) + 'px';
   // gancho
-  const vis = (1 - sm((t - K.t) / 0.35)) * (1 - tapada);
+  // el gancho va con sus fotos: se va cuando empieza el cuerpo (y nunca vuelve sobre otra foto)
+  const vis = (1 - sm((t - FIN_G) / 0.3)) * (1 - tapada);
   $('titulo').style.opacity = vis;
   for (const w of T) {
     const p = w.t < 0 ? 1 : (t - w.t) / 0.34;
@@ -216,7 +245,8 @@ window.render = function (t) {
     w.el.style.transform = 'translateY(' + ((1 - back(p)) * 46).toFixed(1) + 'px)';
     if (w.hl) w.hl.style.transform = 'scaleX(' + out3(w.t < 0 ? 1 : (t - w.t - 0.12) / 0.32).toFixed(3) + ')';
   }
-  // subtítulos con pastilla que sigue a la palabra que suena
+  // subtítulos con pastilla que sigue a la palabra que suena (arriba si la cara de la foto está abajo)
+  $('cap').style.top = (capsArriba ? CAP_TOP_ALT : CAP_TOP) + 'px';
   for (const c of C) {
     const v = t >= c.t0 && t < c.t1 + 0.12 ? Math.min(out3((t - c.t0) / 0.16), 1 - sm((t - c.t1) / 0.12)) : 0;
     c.el.style.opacity = v;
@@ -243,7 +273,7 @@ window.render = function (t) {
   const pb = ((t - K.t - 0.8) % 1.9) / 0.9;
   $('cta_btn').querySelector('.brillo').style.left = (t < K.t + 0.8 ? -220 : -220 + cl(pb) * 1200) + 'px';
   $('cta_btn').style.transform = 'scale(' + (1 + 0.025 * Math.sin(Math.max(0, t - K.t - 0.6) * 5.2)).toFixed(4) + ')';
-  $('marca').style.opacity = 1 - sm((t - K.t) / 0.3);
+  $('marca').style.opacity = (1 - sm((t - K.t) / 0.3)) * (1 - sinMarca);
 };
 window.solapes = function () { return []; };   // cada pieza tiene su zona fija: nada se pisa
 const imgs = [...document.images];
