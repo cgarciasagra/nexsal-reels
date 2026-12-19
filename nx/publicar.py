@@ -170,6 +170,19 @@ def publicar_listos():
                     except Exception as e:
                         log("No pude cerrar el aviso de", r["id"], e)
                 log("Descartado (formato anterior):", r["id"])
+        # 19/12: solo salen guiones revisados (nx/formato_foto.GUIONES). Los armados al azar antes de eso no se entendían.
+        from .formato_foto import GUIONES
+        revisados = {tuple(v) for v in GUIONES.values()}
+        for r in est["reels"].values():
+            if r["estado"] in ("pendiente", "aprobado") and r.get("formato") == "foto" and tuple(r.get("frases") or ()) not in revisados:
+                r["estado"] = "descartado"; r["descartado_por"] = "guion poco claro"
+                if r.get("issue") and github.activo():
+                    try:
+                        github.comentar(r["issue"], "🗑️ Descartado: el guion no se entendía solo (se revisaron todos los guiones el 19/12).")
+                        github.cerrar(r["issue"], ["descartado"])
+                    except Exception as e:
+                        log("No pude cerrar el aviso de", r["id"], e)
+                log("Descartado (guion poco claro):", r["id"])
         guardar_estado(est)
     if c.get("publicacion_pausada"):
         log("Publicación en pausa (config.json → \"publicacion_pausada\": true): los reels nuevos esperan tu OK."); return

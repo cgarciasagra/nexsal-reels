@@ -283,6 +283,7 @@ FRASE_GRUPO = {
     "cl-01": "obra-social", "cl-02": "caro", "cl-03": "cambiala", "cl-04": "secreto", "cl-05": "en-blanco",
     "cl-06": "cobertura", "cl-07": "cobertura", "cl-08": "desde-casa", "cl-09": "comentar", "cl-10": "comentar",
     "cl-11": "companero", "cl-12": "sueldo",
+    "em-09": "companero", "em-10": "cobras", "em-11": "cobras", "cl-13": "en-blanco", "as-11": "comisiones",
     "s4-plataforma": "plataforma", "s4-experiencia": "experiencia", "s4-capacita": "formacion", "s4-tugente": "tu-gente",
     "s4-cuantoganas": "cuanto", "s4-pagounico": "comisiones", "s4-ejemplo": "comisiones", "s4-creatucuenta": "mismo-dia",
 }

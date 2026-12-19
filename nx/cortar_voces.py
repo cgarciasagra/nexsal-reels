@@ -16,10 +16,15 @@ import os, re, glob, subprocess, shutil
 from .comun import VOCES, log
 from .banco import BANCO
 
+def _de(prefijos, bloque=None):
+    return [k for k in BANCO if k.startswith(prefijos) and BANCO[k].get("bloque") == bloque]
+
+
 BLOQUES = {
-    "clientes": [k for k in BANCO if k.startswith("cl-")],
-    "embajadores": [k for k in BANCO if k.startswith("em-")],
-    "asesores": [k for k in BANCO if k.startswith("as-")] + [k for k in BANCO if k.startswith("pi-")],
+    "nuevas": [k for k in BANCO if BANCO[k].get("bloque") == "nuevas"],   # BLOQUE 4 (19/12): bloque-nuevas.mp3
+    "clientes": _de("cl-"),
+    "embajadores": _de("em-"),
+    "asesores": _de("as-") + _de("pi-"),
 }
 
 
@@ -132,7 +137,7 @@ def main():
         nombre = os.path.basename(f).lower()
         bloque = next((b for b in BLOQUES if b in nombre), None)
         if not bloque:
-            errores.append("No sé a qué bloque corresponde %s (el nombre tiene que incluir clientes, embajadores o asesores)." % nombre); continue
+            errores.append("No sé a qué bloque corresponde %s (el nombre tiene que incluir clientes, embajadores, asesores o nuevas)." % nombre); continue
         # voz de hombre: el nombre del archivo incluye "hombre" o "masculin" → voces/hombre/
         carpeta = os.path.join(VOCES, "hombre") if ("hombre" in nombre or "masculin" in nombre) else VOCES
         log("Cortando", nombre, "(voz de hombre)" if carpeta != VOCES else "")

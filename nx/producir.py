@@ -302,7 +302,7 @@ def es_formato_foto(c):
 
 
 def producir_uno_foto(c, est, hora, programado, forzar=None):
-    """Formato "foto protagonista" (nx/formato_foto.py + motor/foto.html): gancho + cuerpo + cierre, 8 a 12 s, foto entera."""
+    """Formato "foto protagonista" (nx/formato_foto.py + motor/foto.html): guiones revisados (formato_foto.GUIONES), 10 a 17 s, foto entera."""
     recientes = sorted(est["reels"].values(), key=lambda r: r["creado"])[-6:]
     if forzar:
         publico, frases = forzar["publico"], list(forzar["frases"])
@@ -316,8 +316,7 @@ def producir_uno_foto(c, est, hora, programado, forzar=None):
             if len(opciones_voz) > 1 else opciones_voz[0]
         combos = formato_foto.combinaciones(publico, voz, c, lambda f: duracion(ruta_voz(f, voz)))
         if not combos:
-            raise RuntimeError("No hay combinaciones de %s con voz de %s que duren entre %s y %s s" % (
-                publico, voz, formato_foto.conf(c)["duracion_min"], formato_foto.conf(c)["duracion_max"]))
+            raise RuntimeError("No hay guiones de %s con todas las voces de %s grabadas" % (publico, voz))
         frases = list(formato_foto.elegir(est, combos, recientes)[0])
     ek = "F:" + "+".join(frases)
     rid = ahora().strftime("%Y%m%d-%H%M%S") + "-" + frases[0]
@@ -338,7 +337,7 @@ def producir_uno_foto(c, est, hora, programado, forzar=None):
     trial = random.random() < c["trial_reels"]["proporcion"] if c["trial_reels"]["activo"] and not trial_no_disponible(est) else False
     if forzar:
         trial = forzar.get("trial", trial)
-    brazos = [["formato", "foto"], ["gancho", frases[0]], ["cuerpo", frases[1]], ["cierre", frases[-1]],
+    brazos = [["formato", "foto"], ["guion", formato_foto.id_guion(frases)], ["gancho", frases[0]], ["cuerpo", frases[1]], ["cierre", frases[-1]],
               ["duracion", aprender.bucket_duracion(dur)], ["hora", hora], ["voz", publico + ":" + voz]]
     brazos += [["foto", x[1]] for x in fotos]      # cada foto aprende cuánto rinde (las peores se renuevan primero)
     for g, k in brazos:
@@ -357,22 +356,22 @@ def producir_uno_foto(c, est, hora, programado, forzar=None):
 
 
 def armar_par_ab_foto(c, est):
-    """A/B de gancho en el formato nuevo: mismo cuerpo y cierre, dos ganchos distintos (los dos entre 8 y 12 s)."""
+    """A/B de gancho en el formato nuevo: mismo cuerpo y cierre, dos ganchos distintos (mismo guion salvo el gancho)."""
     publico = elegir_publico(c, est)
     voz = (voces_para([f for f in BANCO if BANCO[f]["publico"] in (publico, "todos")]) or ["mujer"])[0]
     combos = formato_foto.combinaciones(publico, voz, c, lambda f: duracion(ruta_voz(f, voz)))
     por_resto = {}
-    for (g, cu, ci), _ in combos:
-        por_resto.setdefault((cu, ci), []).append(g)
+    for fr, _, _ in combos:
+        por_resto.setdefault(tuple(fr[1:]), []).append(fr[0])
     pares = [(k, v) for k, v in por_resto.items() if len(v) >= 2]
     if not pares:
         return None
-    (cu, ci), ganchos = random.choice(pares)
+    resto, ganchos = random.choice(pares)
     a = max(ganchos, key=lambda g: aprender.muestra(est, "gancho", g))
     b = min([g for g in ganchos if g != a], key=lambda g: est["brazos"].get("gancho", {}).get(g, {}).get("usos", 0) + random.random())
-    pid = ahora().strftime("%Y%m%d") + "-F-" + cu
-    return [dict(publico=publico, frases=[a, cu, ci], trial=True, par_ab=pid, voz=voz),
-            dict(publico=publico, frases=[b, cu, ci], trial=True, par_ab=pid, voz=voz)]
+    pid = ahora().strftime("%Y%m%d") + "-F-" + resto[0]
+    return [dict(publico=publico, frases=[a] + list(resto), trial=True, par_ab=pid, voz=voz),
+            dict(publico=publico, frases=[b] + list(resto), trial=True, par_ab=pid, voz=voz)]
 
 
 def producir_uno(c, est, hora, programado, forzar=None):

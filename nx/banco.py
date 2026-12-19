@@ -181,6 +181,16 @@ BANCO = {
  "cl-12": dict(texto="Todos los meses, | una parte de tu sueldo va a tu *obra social.*", rol="cuerpo", publico="cliente", variantes=[
    dict(tipo="recibo", titulo="Mirá tu <em>recibo</em>", filas=RECIBO, rmarca=0.55),
  ]),
+ # ===========================================================================
+ # FRASES NUEVAS (19/12, el dueño: "dice recomendá, pero no dice recomendá qué").
+ # NexSal es un BROKER (no una prepaga): las frases hablan de "la mejor prepaga" y dejan claro cuánto se gana. Se graban aparte (BLOQUE 4 · bloque-nuevas.mp3).
+ # Mientras no estén grabadas, los guiones que las usan simplemente no salen.
+ # ===========================================================================
+ "em-09": dict(texto="Recomendá la mejor prepaga | a *tus compañeros de trabajo.*", rol="cuerpo", publico="embajador", bloque="nuevas", variantes=[dict(tipo="frase")]),
+ "em-10": dict(texto="Por cada compañero que se afilia, | *vos cobrás una comisión.*", rol="cuerpo", publico="embajador", bloque="nuevas", variantes=[dict(tipo="frase")]),
+ "em-11": dict(texto="Cuantos más compañeros se afilian, | *más ganás vos.*", rol="cuerpo", publico="embajador", bloque="nuevas", variantes=[dict(tipo="frase")]),
+ "cl-13": dict(texto="Con tus aportes | podés pasarte *a la mejor prepaga.*", rol="cuerpo", publico="cliente", bloque="nuevas", variantes=[dict(tipo="frase")]),
+ "as-11": dict(texto="Vendés la mejor prepaga | y cobrás *por cada afiliación.*", rol="cuerpo", publico="vendedor", bloque="nuevas", variantes=[dict(tipo="frase")]),
 }
 
 # ---------------------------------------------------------------------------
