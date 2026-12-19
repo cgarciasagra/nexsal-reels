@@ -3934,6 +3934,83 @@
    "issue": 29,
    "asset": "20261218-165622-cl-02.mp4",
    "aprobado_por_silencio": true
+  },
+  "20261218-233150-em-01": {
+   "id": "20261218-233150-em-01",
+   "estado": "pendiente",
+   "creado": "2026-12-18T23:33:56-03:00",
+   "programado": "2026-12-19T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "embajador",
+   "estructura": "F:em-01+em-05+em-07",
+   "frases": [
+    "em-01",
+    "em-05",
+    "em-07"
+   ],
+   "variantes": [
+    0,
+    0,
+    0
+   ],
+   "combinacion": "F:em-01+em-05+em-07",
+   "duracion": 10.51,
+   "voz": "hombre",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "Recomendá y ganá, sin vender nada 🙌\n\nTus compañeros pueden pasarse a una prepaga con los aportes de su recibo. Vos compartís tu enlace y cobrás un pago único por cada alta aprobada, según su sueldo.\n\n👉 Creá tu panel de Embajador: nexsal.com.ar/embajadores\n🔗 El link está en nuestro perfil 👆\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#ganardinero #argentina #trabajo #ingresoextra #jujuy",
+   "caption_fb": "Recomendá y ganá, sin vender nada 🙌\n\nTus compañeros pueden pasarse a una prepaga con los aportes de su recibo. Vos compartís tu enlace y cobrás un pago único por cada alta aprobada, según su sueldo.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261218233150\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n\n#ganardinero #argentina #trabajo #ingresoextra #jujuy",
+   "link": "https://nexsal.com.ar/embajadores?src=w-r261218233150",
+   "ciudad": "Jujuy",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "gancho",
+     "em-01"
+    ],
+    [
+     "cuerpo",
+     "em-05"
+    ],
+    [
+     "cierre",
+     "em-07"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "embajador:hombre"
+    ],
+    [
+     "foto",
+     "img/escena/asado/7.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/cobras/2.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/invitacion/2.jpg"
+    ]
+   ],
+   "solo_con_ok": true,
+   "issue": 31,
+   "asset": "20261218-233150-em-01.mp4"
   }
  },
  "brazos": {
@@ -3951,7 +4028,7 @@
    "21:30": {
     "ok": 2.9971,
     "mal": 4.0029,
-    "usos": 8
+    "usos": 9
    }
   },
   "gancho": {
@@ -4013,7 +4090,7 @@
    "em-01": {
     "ok": 0.1815,
     "mal": 0.2185,
-    "usos": 2
+    "usos": 3
    },
    "em-02": {
     "ok": 0.173,
@@ -4227,7 +4304,7 @@
    "corto": {
     "ok": 2.5477999999999996,
     "mal": 3.4522,
-    "usos": 9
+    "usos": 10
    },
    "largo": {
     "ok": 1.4862000000000002,
@@ -4403,7 +4480,7 @@
    "embajador:hombre": {
     "ok": 0.3545,
     "mal": 0.4455,
-    "usos": 4
+    "usos": 5
    }
   },
   "variante:as-04": {
@@ -4759,7 +4836,7 @@
    "foto": {
     "ok": 0.0,
     "mal": 1.0,
-    "usos": 3
+    "usos": 4
    }
   },
   "cuerpo": {
@@ -4782,6 +4859,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "em-05": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "cierre": {
@@ -4799,6 +4881,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 0
+   },
+   "em-07": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "foto": {
@@ -4833,6 +4920,21 @@
     "usos": 1
    },
    "img/escena/sueldo/2.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/asado/7.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/cobras/2.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/invitacion/2.jpg": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
