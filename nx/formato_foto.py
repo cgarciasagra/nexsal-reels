@@ -216,6 +216,6 @@ def armar_spec(rid, frases, tiempos, dur, publico, c, voz, fotos):
     k0 = tiempos[-1][0] - 0.12
     palabras_cierre = [[w[0], w[1], w[2]] for _, _, fila in pal[-1] for w in fila]
     cierre = {"t": round(k0, 2), "palabras": palabras_cierre, "link": c.get("web_corta_" + publico, "nexsal.com.ar"),
-              "aclaracion": c.get("aclaracion_" + publico, "")}
+              "aclaracion": " · ".join(x for x in [c.get("aviso_ia_video", ""), c.get("aclaracion_" + publico, "")] if x)}
     return {"id": rid, "motor": "foto", "dur": dur, "fotos": fotos, "marca": c.get("marca_" + publico, ""),
             "titulo": {"palabras": titulo}, "caps": caps, "cierre": cierre}

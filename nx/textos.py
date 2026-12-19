@@ -25,7 +25,7 @@ APERTURAS = {
 CUERPOS = {
  "cliente": [
   "Si trabajás en blanco, tus aportes pueden cubrir todo o gran parte de tu plan. Cotizá en NexSal: la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico.",
-  "Con NexSal tenés la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.",
+  "Con NexSal accedés a la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.",
  ],
  "vendedor": [
   "En NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.",
@@ -97,6 +97,8 @@ def armar(publico, cfg, link, ciudad=None, red="ig", _eleccion=None):
         lineas = [ap, "", cu, "", llamado, "🔗 El link está en nuestro perfil 👆"]   # sin "comentá X" (pedido de interacción)
     if cfg.get("aclaracion_" + publico):
         lineas += ["", cfg["aclaracion_" + publico]]
+    if cfg.get("aviso_ia"):   # 19/12: las personas y las voces son hechas con IA → se avisa siempre (Meta, TikTok y YouTube lo exigen)
+        lineas += [cfg["aviso_ia"]]
     if ciudad:
         tags.append("#" + ciudad.lower().replace(" ", "").replace("á", "a").replace("ó", "o").replace("í", "i").replace("é", "e").replace("ú", "u"))
     lineas += ["", " ".join(tags)]
@@ -108,3 +110,14 @@ def armar_ambos(publico, cfg, rid, ciudad=None):
     ele = (random.choice(APERTURAS[publico]), random.choice(CUERPOS[publico]), random.sample(list(cfg["hashtags_" + publico]), min(4, len(cfg["hashtags_" + publico]))))
     return (armar(publico, cfg, link_para(publico, cfg, rid, ciudad), ciudad, "ig", ele),
             armar(publico, cfg, link_para(publico, cfg, rid, ciudad, "fb"), ciudad, "fb", ele))
+
+
+def con_aviso(cap, cfg):
+    """Reels armados antes del 19/12 no traen el aviso de IA en el texto: se agrega antes de los hashtags."""
+    av = cfg.get("aviso_ia")
+    if not cap or not av or av in cap:
+        return cap
+    partes = cap.rsplit("\n\n", 1)
+    if len(partes) == 2 and partes[1].lstrip().startswith("#"):
+        return partes[0] + "\n" + av + "\n\n" + partes[1]
+    return cap + "\n\n" + av

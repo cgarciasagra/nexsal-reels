@@ -241,6 +241,9 @@ def publicar_listos():
             os.makedirs(SALIDA, exist_ok=True)
             if not (github.activo() and github.bajar_asset(r["id"] + ".mp4", local)):
                 log("No encuentro el video de", r["id"]); r["estado"] = "error"; continue
+        r["caption"] = textos.con_aviso(r["caption"], c)
+        if r.get("caption_fb"):
+            r["caption_fb"] = textos.con_aviso(r["caption_fb"], c)
         try:
             res = meta.publicar_instagram(local, r["caption"], tok, trial=r.get("trial", False), ia=c["meta"]["marcar_como_ia"], thumb_ms=400)
             if r.get("trial") and not res["trial"]:
@@ -257,9 +260,16 @@ def publicar_listos():
                 est.pop("trial_no_disponible", None)
             r.update({"estado": "publicado", "publicado": iso(), "media_id": res["id"], "permalink": res.get("permalink"), "trial": res["trial"]})
             log("Publicado en Instagram:", res.get("permalink"))
+            r["etiqueta_ia"] = res.get("etiqueta_ia")
+            if res.get("etiqueta_ia") is False and not est.get("aviso_etiqueta_ia"):
+                github.avisar("⚠️ Instagram no puso la etiqueta de IA en un reel",
+                              "Se pidió la etiqueta \"Información de IA\" pero Instagram no la muestra en %s. Sin esa etiqueta, "
+                              "desde el 2/12/2026 Meta deja de recomendar reels con personas o voces hechas con IA. El aviso sigue "
+                              "en el texto y dentro del video." % (res.get("permalink") or r["id"]))
+                est["aviso_etiqueta_ia"] = iso()
             if c["meta"]["publicar_en_facebook"]:
                 try:
-                    fb = meta.publicar_facebook(local, r.get("caption_fb") or textos.caption_facebook(r["caption"], r["id"]), tok)
+                    fb = meta.publicar_facebook(local, r.get("caption_fb") or textos.caption_facebook(r["caption"], r["id"]), tok, ia=c["meta"]["marcar_como_ia"])
                     r["facebook_id"] = fb["id"]
                 except meta.ErrorMeta as e:
                     log("Facebook falló (Instagram sí salió):", e)

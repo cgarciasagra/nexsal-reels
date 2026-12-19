@@ -149,10 +149,16 @@ def publicar_instagram(video, caption, token, trial=False, ia=False, thumb_ms=15
     pub = llamar("POST", "%s/media_publish" % ig, token, {"creation_id": cid})
     mid = pub["id"]
     info = llamar("GET", mid, token, {"fields": "permalink,media_product_type"})
-    return {"id": mid, "permalink": info.get("permalink"), "trial": trial}
+    etiqueta = None
+    if ia:   # se confirma que Instagram le puso la etiqueta "Información de IA" (sin etiqueta, Meta no recomienda el reel)
+        try:
+            etiqueta = bool(llamar("GET", mid, token, {"fields": "is_ai_generated"}).get("is_ai_generated"))
+        except ErrorMeta as e:
+            log("No pude confirmar la etiqueta de IA:", e)
+    return {"id": mid, "permalink": info.get("permalink"), "trial": trial, "etiqueta_ia": etiqueta}
 
 
-def publicar_facebook(video, descripcion, token):
+def publicar_facebook(video, descripcion, token, ia=False):
     c = cfg()["meta"]
     pid = c["pagina_id"]
     size = os.path.getsize(video)
@@ -163,7 +169,16 @@ def publicar_facebook(video, descripcion, token):
         r = requests.post(url, data=f, timeout=600, headers={"Authorization": "OAuth " + token, "offset": "0", "file_size": str(size)})
     if r.status_code >= 400:
         raise ErrorMeta("Subida a Facebook falló: %s" % r.text[:300])
-    llamar("POST", "%s/video_reels" % pid, token, {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": descripcion})
+    fin = {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": descripcion}
+    if ia:
+        fin["is_ai_generated"] = "true"   # etiqueta "Información de IA" de Meta (va en el paso finish)
+    try:
+        llamar("POST", "%s/video_reels" % pid, token, fin)
+    except ErrorMeta as e:
+        if not ia or "is_ai_generated" not in str(e):
+            raise
+        log("Facebook rechazó la etiqueta de IA, publico sin ella (el aviso queda en el texto y en el video):", e)
+        fin.pop("is_ai_generated"); llamar("POST", "%s/video_reels" % pid, token, fin)
     return {"id": vid}
 
 
