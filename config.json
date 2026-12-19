@@ -226,5 +226,7 @@
     "¡Te lo mandé por Messenger! 📩",
     "¡Listo, revisá tu Messenger! 📩 (si no aparece, mirá en «Solicitudes de mensajes»)."
   ],
-  "respuesta_link_fb": "¡Gracias! 🙌 Acá tenés el link: {link}"
+  "respuesta_link_fb": "¡Gracias! 🙌 Acá tenés el link: {link}",
+  "aviso_ia": "🤖 Imágenes y voz creadas con IA.",
+  "aviso_ia_video": "Imágenes y voz creadas con IA"
 }
