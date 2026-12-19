@@ -91,13 +91,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 15,
+    "views": 17,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 5,
     "saved": 0,
-    "avg_ms": 4210,
+    "avg_ms": 3876,
     "_error": null
    },
    "metricas_24h": {
@@ -1603,7 +1603,20 @@
     "comentarios_clave": 0,
     "conversiones": 0
    },
-   "puntaje_72h": 0.5071
+   "puntaje_72h": 0.5071,
+   "metricas_7d": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5073,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   }
   },
   "20261210-071058-A12-as-03": {
    "id": "20261210-071058-A12-as-03",
@@ -1758,7 +1771,20 @@
     "comentarios_clave": 0,
     "conversiones": 0
    },
-   "puntaje_72h": 0.5
+   "puntaje_72h": 0.5,
+   "metricas_7d": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1058,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   }
   },
   "20261211-065506-A1": {
    "id": "20261211-065506-A1",
@@ -1899,7 +1925,20 @@
     "comentarios_clave": 0,
     "conversiones": 0
    },
-   "puntaje_72h": 0.5
+   "puntaje_72h": 0.5,
+   "metricas_7d": {
+    "reach": 4,
+    "views": 4,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2352,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   }
   },
   "20261211-065537-C9": {
    "id": "20261211-065537-C9",
@@ -2046,7 +2085,20 @@
     "comentarios_clave": 0,
     "conversiones": 0
    },
-   "puntaje_72h": 0.506
+   "puntaje_72h": 0.506,
+   "metricas_7d": {
+    "reach": 5,
+    "views": 6,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1467,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   }
   },
   "20261212-062805-A13": {
    "id": "20261212-062805-A13",
@@ -2770,11 +2822,26 @@
     "conversiones": 0
    },
    "puntaje_24h": 0.4538,
-   "puntaje": 0.4538,
+   "puntaje": 0.4496,
    "acreditado": [
-    "24h"
+    "24h",
+    "72h"
    ],
-   "ab_resuelto": true
+   "ab_resuelto": true,
+   "metricas_72h": {
+    "reach": 1,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.4496
   },
   "20261214-072827-E7-em-02": {
    "id": "20261214-072827-E7-em-02",
@@ -2912,11 +2979,26 @@
     "conversiones": 0
    },
    "puntaje_24h": 0.4325,
-   "puntaje": 0.4325,
+   "puntaje": 0.4246,
    "acreditado": [
-    "24h"
+    "24h",
+    "72h"
    ],
-   "ab_resuelto": true
+   "ab_resuelto": true,
+   "metricas_72h": {
+    "reach": 1,
+    "views": 1,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3995,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.4246
   },
   "20261215-070416-A5": {
    "id": "20261215-070416-A5",
@@ -3042,7 +3124,7 @@
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
+    "ig_reels_avg_watch_time": 6603,
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
@@ -3069,10 +3151,25 @@
     "conversiones": 0
    },
    "puntaje_24h": 0.4586,
-   "puntaje": 0.4586,
+   "puntaje": 0.5301,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6603,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5301
   },
   "20261215-070532-A10": {
    "id": "20261215-070532-A10",
@@ -3186,7 +3283,7 @@
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1962,
+    "ig_reels_avg_watch_time": 3237,
     "reels_skip_rate": 50
    },
    "metricas_fb_hoy": {
@@ -3213,10 +3310,25 @@
     "conversiones": 0
    },
    "puntaje_24h": 0.5143,
-   "puntaje": 0.5143,
+   "puntaje": 0.5,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "reach": 2,
+    "views": 2,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3237,
+    "reels_skip_rate": 50,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5
   },
   "20261216-055920-E3": {
    "id": "20261216-055920-E3",
@@ -3349,7 +3461,26 @@
     "saved": 0,
     "avg_ms": 1551,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 1,
+    "views": 1,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 9370,
+    "reels_skip_rate": 100,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.4762,
+   "puntaje": 0.4762,
+   "acreditado": [
+    "24h"
+   ],
+   "ab_resuelto": true
   },
   "20261216-060040-E3-em-02": {
    "id": "20261216-060040-E3-em-02",
@@ -3470,19 +3601,38 @@
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2271,
+    "ig_reels_avg_watch_time": 2616,
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 215,
+    "views": 219,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2146,
+    "avg_ms": 2131,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2616,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.513,
+   "puntaje": 0.513,
+   "acreditado": [
+    "24h"
+   ],
+   "ab_resuelto": true
   },
   "20261217-055520-C2": {
    "id": "20261217-055520-C2",
@@ -3591,7 +3741,47 @@
    "permalink": "https://www.instagram.com/reel/DhEk7Tjq4-c/",
    "facebook_id": "1847243733271148",
    "youtube_id": "0zv-r-IooW4",
-   "youtube_publicado": "2026-12-17T22:31:10-03:00"
+   "youtube_publicado": "2026-12-17T22:31:10-03:00",
+   "conversiones": 0,
+   "metricas_24h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 13110,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5655,
+   "puntaje": 0.5655,
+   "acreditado": [
+    "24h"
+   ],
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 13110,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 156,
+    "reach": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 1616,
+    "_error": null
+   }
   },
   "20261217-055643-C10": {
    "id": "20261217-055643-C10",
@@ -3694,7 +3884,47 @@
    "permalink": "https://www.instagram.com/reel/DhDj3oWo6Ll/",
    "facebook_id": "1045064807907432",
    "youtube_id": "-sPNUCY_Ol8",
-   "youtube_publicado": "2026-12-17T13:02:40-03:00"
+   "youtube_publicado": "2026-12-17T13:02:40-03:00",
+   "conversiones": 0,
+   "metricas_24h": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3671,
+    "reels_skip_rate": 0,
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.528,
+   "puntaje": 0.528,
+   "acreditado": [
+    "24h"
+   ],
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3671,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 4,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 9187,
+    "_error": null
+   }
   },
   "20261218-165412-as-03": {
    "id": "20261218-165412-as-03",
@@ -3778,7 +4008,29 @@
    "permalink": "https://www.instagram.com/reel/DhHJqkSyM4z/",
    "facebook_id": "1758491705988561",
    "youtube_id": "q4yezbXf4as",
-   "youtube_publicado": "2026-12-18T22:30:33-03:00"
+   "youtube_publicado": "2026-12-18T22:30:33-03:00",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 9584,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 254,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 2099,
+    "_error": null
+   }
   },
   "20261218-165522-s4-cuantoganas": {
    "id": "20261218-165522-s4-cuantoganas",
@@ -4192,18 +4444,18 @@
  "brazos": {
   "hora": {
    "12:30": {
-    "ok": 3.8606,
-    "mal": 3.9394000000000005,
+    "ok": 4.8502,
+    "mal": 4.949800000000001,
     "usos": 12
    },
    "19:30": {
-    "ok": 2.3204000000000002,
-    "mal": 2.4796,
+    "ok": 3.0804,
+    "mal": 3.3196,
     "usos": 10
    },
    "21:30": {
-    "ok": 2.9971,
-    "mal": 4.0029,
+    "ok": 3.2233,
+    "mal": 4.1767,
     "usos": 9
    }
   },
@@ -4219,8 +4471,8 @@
     "usos": 2
    },
    "as-01": {
-    "ok": 2.7752,
-    "mal": 1.6248,
+    "ok": 3.0932999999999997,
+    "mal": 1.9067,
     "usos": 4
    },
    "as-02": {
@@ -4229,8 +4481,8 @@
     "usos": 2
    },
    "as-03": {
-    "ok": 1.2295,
-    "mal": 1.1704999999999999,
+    "ok": 1.5295,
+    "mal": 1.4705,
     "usos": 4
    },
    "as-04": {
@@ -4244,13 +4496,13 @@
     "usos": 1
    },
    "cl-01": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2112,
+    "mal": 0.1888,
     "usos": 1
    },
    "cl-02": {
-    "ok": 0.506,
-    "mal": 0.494,
+    "ok": 0.7322,
+    "mal": 0.6678,
     "usos": 3
    },
    "cl-03": {
@@ -4264,13 +4516,13 @@
     "usos": 2
    },
    "em-01": {
-    "ok": 0.1815,
-    "mal": 0.2185,
+    "ok": 0.6417999999999999,
+    "mal": 1.7582,
     "usos": 5
    },
    "em-02": {
-    "ok": 0.173,
-    "mal": 0.227,
+    "ok": 1.633,
+    "mal": 0.767,
     "usos": 2
    }
   },
@@ -4311,8 +4563,8 @@
     "usos": 2
    },
    "A5": {
-    "ok": 0.1834,
-    "mal": 0.2166,
+    "ok": 0.5015000000000001,
+    "mal": 0.49849999999999994,
     "usos": 1
    },
    "A6": {
@@ -4336,8 +4588,8 @@
     "usos": 0
    },
    "A10": {
-    "ok": 0.7295,
-    "mal": 0.6705,
+    "ok": 1.0295,
+    "mal": 0.9704999999999999,
     "usos": 2
    },
    "A11": {
@@ -4371,8 +4623,8 @@
     "usos": 0
    },
    "C2": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2262,
+    "mal": 0.1738,
     "usos": 1
    },
    "C3": {
@@ -4411,8 +4663,8 @@
     "usos": 1
    },
    "C10": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2112,
+    "mal": 0.1888,
     "usos": 1
    },
    "C11": {
@@ -4436,8 +4688,8 @@
     "usos": 0
    },
    "E3": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.3957,
+    "mal": 0.4043,
     "usos": 2
    },
    "E4": {
@@ -4456,8 +4708,8 @@
     "usos": 0
    },
    "E7": {
-    "ok": 0.3545,
-    "mal": 0.4455,
+    "ok": 0.8791,
+    "mal": 1.1209,
     "usos": 2
    },
    "E8": {
@@ -4473,13 +4725,13 @@
   },
   "duracion": {
    "medio": {
-    "ok": 5.144099999999999,
-    "mal": 5.4559,
+    "ok": 6.9087,
+    "mal": 7.2913,
     "usos": 18
    },
    "corto": {
-    "ok": 2.5477999999999996,
-    "mal": 3.4522,
+    "ok": 2.7589999999999995,
+    "mal": 3.641,
     "usos": 10
    },
    "largo": {
@@ -4505,8 +4757,8 @@
     "usos": 4
    },
    "petroleo": {
-    "ok": 0.903,
-    "mal": 0.7969999999999999,
+    "ok": 1.1661,
+    "mal": 1.0339,
     "usos": 5
    },
    "violeta": {
@@ -4515,35 +4767,35 @@
     "usos": 0
    },
    "oceano": {
-    "ok": 0.6482,
-    "mal": 0.7518,
+    "ok": 0.9105000000000001,
+    "mal": 1.0895000000000001,
     "usos": 4
    },
    "medianoche": {
-    "ok": 0.0917,
-    "mal": 0.1083,
+    "ok": 0.25070000000000003,
+    "mal": 0.24929999999999997,
     "usos": 1
    },
    "turquesa": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.0952,
+    "mal": 0.1048,
     "usos": 1
    },
    "terracota": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1026,
+    "mal": 0.0974,
     "usos": 1
    },
    "vino": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1056,
+    "mal": 0.0944,
     "usos": 1
    }
   },
   "anim": {
    "deslizar": {
-    "ok": 0.9694,
-    "mal": 0.9306,
+    "ok": 1.4611,
+    "mal": 1.4388999999999998,
     "usos": 7
    },
    "suave": {
@@ -4552,35 +4804,35 @@
     "usos": 5
    },
    "zoom": {
-    "ok": 2.0136,
-    "mal": 2.1864000000000003,
+    "ok": 2.2466,
+    "mal": 2.4534000000000002,
     "usos": 10
    },
    "nitido": {
-    "ok": 0.3564,
-    "mal": 0.3436,
+    "ok": 0.6194999999999999,
+    "mal": 0.5805,
     "usos": 3
    }
   },
   "deco": {
    "lineas": {
-    "ok": 1.3109000000000002,
-    "mal": 1.3891,
+    "ok": 1.5409000000000002,
+    "mal": 1.6591,
     "usos": 7
    },
    "puntos": {
-    "ok": 1.4564999999999997,
-    "mal": 1.6434999999999997,
+    "ok": 1.9003999999999996,
+    "mal": 2.0995999999999997,
     "usos": 8
    },
    "anillos": {
-    "ok": 0.7818,
-    "mal": 0.7182000000000001,
+    "ok": 0.8874000000000001,
+    "mal": 0.8126000000000001,
     "usos": 4
    },
    "rejilla": {
-    "ok": 1.0399,
-    "mal": 0.9601000000000001,
+    "ok": 1.2482,
+    "mal": 1.1518000000000002,
     "usos": 6
    }
   },
@@ -4591,8 +4843,8 @@
     "usos": 2
    },
    "0": {
-    "ok": 0.3417,
-    "mal": 0.3583,
+    "ok": 0.5007,
+    "mal": 0.49929999999999997,
     "usos": 2
    }
   },
@@ -4615,15 +4867,15 @@
   },
   "variante:as-08": {
    "0": {
-    "ok": 2.4028,
-    "mal": 2.2972,
+    "ok": 2.5528,
+    "mal": 2.4472,
     "usos": 10
    }
   },
   "variante:pi-03": {
    "0": {
-    "ok": 0.3327,
-    "mal": 0.3673,
+    "ok": 0.4917,
+    "mal": 0.5083,
     "usos": 2
    },
    "1": {
@@ -4634,28 +4886,28 @@
   },
   "voz": {
    "vendedor:mujer": {
-    "ok": 4.575099999999999,
-    "mal": 5.8248999999999995,
+    "ok": 4.893199999999999,
+    "mal": 6.1068,
     "usos": 12
    },
    "cliente:mujer": {
-    "ok": 0.9658,
-    "mal": 1.0342,
+    "ok": 1.177,
+    "mal": 1.223,
     "usos": 3
    },
    "cliente:hombre": {
-    "ok": 1.0264,
-    "mal": 0.9736,
+    "ok": 1.2526,
+    "mal": 1.1474,
     "usos": 4
    },
    "vendedor:hombre": {
-    "ok": 1.6849,
-    "mal": 1.7150999999999998,
+    "ok": 1.9849,
+    "mal": 2.0151,
     "usos": 4
    },
    "embajador:hombre": {
-    "ok": 0.3545,
-    "mal": 0.4455,
+    "ok": 1.2748,
+    "mal": 1.5252000000000001,
     "usos": 7
    }
   },
@@ -4673,8 +4925,8 @@
     "usos": 3
    },
    "0": {
-    "ok": 0.7065,
-    "mal": 0.6934999999999999,
+    "ok": 1.0155,
+    "mal": 0.9844999999999999,
     "usos": 4
    }
   },
@@ -4685,8 +4937,8 @@
     "usos": 2
    },
    "0": {
-    "ok": 0.0917,
-    "mal": 0.1083,
+    "ok": 0.25070000000000003,
+    "mal": 0.24929999999999997,
     "usos": 1
    }
   },
@@ -4718,46 +4970,46 @@
   },
   "variante:cl-06": {
    "0": {
-    "ok": 0.2143,
-    "mal": 0.2857,
+    "ok": 0.3274,
+    "mal": 0.37260000000000004,
     "usos": 2
    },
    "1": {
-    "ok": 0.253,
-    "mal": 0.247,
+    "ok": 0.35860000000000003,
+    "mal": 0.3414,
     "usos": 2
    }
   },
   "variante:cl-08": {
    "0": {
-    "ok": 0.2143,
-    "mal": 0.2857,
+    "ok": 0.3274,
+    "mal": 0.37260000000000004,
     "usos": 2
    }
   },
   "variante:cl-09": {
    "0": {
-    "ok": 0.9961000000000001,
-    "mal": 1.0039,
+    "ok": 1.2148,
+    "mal": 1.1852,
     "usos": 6
    }
   },
   "variante:pi-02": {
    "0": {
-    "ok": 0.5841000000000001,
-    "mal": 0.6159,
+    "ok": 0.7341000000000001,
+    "mal": 0.7659,
     "usos": 3
    },
    "1": {
-    "ok": 0.6892,
-    "mal": 0.7108,
+    "ok": 0.9515,
+    "mal": 1.0485,
     "usos": 4
    }
   },
   "variante:as-03": {
    "0": {
-    "ok": 0.6148,
-    "mal": 0.5851999999999999,
+    "ok": 0.7648,
+    "mal": 0.7352,
     "usos": 3
    }
   },
@@ -4841,8 +5093,8 @@
   },
   "variante:as-09": {
    "0": {
-    "ok": 0.3194,
-    "mal": 0.3806,
+    "ok": 0.47840000000000005,
+    "mal": 0.5216,
     "usos": 2
    }
   },
@@ -4860,8 +5112,8 @@
   },
   "variante:cl-02": {
    "0": {
-    "ok": 0.253,
-    "mal": 0.247,
+    "ok": 0.3661,
+    "mal": 0.3339,
     "usos": 2
    },
    "1": {
@@ -4886,87 +5138,87 @@
   },
   "variante:em-03": {
    "0": {
-    "ok": 0.0865,
-    "mal": 0.1135,
+    "ok": 0.2139,
+    "mal": 0.2861,
     "usos": 1
    },
    "1": {
-    "ok": 0.0908,
-    "mal": 0.1092,
+    "ok": 0.2257,
+    "mal": 0.2743,
     "usos": 1
    }
   },
   "variante:em-01": {
    "1": {
-    "ok": 0.0908,
-    "mal": 0.1092,
+    "ok": 0.2257,
+    "mal": 0.2743,
     "usos": 1
    },
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.0952,
+    "mal": 0.1048,
     "usos": 1
    }
   },
   "variante:em-06": {
    "0": {
-    "ok": 0.1773,
-    "mal": 0.2227,
+    "ok": 0.43960000000000005,
+    "mal": 0.5604,
     "usos": 2
    },
    "1": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1978,
+    "mal": 0.2022,
     "usos": 2
    }
   },
   "variante:em-07": {
    "0": {
-    "ok": 0.1773,
-    "mal": 0.2227,
+    "ok": 0.6374000000000001,
+    "mal": 0.7626000000000001,
     "usos": 4
    }
   },
   "variante:em-02": {
    "0": {
-    "ok": 0.0865,
-    "mal": 0.1135,
+    "ok": 0.3165,
+    "mal": 0.3835,
     "usos": 2
    }
   },
   "fondo": {
    "foco": {
-    "ok": 0.1946,
-    "mal": 0.2054,
+    "ok": 0.6062000000000001,
+    "mal": 0.5938,
     "usos": 3
    },
    "degrade": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1131,
+    "mal": 0.0869,
     "usos": 1
    },
    "diagonal": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1056,
+    "mal": 0.0944,
     "usos": 1
    },
    "bokeh": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.0952,
+    "mal": 0.1048,
     "usos": 1
    }
   },
   "persona": {
    "sin": {
-    "ok": 0.1946,
-    "mal": 0.2054,
+    "ok": 0.9201,
+    "mal": 0.8799,
     "usos": 6
    }
   },
   "variante:pi-05": {
    "0": {
-    "ok": 0.0917,
-    "mal": 0.1083,
+    "ok": 0.25070000000000003,
+    "mal": 0.24929999999999997,
     "usos": 1
    }
   },
@@ -4977,22 +5229,22 @@
     "usos": 0
    },
    "1": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1978,
+    "mal": 0.2022,
     "usos": 2
    }
   },
   "variante:em-04": {
    "0": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1978,
+    "mal": 0.2022,
     "usos": 2
    }
   },
   "escena": {
    "fotos": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2187,
+    "mal": 0.18130000000000002,
     "usos": 2
    }
   },
@@ -5003,8 +5255,8 @@
     "usos": 0
    },
    "1": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1056,
+    "mal": 0.0944,
     "usos": 1
    }
   },
@@ -5203,6 +5455,14 @@
    "b": "em-02",
    "pb": 0.4325,
    "gana": "empate"
+  },
+  {
+   "par": "20261216-E3",
+   "a": "em-01",
+   "pa": 0.4732,
+   "b": "em-02",
+   "pb": 0.506,
+   "gana": "em-02"
   }
  ],
  "trial_no_disponible": "2026-12-18T22:30:18-03:00"
