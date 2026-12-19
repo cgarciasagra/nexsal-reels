@@ -1,7 +1,7 @@
 NEXSAL REELS · VOCES PARA GRABAR (ElevenLabs)
 ============================================
 
-Son 3 textos. Cada uno se graba DE UNA SOLA VEZ: copiás el bloque entero, lo pegás en ElevenLabs y generás.
+Son 4 textos (el 4.º, de frases nuevas, se agregó el 19/12). Cada uno se graba DE UNA SOLA VEZ: copiás el bloque entero, lo pegás en ElevenLabs y generás.
 Las pausas  <break time="1.5s" />  ya están puestas: el sistema corta cada frase y le pone su nombre solo.
 
 CÓMO HACERLO
@@ -12,6 +12,15 @@ CÓMO HACERLO
 5. Repetí con el BLOQUE 2 (bloque-embajadores.mp3) y el BLOQUE 3 (bloque-asesores.mp3).
 6. Subí los 3 archivos a GitHub, en la carpeta  voces/entrada/  (Add file → Upload files).
    Si preferís, dejalos en F:\NexSal\reels\voces_grabadas y avisame: los corto yo.
+
+VOZ DE HOMBRE (segunda voz, para que el sistema compare)
+--------------------------------------------------------
+Mismos 3 bloques, mismo modelo (Multilingual v2), pero con una voz MASCULINA argentina, cálida y cercana
+(que suene a "un amigo que te cuenta algo", no a locutor). Guardalos con estos nombres:
+     bloque-clientes-hombre.mp3 · bloque-embajadores-hombre.mp3 · bloque-asesores-hombre.mp3
+Subilos a GitHub dentro de la carpeta voces (entrás a voces → Add file → Upload files). A la madrugada el sistema los corta,
+los guarda en voces/hombre/ y empieza a alternar voces solo. La voz de mujer NO se toca.
+
 
 No cambies el texto: el sistema cuenta las frases en orden.
 
@@ -74,6 +83,20 @@ Y un portal que es tu oficina móvil.
 (hasta acá ↑)
 
 ======================================================================
+BLOQUE 4 · FRASES NUEVAS (19/12)  →  bloque-nuevas.mp3   y   bloque-nuevas-hombre.mp3
+(5 frases · copiá desde acá ↓)  Con la MISMA voz de mujer y la MISMA voz de hombre de siempre.
+Son para que los guiones digan QUÉ se recomienda (la mejor prepaga) y QUÉ se gana.
+======================================================================
+
+Recomendá la mejor prepaga a tus compañeros de trabajo. <break time="1.5s" />
+Por cada compañero que se afilia, vos cobrás una comisión. <break time="1.5s" />
+Cuantos más compañeros se afilian, más ganás vos. <break time="1.5s" />
+Con tus aportes podés pasarte a la mejor prepaga. <break time="1.5s" />
+Vendés la mejor prepaga y cobrás por cada afiliación.
+
+(hasta acá ↑)
+
+======================================================================
 QUÉ FRASE ES CADA UNA
 ======================================================================
 cl-01  «¿Te cansaste de tu obra social?»
@@ -113,3 +136,8 @@ pi-03  «Comisiones importantes por cada afiliación.»
 pi-04  «Libertad horaria: trabajás cuando quieras.»
 pi-05  «Y un portal que es tu oficina móvil.»
 
+em-09  «Recomendá la mejor prepaga a tus compañeros de trabajo.»   (bloque 4)
+em-10  «Por cada compañero que se afilia, vos cobrás una comisión.»   (bloque 4)
+em-11  «Cuantos más compañeros se afilian, más ganás vos.»   (bloque 4)
+cl-13  «Con tus aportes podés pasarte a la mejor prepaga.»   (bloque 4)
+as-11  «Vendés la mejor prepaga y cobrás por cada afiliación.»   (bloque 4)
