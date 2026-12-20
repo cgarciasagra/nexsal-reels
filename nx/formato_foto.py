@@ -71,31 +71,66 @@ GUIONES = {
     "V-celular-ejemplo": ["as-04", "s4-cuantoganas", "s4-ejemplo", "as-09"],
     "V-asesor-gente": ["as-01", "as-07", "pi-02", "as-09"],
     "V-celular-bloque4": ["as-04", "as-11", "as-05", "as-09"],   # BLOQUE 4: vendés la mejor prepaga y cobrás por cada afiliación
-    # 20/12 (dueño): REELS CORTOS · pregunta-dolor + "En NexSal…" + web. Cuando sus voces están grabadas, salen SOLO estos.
-    'K-busca-celular': ['k-v01', 'k-vr1', 'k-vc'],
-    'K-busca-gratis': ['k-v01', 'k-vr2', 'k-vc'],
-    'K-extra-celular': ['k-v02', 'k-vr1', 'k-vc'],
-    'K-extra-horarios': ['k-v02', 'k-vr5', 'k-vc'],
-    'K-experiencia': ['k-v03', 'k-vr3', 'k-vc'],
-    'K-edad': ['k-v04', 'k-vr4', 'k-vc'],
-    'K-sueldo-celular': ['k-v05', 'k-vr1', 'k-vc'],
-    'K-sueldo-gratis': ['k-v05', 'k-vr2', 'k-vc'],
-    'K-sintrabajo-gratis': ['k-v06', 'k-vr2', 'k-vc'],
-    'K-sintrabajo-experiencia': ['k-v06', 'k-vr3', 'k-vc'],
-    'K-casa-celular': ['k-v07', 'k-vr1', 'k-vc'],
-    'K-cincuenta': ['k-v08', 'k-vr4', 'k-vc'],
-    'K-horarios': ['k-v09', 'k-vr5', 'k-vc'],
-    'K-cansado-horario': ['k-v10', 'k-vr5', 'k-vc'],
-    'K-E-sindejar': ['k-e01', 'k-er1', 'k-ec'],
-    'K-E-quejan': ['k-e02', 'k-er1', 'k-ec'],
-    'K-E-consejo': ['k-e03', 'k-er1', 'k-ec'],
-    'K-C-aumento-cotiza': ['k-c01', 'k-cr2', 'k-cc'],
-    'K-C-aumento-aportes': ['k-c01', 'k-cr1', 'k-cc'],
-    'K-C-nolausas': ['k-c02', 'k-cr1', 'k-cc'],
-    'K-C-turno': ['k-c03', 'k-cr2', 'k-cc'],
-    'K-C-blanco': ['k-c04', 'k-cr1', 'k-cc'],
+    # 20/12 (dueño): REELS CORTOS. K-A: solo la pregunta · K-B: pregunta + "En NexSal…". La web va en pantalla, no en voz.
+    # Cuando sus voces están grabadas salen SOLO estos, y el sistema aprende cuál de las dos versiones trae más visitas.
+    'K-A-v01': ['k-v01'],
+    'K-B-v01-vr1': ['k-v01', 'k-vr1'],
+    'K-B-v01-vr2': ['k-v01', 'k-vr2'],
+    'K-A-v02': ['k-v02'],
+    'K-B-v02-vr2': ['k-v02', 'k-vr2'],
+    'K-B-v02-vr6': ['k-v02', 'k-vr6'],
+    'K-A-v03': ['k-v03'],
+    'K-B-v03-vr3': ['k-v03', 'k-vr3'],
+    'K-A-v04': ['k-v04'],
+    'K-B-v04-vr4': ['k-v04', 'k-vr4'],
+    'K-A-v05': ['k-v05'],
+    'K-B-v05-vr2': ['k-v05', 'k-vr2'],
+    'K-B-v05-vr6': ['k-v05', 'k-vr6'],
+    'K-A-v06': ['k-v06'],
+    'K-B-v06-vr1': ['k-v06', 'k-vr1'],
+    'K-A-v07': ['k-v07'],
+    'K-B-v07-vr2': ['k-v07', 'k-vr2'],
+    'K-A-v08': ['k-v08'],
+    'K-B-v08-vr4': ['k-v08', 'k-vr4'],
+    'K-A-v09': ['k-v09'],
+    'K-B-v09-vr5': ['k-v09', 'k-vr5'],
+    'K-A-v10': ['k-v10'],
+    'K-B-v10-vr5': ['k-v10', 'k-vr5'],
+    'K-A-v11': ['k-v11'],
+    'K-B-v11-vr2': ['k-v11', 'k-vr2'],
+    'K-A-v12': ['k-v12'],
+    'K-B-v12-vr5': ['k-v12', 'k-vr5'],
+    'K-A-v13': ['k-v13'],
+    'K-B-v13-vr6': ['k-v13', 'k-vr6'],
+    'K-A-e01': ['k-e01'],
+    'K-B-e01-er1': ['k-e01', 'k-er1'],
+    'K-A-e02': ['k-e02'],
+    'K-B-e02-er1': ['k-e02', 'k-er1'],
+    'K-A-e03': ['k-e03'],
+    'K-B-e03-er1': ['k-e03', 'k-er1'],
+    'K-A-e04': ['k-e04'],
+    'K-B-e04-er1': ['k-e04', 'k-er1'],
+    'K-A-c01': ['k-c01'],
+    'K-B-c01-cr1': ['k-c01', 'k-cr1'],
+    'K-B-c01-cr2': ['k-c01', 'k-cr2'],
+    'K-A-c02': ['k-c02'],
+    'K-B-c02-cr3': ['k-c02', 'k-cr3'],
+    'K-A-c03': ['k-c03'],
+    'K-B-c03-cr2': ['k-c03', 'k-cr2'],
+    'K-A-c04': ['k-c04'],
+    'K-B-c04-cr1': ['k-c04', 'k-cr1'],
+    'K-A-c05': ['k-c05'],
+    'K-B-c05-cr2': ['k-c05', 'k-cr2'],
+    'K-A-c06': ['k-c06'],
+    'K-B-c06-cr1': ['k-c06', 'k-cr1'],
 }
-DURACION_TOPE = 17.5   # un guion que se entiende vale más que uno corto: el tope duro es este
+DURACION_TOPE = 17.5
+FINAL_CORTO = 2.0      # segundos de tarjeta final (con la web) después de la voz, en los reels cortos
+CIERRE_PANTALLA = {"vendedor": "Mirá cómo *funciona:*", "embajador": "Mirá cómo *funciona:*", "cliente": "Cotizá *gratis:*"}
+
+
+def es_corto(frases):
+    return id_guion(frases).startswith("K-")   # un guion que se entiende vale más que uno corto: el tope duro es este
 
 
 def publico_de_guion(frases):
@@ -114,7 +149,8 @@ def combinaciones(publico, voz, c, dur_de):
     for gid, fr in GUIONES.items():
         if publico_de_guion(fr) != publico or not all(f in BANCO and f in disp and fotos_escena.grupo_de(f) for f in fr):
             continue
-        d = V["inicio"] + sum(dur_de(f) for f in fr) + (len(fr) - 1) * V["pausa_entre_frases"] + V["final"]
+        fin = FINAL_CORTO if gid.startswith("K-") else V["final"]
+        d = V["inicio"] + sum(dur_de(f) for f in fr) + (len(fr) - 1) * V["pausa_entre_frases"] + fin
         if d <= DURACION_TOPE:
             out.append((tuple(fr), round(d, 2), gid))
     cortos = [x for x in out if x[2].startswith("K-")]
@@ -228,17 +264,24 @@ def armar_spec(rid, frases, tiempos, dur, publico, c, voz, fotos, gancho_entero=
     for i, (a, b, fila) in enumerate(pal[0]):
         for w in fila:
             titulo.append([-1 if (i == 0 or gancho_entero) else w[0], w[1], w[2]])   # Instagram: el gancho entero desde el cuadro 0
+    corto = es_corto(frases)
     # 2) subtítulos abajo: solo el cuerpo (el gancho ya está arriba y el cierre va en su tarjeta)
     caps = []
-    for frase in pal[1:-1]:
+    for frase in (pal[1:] if corto else pal[1:-1]):
         for a, b, fila in frase:
             caps += _trozos(fila, a, b)
     for i in range(len(caps) - 1):           # sin huecos ni encimados entre trozos seguidos
         if caps[i + 1][0] - caps[i][1] < 0.25:
             caps[i][1] = caps[i + 1][0]
     # 3) cierre
-    k0 = tiempos[-1][0] - 0.12
-    palabras_cierre = [[w[0], w[1], w[2]] for _, _, fila in pal[-1] for w in fila]
+    if corto:      # reel corto: la voz no dice la web; la tarjeta entra apenas termina de hablar
+        k0 = round(tiempos[-1][0] + tiempos[-1][1] + 0.1, 2)
+        if caps:
+            caps[-1][1] = min(caps[-1][1], k0)
+        palabras_cierre = [[k0, w, em] for w, em in _palabras(CIERRE_PANTALLA.get(publico, "Mirá cómo *funciona:*"))]
+    else:
+        k0 = tiempos[-1][0] - 0.12
+        palabras_cierre = [[w[0], w[1], w[2]] for _, _, fila in pal[-1] for w in fila]
     cierre = {"t": round(k0, 2), "palabras": palabras_cierre, "link": c.get("web_corta_" + publico, "nexsal.com.ar"),
               "aclaracion": " · ".join(x for x in [c.get("aviso_ia_video", ""), c.get("aclaracion_" + publico, "")] if x)}
     return {"id": rid, "motor": "foto", "dur": dur, "fotos": fotos, "marca": c.get("marca_" + publico, ""),

@@ -98,13 +98,13 @@ Vendés la mejor prepaga y cobrás por cada afiliación.
 
 
 ======================================================================
-BLOQUE 5 · REELS CORTOS (20/12)  →  bloque-cortos.mp3   y   bloque-cortos-hombre.mp3
-(28 frases · copiá desde acá ↓)  Voz ARGENTINA, rioplatense, cálida y con energía, como hablando con un amigo.
+BLOQUE 5 · REELS CORTOS (20/12)  →  bloque-cortos.mp3   (y si querés: bloque-cortos-hombre.mp3)
+(33 frases · copiá desde acá ↓)  Voz ARGENTINA, rioplatense, cálida y con energía, como hablando con un amigo.
 Modelo «Eleven Multilingual v2». No cambies el texto ni el orden: el sistema corta las frases por orden.
 ======================================================================
 
 ¿Estás buscando trabajo? <break time="1.5s" />
-¿Querés tener un ingreso extra? <break time="1.5s" />
+¿Querés un ingreso extra? <break time="1.5s" />
 ¿En todos lados te piden experiencia? <break time="1.5s" />
 ¿No te toman por tu edad? <break time="1.5s" />
 ¿El sueldo no te alcanza? <break time="1.5s" />
@@ -113,30 +113,35 @@ Modelo «Eleven Multilingual v2». No cambies el texto ni el orden: el sistema c
 ¿Tenés más de cincuenta y nadie te llama? <break time="1.5s" />
 ¿Necesitás manejar tus horarios? <break time="1.5s" />
 ¿Te cansaste de cumplir horario? <break time="1.5s" />
-En NexSal vendés prepagas desde tu celular y cobrás por cada afiliación. <break time="1.5s" />
-En NexSal te formamos gratis y cobrás por cada afiliación. <break time="1.5s" />
-En NexSal te aceptamos sin experiencia: te formamos gratis. <break time="1.5s" />
-En NexSal la edad no importa: vendés prepagas desde tu celular. <break time="1.5s" />
-En NexSal vendés prepagas con tus horarios y cobrás por cada afiliación. <break time="1.5s" />
-Entrá a nexsal punto com punto ar, barra sumate. <break time="1.5s" />
+¿Querés trabajar desde el celular? <break time="1.5s" />
+¿Sos mamá y necesitás trabajar sin horarios? <break time="1.5s" />
+¿Te sobra tiempo y te falta plata? <break time="1.5s" />
+En NexSal te formamos gratis. <break time="1.5s" />
+En NexSal vendés prepagas desde el celular. <break time="1.5s" />
+En NexSal no pedimos experiencia. <break time="1.5s" />
+En NexSal la edad no importa. <break time="1.5s" />
+En NexSal manejás tus horarios. <break time="1.5s" />
+En NexSal cobrás por cada afiliación. <break time="1.5s" />
 ¿Querés ganar plata sin dejar tu trabajo? <break time="1.5s" />
 ¿Tus compañeros se quejan de su obra social? <break time="1.5s" />
 ¿Todos te piden consejo? <break time="1.5s" />
-En NexSal recomendás una prepaga y cobrás por cada compañero que se afilia. <break time="1.5s" />
-Entrá a nexsal punto com punto ar, barra embajadores. <break time="1.5s" />
+¿Querés cobrar por recomendar? <break time="1.5s" />
+En NexSal cobrás por recomendar prepagas. <break time="1.5s" />
 ¿Te aumentó otra vez la prepaga? <break time="1.5s" />
 ¿Pagás obra social y no la usás? <break time="1.5s" />
 ¿Turno para dentro de tres meses? <break time="1.5s" />
 ¿Trabajás en blanco y no tenés prepaga? <break time="1.5s" />
+¿Tu obra social no te atiende? <break time="1.5s" />
+¿Pagás prepaga y aportes al mismo tiempo? <break time="1.5s" />
 En NexSal, tus aportes pueden pagar tu prepaga. <break time="1.5s" />
-En NexSal cotizás gratis y elegís la mejor. <break time="1.5s" />
-Cotizá gratis en nexsal punto com punto ar.
+En NexSal cotizás gratis. <break time="1.5s" />
+En NexSal usás tus aportes en una prepaga.
 
 (hasta acá ↑)
 
 QUÉ FRASE ES CADA UNA (bloque 5)
 k-v01  «¿Estás buscando trabajo?»
-k-v02  «¿Querés tener un ingreso extra?»
+k-v02  «¿Querés un ingreso extra?»
 k-v03  «¿En todos lados te piden experiencia?»
 k-v04  «¿No te toman por tu edad?»
 k-v05  «¿El sueldo no te alcanza?»
@@ -145,24 +150,29 @@ k-v07  «¿Querés trabajar desde tu casa?»
 k-v08  «¿Tenés más de cincuenta y nadie te llama?»
 k-v09  «¿Necesitás manejar tus horarios?»
 k-v10  «¿Te cansaste de cumplir horario?»
-k-vr1  «En NexSal vendés prepagas desde tu celular y cobrás por cada afiliación.»
-k-vr2  «En NexSal te formamos gratis y cobrás por cada afiliación.»
-k-vr3  «En NexSal te aceptamos sin experiencia: te formamos gratis.»
-k-vr4  «En NexSal la edad no importa: vendés prepagas desde tu celular.»
-k-vr5  «En NexSal vendés prepagas con tus horarios y cobrás por cada afiliación.»
-k-vc   «Entrá a nexsal punto com punto ar, barra sumate.»
+k-v11  «¿Querés trabajar desde el celular?»
+k-v12  «¿Sos mamá y necesitás trabajar sin horarios?»
+k-v13  «¿Te sobra tiempo y te falta plata?»
+k-vr1  «En NexSal te formamos gratis.»
+k-vr2  «En NexSal vendés prepagas desde el celular.»
+k-vr3  «En NexSal no pedimos experiencia.»
+k-vr4  «En NexSal la edad no importa.»
+k-vr5  «En NexSal manejás tus horarios.»
+k-vr6  «En NexSal cobrás por cada afiliación.»
 k-e01  «¿Querés ganar plata sin dejar tu trabajo?»
 k-e02  «¿Tus compañeros se quejan de su obra social?»
 k-e03  «¿Todos te piden consejo?»
-k-er1  «En NexSal recomendás una prepaga y cobrás por cada compañero que se afilia.»
-k-ec   «Entrá a nexsal punto com punto ar, barra embajadores.»
+k-e04  «¿Querés cobrar por recomendar?»
+k-er1  «En NexSal cobrás por recomendar prepagas.»
 k-c01  «¿Te aumentó otra vez la prepaga?»
 k-c02  «¿Pagás obra social y no la usás?»
 k-c03  «¿Turno para dentro de tres meses?»
 k-c04  «¿Trabajás en blanco y no tenés prepaga?»
+k-c05  «¿Tu obra social no te atiende?»
+k-c06  «¿Pagás prepaga y aportes al mismo tiempo?»
 k-cr1  «En NexSal, tus aportes pueden pagar tu prepaga.»
-k-cr2  «En NexSal cotizás gratis y elegís la mejor.»
-k-cc   «Cotizá gratis en nexsal punto com punto ar.»
+k-cr2  «En NexSal cotizás gratis.»
+k-cr3  «En NexSal usás tus aportes en una prepaga.»
 
 ======================================================================
 QUÉ FRASE ES CADA UNA

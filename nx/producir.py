@@ -312,6 +312,8 @@ def video_instagram(c, rid, frases, publico, voz, fotos, musica):
         return None
     ajuste = {"inicio": ig.get("inicio", 0.05), "pausa_entre_frases": ig.get("pausa_entre_frases", 0.05),
               "final": ig.get("final", 0.7), "velocidad": ig.get("velocidad", 1.1)}
+    if formato_foto.es_corto(frases):
+        ajuste["final"] = formato_foto.FINAL_CORTO
     rid_ig = rid + "-ig"
     audio = os.path.join(SALIDA, rid_ig + ".m4a")
     video = os.path.join(SALIDA, rid_ig + ".mp4")
@@ -363,7 +365,8 @@ def producir_uno_foto(c, est, hora, programado, forzar=None):
     rid = ahora().strftime("%Y%m%d-%H%M%S") + "-" + frases[0]
     os.makedirs(SALIDA, exist_ok=True)
     audio = os.path.join(SALIDA, rid + ".m4a")
-    tiempos, dur, musica = armar_audio(frases, audio, c, voz)
+    aj = {"final": formato_foto.FINAL_CORTO} if formato_foto.es_corto(frases) else None
+    tiempos, dur, musica = armar_audio(frases, audio, c, voz, aj)
     fotos = fotos_escena.para_reel(frases, tiempos, c)
     if not fotos:
         raise RuntimeError("Faltan fotos de escena para %s (python -m nx.fotos_escena generar)" % ", ".join(frases))
@@ -379,7 +382,7 @@ def producir_uno_foto(c, est, hora, programado, forzar=None):
     trial = random.random() < c["trial_reels"]["proporcion"] if c["trial_reels"]["activo"] and not trial_no_disponible(est) else False
     if forzar:
         trial = forzar.get("trial", trial)
-    brazos = [["formato", "foto"], ["guion", formato_foto.id_guion(frases)], ["gancho", frases[0]], ["cuerpo", frases[1]], ["cierre", frases[-1]],
+    brazos = [["formato", "foto"], ["guion", formato_foto.id_guion(frases)], ["gancho", frases[0]], ["cuerpo", frases[1] if len(frases) > 1 else "-"], ["cierre", frases[-1] if len(frases) > 2 else "web-en-pantalla"],
               ["duracion", aprender.bucket_duracion(dur)], ["hora", hora], ["voz", publico + ":" + voz]]
     brazos += [["foto", x[1]] for x in fotos]      # cada foto aprende cuánto rinde (las peores se renuevan primero)
     for g, k in brazos:
