@@ -4608,7 +4608,7 @@
   },
   "20261220-160539-k-e04": {
    "id": "20261220-160539-k-e04",
-   "estado": "aprobado",
+   "estado": "descartado",
    "creado": "2026-12-20T16:07:06-03:00",
    "programado": "2026-12-21T21:30:00-03:00",
    "hora": "21:30",
@@ -4675,11 +4675,12 @@
    "asset_ig": "20261220-160539-k-e04-ig.mp4",
    "previa": "20261220-160539-k-e04-c344ec10e816.mp4",
    "issue": 35,
-   "asset": "20261220-160539-k-e04.mp4"
+   "asset": "20261220-160539-k-e04.mp4",
+   "descartado_por": "tarjeta vieja"
   },
   "20261220-160840-k-v03": {
    "id": "20261220-160840-k-v03",
-   "estado": "aprobado",
+   "estado": "descartado",
    "creado": "2026-12-20T16:10:18-03:00",
    "programado": "2026-12-21T19:30:00-03:00",
    "hora": "19:30",
@@ -4744,7 +4745,8 @@
    ],
    "previa": "20261220-160840-k-v03-aae70d9d2198.mp4",
    "issue": 36,
-   "asset": "20261220-160840-k-v03.mp4"
+   "asset": "20261220-160840-k-v03.mp4",
+   "descartado_por": "tarjeta vieja"
   }
  },
  "brazos": {

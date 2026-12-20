@@ -126,7 +126,8 @@ GUIONES = {
 }
 DURACION_TOPE = 17.5
 FINAL_CORTO = 2.0      # segundos de tarjeta final (con la web) después de la voz, en los reels cortos
-CIERRE_PANTALLA = {"vendedor": "Mirá cómo *funciona:*", "embajador": "Mirá cómo *funciona:*", "cliente": "Cotizá *gratis:*"}
+# 20/12 (dueño): la tarjeta final NUNCA dice "Mirá cómo funciona"
+CIERRE_PANTALLA = {"vendedor": "Vende Prepagas | *Altas comisiones*", "embajador": "Recomienda Prepagas | *Gana comisiones*", "cliente": "Cotizá *gratis:*"}
 
 
 def es_corto(frases):
@@ -278,7 +279,7 @@ def armar_spec(rid, frases, tiempos, dur, publico, c, voz, fotos, gancho_entero=
         k0 = round(tiempos[-1][0] + tiempos[-1][1] + 0.1, 2)
         if caps:
             caps[-1][1] = min(caps[-1][1], k0)
-        palabras_cierre = [[k0, w, em] for w, em in _palabras(CIERRE_PANTALLA.get(publico, "Mirá cómo *funciona:*"))]
+        palabras_cierre = [[k0, w, em] for w, em in _palabras(CIERRE_PANTALLA.get(publico, CIERRE_PANTALLA["vendedor"]))]
     else:
         k0 = tiempos[-1][0] - 0.12
         palabras_cierre = [[w[0], w[1], w[2]] for _, _, fila in pal[-1] for w in fila]

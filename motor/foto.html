@@ -79,6 +79,7 @@ const out5 = v => 1 - Math.pow(1 - cl(v), 5);
 const back = v => { v = cl(v); const c1 = 1.5, c3 = c1 + 1; return 1 + c3 * Math.pow(v - 1, 3) + c1 * Math.pow(v - 1, 2); };
 function palabras(el, lista, conResaltador) {
   return lista.map(([t, w, em]) => {
+    if (w === '|') { const b = document.createElement('br'); el.appendChild(b); return { el: b, hl: null, t: t, em: false }; }   // salto de línea
     const s = document.createElement('span'); s.className = 'w' + (em ? ' em' : '');
     if (conResaltador && em) { const h = document.createElement('i'); h.className = 'hl'; s.appendChild(h); }
     const x = document.createElement('span'); x.className = 'tx'; x.textContent = w; s.appendChild(x);
