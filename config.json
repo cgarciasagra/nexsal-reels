@@ -194,7 +194,15 @@
     "motor": "foto",
     "duracion_min": 8.0,
     "duracion_max": 12.0,
-    "_explicacion": "18/12 (dueño): reels rehechos de raíz. Foto entera de fondo que cambia cada ~3 s, gancho grande arriba palabra por palabra, subtítulos grandes abajo, tarjeta final con logo y link. Un solo estilo de color, legible sobre cualquier foto. Guion: gancho + cuerpo + cierre de 8 a 12 s. Motor: motor/foto.html · guion: nx/formato_foto.py. Para volver al formato anterior: motor = \"anterior\"."
+    "_explicacion": "18/12 (dueño): reels rehechos de raíz. Foto entera de fondo que cambia cada ~3 s, gancho grande arriba palabra por palabra, subtítulos grandes abajo, tarjeta final con logo y link. Un solo estilo de color, legible sobre cualquier foto. Guion: gancho + cuerpo + cierre de 8 a 12 s. Motor: motor/foto.html · guion: nx/formato_foto.py. Para volver al formato anterior: motor = \"anterior\".",
+    "instagram": {
+      "activo": true,
+      "velocidad": 1.1,
+      "inicio": 0.05,
+      "pausa_entre_frases": 0.05,
+      "final": 0.7,
+      "_explicacion": "20/12: Instagram recibe una versión propia del mismo reel (mismo guion y voz): gancho entero desde el cuadro 0, sin silencio al arrancar, pausas cortas y voz 10 % más ágil sin cambiar el tono. Facebook y YouTube usan la normal. Para apagarlo: activo = false."
+    }
   },
   "publicacion_pausada": false,
   "_publicacion_pausada": "18/12: el dueño soltó la pausa: se publica con el formato nuevo (foto protagonista). Para volver a frenar: true.",

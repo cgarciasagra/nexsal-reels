@@ -191,7 +191,7 @@ def _trozos(fila, a, b, max_pal=4, max_car=17):
     return res
 
 
-def armar_spec(rid, frases, tiempos, dur, publico, c, voz, fotos):
+def armar_spec(rid, frases, tiempos, dur, publico, c, voz, fotos, gancho_entero=False):
     from .producir import ruta_voz, pausas_internas
     pal = []
     for f, (t0, d) in zip(frases, tiempos):
@@ -203,7 +203,7 @@ def armar_spec(rid, frases, tiempos, dur, publico, c, voz, fotos):
     titulo = []
     for i, (a, b, fila) in enumerate(pal[0]):
         for w in fila:
-            titulo.append([-1 if i == 0 else w[0], w[1], w[2]])
+            titulo.append([-1 if (i == 0 or gancho_entero) else w[0], w[1], w[2]])   # Instagram: el gancho entero desde el cuadro 0
     # 2) subtítulos abajo: solo el cuerpo (el gancho ya está arriba y el cierre va en su tarjeta)
     caps = []
     for frase in pal[1:-1]:

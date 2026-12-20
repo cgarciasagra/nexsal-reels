@@ -50,6 +50,10 @@ def subir_pendientes():
         if not os.path.exists(mp4):
             continue
         a = github.subir_asset(mp4)
+        mp4_ig = mp4.replace(".mp4", "-ig.mp4")
+        a_ig = github.subir_asset(mp4_ig) if os.path.exists(mp4_ig) else None
+        if a_ig:
+            r["asset_ig"] = os.path.basename(mp4_ig)
         jpg = mp4.replace(".mp4", ".jpg")
         p = github.subir_asset(jpg) if os.path.exists(jpg) else None
         titulo = "%s Reel %s · %s" % ("✅" if r["estado"] == "aprobado" else "🕐", desde_iso(r["programado"]).strftime("%d/%m %H:%M"), r["estructura"])
@@ -57,7 +61,10 @@ def subir_pendientes():
         previa = _subir_previa(r, mp4)
         if previa:
             url = previa
-        iss = github.crear_issue(titulo, _cuerpo_issue(r, url, p["browser_download_url"] if p else None), ["pendiente"])
+        cuerpo = _cuerpo_issue(r, url, p["browser_download_url"] if p else None)
+        if a_ig:
+            cuerpo = cuerpo.replace("\n", "\n📱 [Versión Instagram](%s) (más ágil: gancho entero desde el primer segundo)\n" % a_ig["browser_download_url"], 1)
+        iss = github.crear_issue(titulo, cuerpo, ["pendiente"])
         r["issue"] = iss["number"]
         r["asset"] = os.path.basename(mp4)
         guardar_estado(est)
@@ -142,6 +149,8 @@ def _borrar_video(r):
         return
     try:
         github.borrar_asset(r["id"] + ".mp4"); github.borrar_asset(r["id"] + ".jpg")
+        if r.get("asset_ig"):
+            github.borrar_asset(r["asset_ig"])
     except Exception as e:
         log("No pude borrar el video de GitHub:", e)
 
@@ -257,11 +266,16 @@ def publicar_listos():
             os.makedirs(SALIDA, exist_ok=True)
             if not (github.activo() and github.bajar_asset(r["id"] + ".mp4", local)):
                 log("No encuentro el video de", r["id"]); r["estado"] = "error"; continue
+        local_ig = local
+        if r.get("asset_ig"):        # 20/12: Instagram recibe su versión más ágil; Facebook y YouTube, la normal
+            cand = os.path.join(SALIDA, r["asset_ig"])
+            if os.path.exists(cand) or (github.activo() and github.bajar_asset(r["asset_ig"], cand)):
+                local_ig = cand
         r["caption"] = textos.con_aviso(r["caption"], c)
         if r.get("caption_fb"):
             r["caption_fb"] = textos.con_aviso(r["caption_fb"], c)
         try:
-            res = meta.publicar_instagram(local, r["caption"], tok, trial=r.get("trial", False), ia=c["meta"]["marcar_como_ia"], thumb_ms=400)
+            res = meta.publicar_instagram(local_ig, r["caption"], tok, trial=r.get("trial", False), ia=c["meta"]["marcar_como_ia"], thumb_ms=400)
             if r.get("trial") and not res["trial"]:
                 # Instagram no deja publicar reels de prueba en esta cuenta: se avisa UNA vez y se deja de pedir por 7 días
                 if not est.get("trial_no_disponible"):

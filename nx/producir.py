@@ -56,24 +56,28 @@ def elegir_publico(c, est):
     return random.choices(opciones, weights=pesos)[0]
 
 
-def armar_audio(frases, destino, c, voz="mujer"):
-    """Une las voces con pausas cortas, agrega música de fondo si hay, y normaliza el volumen (-14 LUFS)."""
-    t, ins, flt, tiempos = c["video"]["inicio"], [], [], []
-    gap = c["video"]["pausa_entre_frases"]
+def armar_audio(frases, destino, c, voz="mujer", ajuste=None, musica_fija=None):
+    """Une las voces con pausas cortas, agrega música de fondo si hay, y normaliza el volumen (-14 LUFS).
+    ajuste (20/12): {"inicio", "pausa_entre_frases", "final", "velocidad"} para la versión de Instagram (más ágil, mismo tono)."""
+    V = dict(c["video"], **(ajuste or {}))
+    vel = float(V.get("velocidad", 1.0))
+    t, ins, flt, tiempos = V["inicio"], [], [], []
+    gap = V["pausa_entre_frases"]
     for i, f in enumerate(frases):
         a = ruta_voz(f, voz)
-        d = duracion(a)
+        d = duracion(a) / vel
         tiempos.append((t, d))
         ins += ["-i", a]
         ms = int(t * 1000)
-        flt.append("[%d:a]aresample=48000,aformat=channel_layouts=mono,adelay=%d|%d[a%d]" % (i, ms, ms, i))
+        tempo = ",atempo=%.3f" % vel if abs(vel - 1) > 0.001 else ""
+        flt.append("[%d:a]aresample=48000,aformat=channel_layouts=mono%s,adelay=%d|%d[a%d]" % (i, tempo, ms, ms, i))
         t += d + gap
-    fin = t - gap + c["video"]["final"]
+    fin = t - gap + V["final"]
     mezcla = "".join("[a%d]" % i for i in range(len(frases))) + "amix=inputs=%d:normalize=0,apad[voz]" % len(frases)
     flt.append(mezcla)
     musicas = glob.glob(os.path.join(RAIZ, "musica", "*.mp3"))
     if musicas and c["video"]["musica"]:
-        m = random.choice(musicas)
+        m = musica_fija if musica_fija and os.path.exists(musica_fija) else random.choice(musicas)
         largo = duracion(m)
         desde = random.uniform(3, max(3, largo - fin - 3)) if largo > fin + 8 else 0
         ins += ["-ss", "%.2f" % desde, "-stream_loop", "-1", "-i", m]
@@ -298,6 +302,42 @@ def revisar_video(video, dur, puntos=(0.05, 0.3, 0.55, 0.8, 0.97)):
         raise RuntimeError("El video salió con cuadros negros o vacíos en %s: no se sube" % ", ".join(malos))
 
 
+def video_instagram(c, rid, frases, publico, voz, fotos, musica):
+    """20/12: versión aparte para Instagram (mismo guion, misma voz y mismas fotos, así se entiende igual):
+    el gancho entero ya está escrito en el primer cuadro, la voz arranca enseguida, pausas más cortas y la voz un poco
+    más ágil (sin cambiar el tono). Instagram corta la distribución si la gente pasa de largo en el primer segundo.
+    Facebook y YouTube siguen con la versión normal. Si algo falla, Instagram usa la normal."""
+    ig = (c.get("formato") or {}).get("instagram") or {}
+    if not ig.get("activo", True):
+        return None
+    ajuste = {"inicio": ig.get("inicio", 0.05), "pausa_entre_frases": ig.get("pausa_entre_frases", 0.05),
+              "final": ig.get("final", 0.7), "velocidad": ig.get("velocidad", 1.1)}
+    rid_ig = rid + "-ig"
+    audio = os.path.join(SALIDA, rid_ig + ".m4a")
+    video = os.path.join(SALIDA, rid_ig + ".mp4")
+    try:
+        m = os.path.join(RAIZ, "musica", musica) if musica else None
+        tiempos, dur, _ = armar_audio(frases, audio, c, voz, ajuste, musica_fija=m)
+        fotos_ig = fotos_escena.para_reel(frases, tiempos, c) or fotos
+        spec = formato_foto.armar_spec(rid_ig, frases, tiempos, dur, publico, c, voz, fotos_ig, gancho_entero=True)
+        render(rid_ig, spec, audio, video)
+        revisar_video(video, dur)
+        jpg = video.replace(".mp4", ".jpg")
+        if os.path.exists(jpg):
+            os.remove(jpg)
+        log("Versión Instagram de %s lista (%.1fs)" % (rid, dur))
+        return dur
+    except Exception as e:
+        log("No salió la versión Instagram de %s (se usa la normal): %s" % (rid, str(e)[:200]))
+        for x in (video,):
+            if os.path.exists(x):
+                os.remove(x)
+        return None
+    finally:
+        if os.path.exists(audio):
+            os.remove(audio)
+
+
 def es_formato_foto(c):
     return (c.get("formato") or {}).get("motor") == "foto"
 
@@ -332,6 +372,7 @@ def producir_uno_foto(c, est, hora, programado, forzar=None):
     render(rid, formato_foto.armar_spec(rid, frases, tiempos, dur, publico, c, voz, fotos), audio, video)
     os.remove(audio)
     revisar_video(video, dur)
+    dur_ig = video_instagram(c, rid, frases, publico, voz, fotos, musica)
     ciudad = random.choice(list(c["ciudades"])) if c.get("ciudades") else None
     link = textos.link_para(publico, c, rid, ciudad)
     caption, caption_fb = textos.armar_ambos(publico, c, rid, ciudad)
@@ -350,6 +391,8 @@ def producir_uno_foto(c, est, hora, programado, forzar=None):
         "duracion": dur, "voz": voz, "formato": "foto", "estilo": {"formato": "foto"}, "caption": caption, "caption_fb": caption_fb,
         "link": link, "ciudad": ciudad, "trial": trial, "musica": musica, "brazos": brazos,
     }
+    if dur_ig:
+        est["reels"][rid]["duracion_ig"] = dur_ig
     if forzar and forzar.get("par_ab"):
         est["reels"][rid]["par_ab"] = forzar["par_ab"]
     log("Reel %s listo (formato foto, %.1fs, render %ds) para las %s" % (rid, dur, time.time() - t0, hora))
