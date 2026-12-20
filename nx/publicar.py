@@ -126,6 +126,8 @@ def leer_respuestas(est):
                 if decision[0] == "ahora":
                     r["programado"] = iso()
                 log("Aprobado", r["id"])
+        elif c["aprobacion"]["modo"] == "automatico":
+            r["estado"] = "aprobado"      # 20/12 (dueño): sin aprobaciones, también los reels de prueba
         elif r.get("solo_con_ok"):
             pass          # reel de prueba pedido a mano: espera tu respuesta, nunca se publica solo
         elif c["aprobacion"]["modo"] == "silencio":
@@ -133,8 +135,6 @@ def leer_respuestas(est):
             if horas >= c["aprobacion"]["horas_silencio"]:
                 r["estado"] = "aprobado"; r["aprobado_por_silencio"] = True
                 log("Aprobado por silencio", r["id"])
-        elif c["aprobacion"]["modo"] == "automatico":
-            r["estado"] = "aprobado"
 
 
 def _borrar_video(r):
@@ -186,6 +186,47 @@ def _subir_youtube(r, local, c, est):
         github.avisar_o_sumar("⚠️ No se pudo subir un Short a YouTube", "Reel `%s`: `%s`" % (r["id"], str(e)[:300]))
 
 
+def _descartar(r, por, nota):
+    r["estado"] = "descartado"; r["descartado_por"] = por
+    if r.get("issue") and github.activo():
+        try:
+            github.comentar(r["issue"], nota)
+            github.cerrar(r["issue"], ["descartado"])
+        except Exception as e:
+            log("No pude cerrar el aviso de", r["id"], e)
+    log("Descartado (%s):" % por, r["id"])
+
+
+def limpiar_cola(est, c=None):
+    """Saca de la cola los reels que no deben salir. Se llama ANTES de producir (así los horarios que quedan
+    libres se rellenan el mismo día) y antes de publicar."""
+    c = c or cfg()
+    if (c.get("formato") or {}).get("motor") == "foto":
+        from .formato_foto import GUIONES
+        revisados = {tuple(v) for v in GUIONES.values()}
+        for r in est["reels"].values():
+            if r["estado"] not in ("pendiente", "aprobado"):
+                continue
+            if r.get("formato") != "foto":
+                _descartar(r, "formato anterior", "🗑️ Descartado: es del formato anterior (se rehízo el formato de raíz el 18/12).")
+            elif tuple(r.get("frases") or ()) not in revisados:
+                _descartar(r, "guion poco claro", "🗑️ Descartado: el guion no se entendía solo (se revisaron todos los guiones el 19/12).")
+    # 20/12: nunca dos reels con el mismo guion en la cola, ni uno igual a otro publicado hace menos de 3 días
+    # (Instagram lo toma como contenido repetido y baja el alcance). Se queda el que sale primero.
+    lim = ahora() - datetime.timedelta(days=3)
+    vistos = {tuple(r.get("frases") or ()) for r in est["reels"].values()
+              if r["estado"] == "publicado" and r.get("frases") and r.get("publicado") and desde_iso(r["publicado"]) > lim}
+    for r in sorted(est["reels"].values(), key=lambda r: (r["estado"] != "aprobado", r["programado"])):   # gana el ya aprobado
+        if r["estado"] not in ("pendiente", "aprobado") or not r.get("frases"):
+            continue
+        k = tuple(r["frases"])
+        if k in vistos:
+            _descartar(r, "repetido", "🗑️ Descartado: tiene el mismo guion que otro reel reciente o en cola (no conviene repetir).")
+        else:
+            vistos.add(k)
+    guardar_estado(est)
+
+
 def publicar_listos():
     c = cfg()
     est = leer_estado()
@@ -193,32 +234,7 @@ def publicar_listos():
         log("Sistema en pausa: no se publica."); return
     if github.activo():
         leer_respuestas(est); guardar_estado(est)
-    if (c.get("formato") or {}).get("motor") == "foto":
-        # 18/12: se rehízo el formato de raíz. Los reels del formato anterior que quedaron en la cola no salen más.
-        for r in est["reels"].values():
-            if r["estado"] in ("pendiente", "aprobado") and r.get("formato") != "foto":
-                r["estado"] = "descartado"; r["descartado_por"] = "formato anterior"
-                if r.get("issue") and github.activo():
-                    try:
-                        github.comentar(r["issue"], "🗑️ Descartado: es del formato anterior (se rehízo el formato de raíz el 18/12).")
-                        github.cerrar(r["issue"], ["descartado"])
-                    except Exception as e:
-                        log("No pude cerrar el aviso de", r["id"], e)
-                log("Descartado (formato anterior):", r["id"])
-        # 19/12: solo salen guiones revisados (nx/formato_foto.GUIONES). Los armados al azar antes de eso no se entendían.
-        from .formato_foto import GUIONES
-        revisados = {tuple(v) for v in GUIONES.values()}
-        for r in est["reels"].values():
-            if r["estado"] in ("pendiente", "aprobado") and r.get("formato") == "foto" and tuple(r.get("frases") or ()) not in revisados:
-                r["estado"] = "descartado"; r["descartado_por"] = "guion poco claro"
-                if r.get("issue") and github.activo():
-                    try:
-                        github.comentar(r["issue"], "🗑️ Descartado: el guion no se entendía solo (se revisaron todos los guiones el 19/12).")
-                        github.cerrar(r["issue"], ["descartado"])
-                    except Exception as e:
-                        log("No pude cerrar el aviso de", r["id"], e)
-                log("Descartado (guion poco claro):", r["id"])
-        guardar_estado(est)
+    limpiar_cola(est, c)
     limpiar_previas(est); guardar_estado(est)
     if c.get("publicacion_pausada"):
         log("Publicación en pausa (config.json → \"publicacion_pausada\": true): los reels nuevos esperan tu OK."); return

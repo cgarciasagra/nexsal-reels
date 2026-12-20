@@ -4268,7 +4268,7 @@
   },
   "20261219-005902-em-01": {
    "id": "20261219-005902-em-01",
-   "estado": "pendiente",
+   "estado": "descartado",
    "creado": "2026-12-19T01:01:42-03:00",
    "programado": "2026-12-19T19:30:00-03:00",
    "hora": "19:30",
@@ -4352,7 +4352,9 @@
    "solo_con_ok": true,
    "previa": "20261219-005902-em-01-0ee05a83a214.mp4",
    "issue": 32,
-   "asset": "20261219-005902-em-01.mp4"
+   "asset": "20261219-005902-em-01.mp4",
+   "descartado_por": "repetido",
+   "motivo_descarte": "mismo guion que el #33 (20/12 19:30)"
   },
   "20261219-011806-em-01": {
    "id": "20261219-011806-em-01",

@@ -1,7 +1,7 @@
 {
   "pausado": false,
   "aprobacion": {
-    "modo": "silencio",
+    "modo": "automatico",
     "horas_silencio": 4,
     "_explicacion": "aprobar = no se publica nada sin tu OK · silencio = si no respondés en 'horas_silencio' horas, se publica solo · automatico = se publica sin preguntar"
   },

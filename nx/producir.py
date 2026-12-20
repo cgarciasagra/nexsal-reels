@@ -248,7 +248,8 @@ def cuantos_hoy(c, est):
     por_dia = f.get("por_dia", c["frecuencia"]["inicial"])
     f["por_dia"] = por_dia
     hoy = ahora().date().isoformat()
-    ya = sum(1 for r in est["reels"].values() if r["estado"] in ("pendiente", "aprobado", "publicado") and r["programado"][:10] == hoy)
+    ya = sum(1 for r in est["reels"].values() if r["estado"] in ("pendiente", "aprobado", "publicado") and r["programado"][:10] == hoy
+             and not (r.get("solo_con_ok") and r["estado"] == "pendiente"))   # un reel de prueba sin OK no ocupa cupo
     return max(0, por_dia - ya)
 
 
@@ -506,6 +507,8 @@ def main():
         log("Sistema en pausa (config.json → \"pausado\": true). No se produce nada."); return []
     if c.get("produccion_pausada"):
         log("Producción en pausa (config.json → \"produccion_pausada\": true)."); return []
+    from .publicar import limpiar_cola
+    limpiar_cola(est, c)      # 20/12: primero se descarta lo que no va a salir, así esos horarios se rellenan hoy
     n = int(sys.argv[1]) if len(sys.argv) > 1 else cuantos_hoy(c, est)
     hechos = []
     huecos = huecos_del_dia(c, est, n)
