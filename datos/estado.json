@@ -4747,6 +4747,154 @@
    "issue": 36,
    "asset": "20261220-160840-k-v03.mp4",
    "descartado_por": "tarjeta vieja"
+  },
+  "20261220-191512-k-e03": {
+   "id": "20261220-191512-k-e03",
+   "estado": "aprobado",
+   "creado": "2026-12-20T19:16:59-03:00",
+   "programado": "2026-12-21T19:30:00-03:00",
+   "hora": "19:30",
+   "publico": "embajador",
+   "estructura": "F:k-e03",
+   "frases": [
+    "k-e03"
+   ],
+   "variantes": [
+    0
+   ],
+   "combinacion": "F:k-e03",
+   "duracion": 4.07,
+   "voz": "hombre",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "Cobrá por recomendar algo que a tu gente le sirve 👇\n\nTus compañeros pueden pasarse a una prepaga con los aportes de su recibo. Vos compartís tu enlace y cobrás un pago único por cada alta aprobada, según su sueldo.\n\n👉 Creá tu panel de Embajador: nexsal.com.ar/embajadores\n🔗 El link está en nuestro perfil 👆\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#argentina #prepaga #trabajo #ingresoextra #caba",
+   "caption_fb": "Cobrá por recomendar algo que a tu gente le sirve 👇\n\nTus compañeros pueden pasarse a una prepaga con los aportes de su recibo. Vos compartís tu enlace y cobrás un pago único por cada alta aprobada, según su sueldo.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261220191512\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#argentina #prepaga #trabajo #ingresoextra #caba",
+   "link": "https://nexsal.com.ar/embajadores?src=w-r261220191512",
+   "ciudad": "CABA",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-A-e03"
+    ],
+    [
+     "gancho",
+     "k-e03"
+    ],
+    [
+     "cuerpo",
+     "-"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "19:30"
+    ],
+    [
+     "voz",
+     "embajador:hombre"
+    ],
+    [
+     "foto",
+     "img/escena/consultado/6.jpg"
+    ]
+   ],
+   "duracion_ig": 3.71,
+   "asset_ig": "20261220-191512-k-e03-ig.mp4",
+   "previa": "20261220-191512-k-e03-2f8c8f520f75.mp4",
+   "issue": 37,
+   "asset": "20261220-191512-k-e03.mp4"
+  },
+  "20261220-191701-k-v09": {
+   "id": "20261220-191701-k-v09",
+   "estado": "aprobado",
+   "creado": "2026-12-20T19:19:24-03:00",
+   "programado": "2026-12-21T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "vendedor",
+   "estructura": "F:k-v09+k-vr5",
+   "frases": [
+    "k-v09",
+    "k-vr5"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-v09+k-vr5",
+   "duracion": 6.56,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#argentina #empleo #trabajodesdecasa #asesorcomercial #larioja",
+   "caption_fb": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261220191701\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#argentina #empleo #trabajodesdecasa #asesorcomercial #larioja",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261220191701",
+   "ciudad": "La Rioja",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-B-v09-vr5"
+    ],
+    [
+     "gancho",
+     "k-v09"
+    ],
+    [
+     "cuerpo",
+     "k-vr5"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/horario/4.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/horario/1.jpg"
+    ]
+   ],
+   "duracion_ig": 5.91,
+   "asset_ig": "20261220-191701-k-v09-ig.mp4",
+   "previa": "20261220-191701-k-v09-28f2b828d5ec.mp4",
+   "issue": 38,
+   "asset": "20261220-191701-k-v09.mp4"
   }
  },
  "brazos": {
@@ -4754,12 +4902,12 @@
    "12:30": {
     "ok": 5.1318,
     "mal": 5.2682,
-    "usos": 12
+    "usos": 13
    },
    "19:30": {
     "ok": 3.5989000000000004,
     "mal": 3.8011,
-    "usos": 11
+    "usos": 12
    },
    "21:30": {
     "ok": 3.2233,
@@ -4846,7 +4994,7 @@
    "k-e03": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "k-e04": {
     "ok": 0.0,
@@ -4857,6 +5005,56 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "k-v01": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v02": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v05": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v06": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v07": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v09": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "k-v10": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v11": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v12": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v13": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "estructura": {
@@ -5065,7 +5263,7 @@
    "corto": {
     "ok": 2.9852999999999996,
     "mal": 3.8147,
-    "usos": 12
+    "usos": 14
    },
    "largo": {
     "ok": 1.4862000000000002,
@@ -5221,7 +5419,7 @@
    "vendedor:mujer": {
     "ok": 5.1194999999999995,
     "mal": 6.2805,
-    "usos": 12
+    "usos": 13
    },
    "cliente:mujer": {
     "ok": 1.177,
@@ -5241,7 +5439,7 @@
    "embajador:hombre": {
     "ok": 1.8486,
     "mal": 2.1514,
-    "usos": 7
+    "usos": 8
    },
    "embajador:mujer": {
     "ok": 0.0,
@@ -5602,7 +5800,7 @@
    "foto": {
     "ok": 0.1131,
     "mal": 1.0869,
-    "usos": 9
+    "usos": 11
    }
   },
   "cuerpo": {
@@ -5644,7 +5842,12 @@
    "-": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
+   },
+   "k-vr5": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "cierre": {
@@ -5701,7 +5904,82 @@
    "web-en-pantalla": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 4
+   },
+   "k-v01": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-vr1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-vr2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v02": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-vr6": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-vr3": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v05": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v06": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v07": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v09": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-vr5": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v10": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v11": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v12": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-v13": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "foto": {
@@ -5804,6 +6082,21 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "img/escena/consultado/6.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/horario/4.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/horario/1.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "guion": {
@@ -5865,7 +6158,7 @@
    "K-A-e03": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "K-B-e03-er1": {
     "ok": 0.0,
@@ -5886,6 +6179,126 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "K-A-v01": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v01-vr1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v01-vr2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-A-v02": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v02-vr2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v02-vr6": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v03-vr3": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-A-v05": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v05-vr2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v05-vr6": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-A-v06": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v06-vr1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-A-v07": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v07-vr2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-A-v09": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v09-vr5": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "K-A-v10": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v10-vr5": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-A-v11": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v11-vr2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-A-v12": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v12-vr5": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-A-v13": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-v13-vr6": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   }
  },
