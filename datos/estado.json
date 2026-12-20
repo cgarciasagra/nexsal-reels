@@ -4442,6 +4442,95 @@
    "previa": "20261219-011806-em-01-4efdf65ef590.mp4",
    "issue": 33,
    "asset": "20261219-011806-em-01.mp4"
+  },
+  "20261220-000901-as-01": {
+   "id": "20261220-000901-as-01",
+   "estado": "aprobado",
+   "creado": "2026-12-20T00:13:29-03:00",
+   "programado": "2026-12-20T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "vendedor",
+   "estructura": "F:as-01+as-06+pi-03+as-09",
+   "frases": [
+    "as-01",
+    "as-06",
+    "pi-03",
+    "as-09"
+   ],
+   "variantes": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "combinacion": "F:as-01+as-06+pi-03+as-09",
+   "duracion": 15.17,
+   "voz": "hombre",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "Ingreso extra con tus horarios 👇\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#argentina #ingresoextra #asesorcomercial #trabajodesdecasa #jujuy",
+   "caption_fb": "Ingreso extra con tus horarios 👇\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261220000901\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#argentina #ingresoextra #asesorcomercial #trabajodesdecasa #jujuy",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261220000901",
+   "ciudad": "Jujuy",
+   "trial": false,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "V-asesor-certif"
+    ],
+    [
+     "gancho",
+     "as-01"
+    ],
+    [
+     "cuerpo",
+     "as-06"
+    ],
+    [
+     "cierre",
+     "as-09"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "vendedor:hombre"
+    ],
+    [
+     "foto",
+     "img/escena/asesor/7.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/certificado/1.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/comisiones/4.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/link/2.jpg"
+    ]
+   ],
+   "duracion_ig": 13.31,
+   "asset_ig": "20261220-000901-as-01-ig.mp4",
+   "previa": "20261220-000901-as-01-e60f5c3b79e4.mp4",
+   "issue": 34,
+   "asset": "20261220-000901-as-01.mp4"
   }
  },
  "brazos": {
@@ -4459,7 +4548,7 @@
    "21:30": {
     "ok": 3.2233,
     "mal": 4.1767,
-    "usos": 9
+    "usos": 10
    }
   },
   "gancho": {
@@ -4476,7 +4565,7 @@
    "as-01": {
     "ok": 3.0932999999999997,
     "mal": 1.9067,
-    "usos": 4
+    "usos": 5
    },
    "as-02": {
     "ok": 0.9625,
@@ -4730,7 +4819,7 @@
    "medio": {
     "ok": 6.9087,
     "mal": 7.2913,
-    "usos": 18
+    "usos": 19
    },
    "corto": {
     "ok": 2.7589999999999995,
@@ -4906,7 +4995,7 @@
    "vendedor:hombre": {
     "ok": 1.9849,
     "mal": 2.0151,
-    "usos": 4
+    "usos": 5
    },
    "embajador:hombre": {
     "ok": 1.2748,
@@ -5267,7 +5356,7 @@
    "foto": {
     "ok": 0.0,
     "mal": 1.0,
-    "usos": 6
+    "usos": 7
    }
   },
   "cuerpo": {
@@ -5300,6 +5389,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 2
+   },
+   "as-06": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "cierre": {
@@ -5322,6 +5416,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 3
+   },
+   "as-09": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "foto": {
@@ -5399,6 +5498,26 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "img/escena/asesor/7.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/certificado/1.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/comisiones/4.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/link/2.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "guion": {
@@ -5406,6 +5525,36 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 2
+   },
+   "V-celular-mismodia": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "V-ciudad-certif": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "V-asesor-certif": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "V-formamos-gente": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "V-asesor-gente": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "V-celular-bloque4": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   }
  },

@@ -42,7 +42,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:50-03:00"
   },
   "ciudad-1": {
    "grupo": "ciudad",
@@ -67,7 +69,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:58-03:00"
   },
   "experiencia-1": {
    "grupo": "experiencia",
@@ -76,7 +80,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:57-03:00"
   },
   "formacion-1": {
    "grupo": "formacion",
@@ -196,7 +202,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:49-03:00"
   },
   "obra-social-2": {
    "grupo": "obra-social",
@@ -290,7 +298,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:58-03:00"
   },
   "experiencia-3": {
    "grupo": "experiencia",
@@ -299,7 +309,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:57-03:00"
   },
   "formacion-3": {
    "grupo": "formacion",
@@ -334,7 +346,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:55-03:00"
   },
   "sueldo-3": {
    "grupo": "sueldo",
@@ -403,7 +417,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:59-03:00"
   },
   "experiencia-4": {
    "grupo": "experiencia",
@@ -412,7 +428,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:57-03:00"
   },
   "formacion-4": {
    "grupo": "formacion",
@@ -499,7 +517,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:52-03:00"
   },
   "companero-1": {
    "grupo": "companero",
@@ -548,7 +568,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:48-03:00"
   },
   "libertad-1": {
    "grupo": "libertad",
@@ -565,7 +587,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:52-03:00"
   },
   "mismo-dia-1": {
    "grupo": "mismo-dia",
@@ -583,7 +607,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:53-03:00"
   },
   "recibo-1": {
    "grupo": "recibo",
@@ -640,7 +666,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:48-03:00"
   },
   "comisiones-2": {
    "grupo": "comisiones",
@@ -1106,7 +1134,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:46-03:00"
   },
   "asado-4": {
    "grupo": "asado",
@@ -1142,7 +1172,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:58-03:00"
   },
   "experiencia-8": {
    "grupo": "experiencia",
@@ -1151,7 +1183,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:58-03:00"
   },
   "asado-5": {
    "grupo": "asado",
@@ -1223,7 +1257,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:59-03:00"
   },
   "formacion-5": {
    "grupo": "formacion",
@@ -1286,7 +1322,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:49-03:00"
   },
   "cambiala-6": {
    "grupo": "cambiala",
@@ -1340,7 +1378,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:59-03:00"
   },
   "formacion-6": {
    "grupo": "formacion",
@@ -1385,7 +1425,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:56-03:00"
   },
   "asado-7": {
    "grupo": "asado",
@@ -1430,7 +1472,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:51-03:00"
   },
   "ciudad-7": {
    "grupo": "ciudad",
@@ -1457,7 +1501,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:59-03:00"
   },
   "formacion-7": {
    "grupo": "formacion",
@@ -1493,7 +1539,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:55-03:00"
   },
   "sueldo-7": {
    "grupo": "sueldo",
@@ -1511,7 +1559,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:47-03:00"
   },
   "asesor-8": {
    "grupo": "asesor",
@@ -1538,7 +1588,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:54-03:00"
   },
   "celular-8": {
    "grupo": "celular",
@@ -1547,7 +1599,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:51-03:00"
   },
   "ciudad-8": {
    "grupo": "ciudad",
@@ -1565,7 +1619,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:47-03:00"
   },
   "cuanto-8": {
    "grupo": "cuanto",
@@ -1574,7 +1630,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:59-03:00"
   },
   "formacion-8": {
    "grupo": "formacion",
@@ -1583,7 +1641,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:50-03:00"
   },
   "obra-social-8": {
    "grupo": "obra-social",
@@ -1610,7 +1670,9 @@
    "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
    "indicacion": null,
    "revisada": false,
-   "version": 2
+   "version": 2,
+   "rehechas_cara": 1,
+   "borrada": "2026-12-20T00:08:55-03:00"
   },
   "sueldo-8": {
    "grupo": "sueldo",
@@ -2069,91 +2131,200 @@
    0.5042,
    0.3441,
    0.2883
+  ],
+  "img/escena/asado/4.jpg": [
+   0.5481,
+   0.317,
+   0.2687
+  ],
+  "img/escena/consultado/7.jpg": null,
+  "img/escena/asesor/2.jpg": [
+   0.5255,
+   0.4167,
+   0.1289
+  ],
+  "img/escena/asesor/4.jpg": [
+   0.5856,
+   0.3899,
+   0.1789
+  ],
+  "img/escena/asesor/5.jpg": [
+   0.5875,
+   0.4133,
+   0.132
+  ],
+  "img/escena/asesor/8.jpg": [
+   0.4921,
+   0.3359,
+   0.1992
+  ],
+  "img/escena/formacion/3.jpg": null,
+  "img/escena/formacion/7.jpg": [
+   0.5657,
+   0.3668,
+   0.2797
+  ],
+  "img/escena/ciudad/7.jpg": [
+   0.5,
+   0.4952,
+   0.1734
+  ],
+  "img/escena/ciudad/8.jpg": null,
+  "img/escena/celular/3.jpg": [
+   0.4875,
+   0.4525,
+   0.2398
+  ],
+  "img/escena/celular/5.jpg": null,
+  "img/escena/mismo-dia/1.jpg": [
+   0.531,
+   0.3704,
+   0.2289
+  ],
+  "img/escena/certificado/1.jpg": [
+   0.5088,
+   0.2964,
+   0.293
+  ],
+  "img/escena/obra-social/3.jpg": [
+   0.7215,
+   0.4728,
+   0.1371
+  ],
+  "img/escena/obra-social/7.jpg": [
+   0.4958,
+   0.3887,
+   0.1883
+  ],
+  "img/escena/obra-social/8.jpg": [
+   0.5134,
+   0.3093,
+   0.2086
+  ],
+  "img/escena/caro/4.jpg": null,
+  "img/escena/caro/7.jpg": [
+   0.6657,
+   0.4093,
+   0.15
+  ],
+  "img/escena/cambiala/7.jpg": [
+   0.6898,
+   0.5324,
+   0.0766
+  ],
+  "img/escena/cambiala/8.jpg": [
+   0.494,
+   0.3204,
+   0.2523
+  ],
+  "img/escena/secreto/6.jpg": [
+   0.5139,
+   0.4429,
+   0.2938
+  ],
+  "img/escena/cobertura/1.jpg": null,
+  "img/escena/sueldo/1.jpg": null,
+  "img/escena/sueldo/3.jpg": [
+   0.5789,
+   0.5181,
+   0.1261
+  ],
+  "img/escena/sueldo/7.jpg": null,
+  "img/escena/sueldo/8.jpg": [
+   0.5185,
+   0.3554,
+   0.2625
+  ],
+  "img/escena/plataforma/7.jpg": null,
+  "img/escena/plataforma/8.jpg": [
+   0.5185,
+   0.3571,
+   0.2297
   ]
  },
  "sanas": {
   "img/escena/asado/1.jpg": [
-   "328827-1797729300",
+   "328827-1797736099",
    true
   ],
   "img/escena/asado/2.jpg": [
-   "390967-1797729300",
+   "390967-1797736099",
    true
   ],
   "img/escena/asado/3.jpg": [
-   "279708-1797652709",
+   "413641-1797736099",
    true
   ],
   "img/escena/asado/4.jpg": [
-   "303428-1797652709",
+   "340269-1797736099",
    true
   ],
   "img/escena/asado/5.jpg": [
-   "358601-1797729300",
+   "358601-1797736099",
    true
   ],
   "img/escena/asado/6.jpg": [
-   "379291-1797729300",
+   "379291-1797736099",
    true
   ],
   "img/escena/asado/7.jpg": [
-   "395902-1797729300",
+   "395902-1797736099",
    true
   ],
   "img/escena/consultado/1.jpg": [
-   "228297-1797729300",
+   "228297-1797736099",
    true
   ],
   "img/escena/consultado/2.jpg": [
-   "211884-1797729300",
+   "211884-1797736099",
    true
   ],
   "img/escena/consultado/3.jpg": [
-   "299016-1797729300",
+   "299016-1797736099",
    true
   ],
   "img/escena/consultado/4.jpg": [
-   "259400-1797729300",
+   "259400-1797736099",
    true
   ],
   "img/escena/consultado/5.jpg": [
-   "328749-1797729300",
+   "328749-1797736099",
    true
   ],
   "img/escena/consultado/6.jpg": [
-   "348969-1797729300",
+   "348969-1797736099",
    true
   ],
   "img/escena/influencia/1.jpg": [
-   "268415-1797729300",
+   "268415-1797736099",
    true
   ],
   "img/escena/influencia/3.jpg": [
-   "295585-1797729300",
+   "295585-1797736099",
    true
   ],
   "img/escena/recibo/1.jpg": [
-   "263238-1797729300",
+   "263238-1797736099",
    true
   ],
   "img/escena/recibo/2.jpg": [
-   "206073-1797729300",
+   "206073-1797736099",
    true
   ],
   "img/escena/recibo/3.jpg": [
-   "233658-1797729300",
+   "233658-1797736099",
    true
   ],
   "img/escena/recibo/4.jpg": [
-   "207200-1797729300",
+   "207200-1797736099",
    true
   ],
   "img/escena/cobras/1.jpg": [
-   "294412-1797729300",
+   "294412-1797736099",
    true
   ],
   "img/escena/cobras/2.jpg": [
-   "246946-1797729300",
+   "246946-1797736099",
    true
   ],
   "img/escena/cobras/4.jpg": [
@@ -2161,171 +2332,171 @@
    true
   ],
   "img/escena/tiempo-libre/1.jpg": [
-   "291801-1797729300",
+   "291801-1797736099",
    true
   ],
   "img/escena/tiempo-libre/2.jpg": [
-   "250723-1797729300",
+   "250723-1797736099",
    true
   ],
   "img/escena/tiempo-libre/3.jpg": [
-   "264609-1797729300",
+   "264609-1797736099",
    true
   ],
   "img/escena/invitacion/2.jpg": [
-   "311626-1797729300",
+   "311626-1797736099",
    true
   ],
   "img/escena/comentar/1.jpg": [
-   "208026-1797729300",
+   "208026-1797736099",
    true
   ],
   "img/escena/comentar/3.jpg": [
-   "111199-1797729300",
+   "111199-1797736099",
    true
   ],
   "img/escena/comentar/4.jpg": [
-   "291662-1797729300",
+   "291662-1797736099",
    true
   ],
   "img/escena/asesor/1.jpg": [
-   "252797-1797729300",
+   "252797-1797736099",
    true
   ],
   "img/escena/asesor/3.jpg": [
-   "258943-1797729300",
+   "258943-1797736099",
    true
   ],
   "img/escena/asesor/7.jpg": [
-   "304232-1797729300",
+   "304232-1797736099",
    true
   ],
   "img/escena/formacion/1.jpg": [
-   "280601-1797729300",
+   "280601-1797736099",
    true
   ],
   "img/escena/formacion/2.jpg": [
-   "239561-1797652709",
+   "263426-1797736099",
    true
   ],
   "img/escena/formacion/3.jpg": [
-   "209684-1797652709",
+   "273730-1797736099",
    true
   ],
   "img/escena/formacion/4.jpg": [
-   "330466-1797729300",
+   "330466-1797736099",
    true
   ],
   "img/escena/formacion/5.jpg": [
-   "298747-1797729300",
+   "298747-1797736099",
    true
   ],
   "img/escena/formacion/6.jpg": [
-   "243811-1797729300",
+   "243811-1797736099",
    true
   ],
   "img/escena/ciudad/1.jpg": [
-   "271996-1797729300",
+   "271996-1797736099",
    true
   ],
   "img/escena/ciudad/2.jpg": [
-   "231343-1797729300",
+   "231343-1797736099",
    true
   ],
   "img/escena/ciudad/3.jpg": [
-   "341713-1797729300",
+   "341713-1797736099",
    true
   ],
   "img/escena/ciudad/4.jpg": [
-   "425816-1797729300",
+   "425816-1797736099",
    true
   ],
   "img/escena/ciudad/5.jpg": [
-   "412328-1797729300",
+   "412328-1797736099",
    true
   ],
   "img/escena/ciudad/6.jpg": [
-   "346659-1797729300",
+   "346659-1797736099",
    true
   ],
   "img/escena/celular/1.jpg": [
-   "188224-1797652709",
+   "253178-1797736099",
    true
   ],
   "img/escena/celular/2.jpg": [
-   "276912-1797729300",
+   "276912-1797736099",
    true
   ],
   "img/escena/celular/4.jpg": [
-   "260129-1797729300",
+   "260129-1797736099",
    true
   ],
   "img/escena/celular/5.jpg": [
-   "265233-1797652709",
+   "383434-1797736099",
    true
   ],
   "img/escena/celular/6.jpg": [
-   "305335-1797729300",
+   "305335-1797736099",
    true
   ],
   "img/escena/mismo-dia/2.jpg": [
-   "249642-1797729300",
+   "249642-1797736099",
    true
   ],
   "img/escena/certificado/2.jpg": [
-   "238384-1797729300",
+   "238384-1797736099",
    true
   ],
   "img/escena/tu-gente/1.jpg": [
-   "278958-1797729300",
+   "278958-1797736099",
    true
   ],
   "img/escena/tu-gente/2.jpg": [
-   "294466-1797729300",
+   "294466-1797736099",
    true
   ],
   "img/escena/tu-gente/3.jpg": [
-   "248403-1797729300",
+   "248403-1797736099",
    true
   ],
   "img/escena/tu-gente/4.jpg": [
-   "275289-1797729300",
+   "275289-1797736099",
    true
   ],
   "img/escena/link/2.jpg": [
-   "156337-1797729300",
+   "156337-1797736099",
    true
   ],
   "img/escena/libertad/1.jpg": [
-   "245104-1797729300",
+   "245104-1797736099",
    true
   ],
   "img/escena/libertad/2.jpg": [
-   "295330-1797729300",
+   "295330-1797736099",
    true
   ],
   "img/escena/comisiones/4.jpg": [
-   "225708-1797729300",
+   "225708-1797736099",
    true
   ],
   "img/escena/horario/1.jpg": [
-   "211110-1797729300",
+   "211110-1797736099",
    true
   ],
   "img/escena/horario/2.jpg": [
-   "221854-1797729300",
+   "221854-1797736099",
    true
   ],
   "img/escena/horario/3.jpg": [
-   "258754-1797729300",
+   "258754-1797736099",
    true
   ],
   "img/escena/horario/4.jpg": [
-   "334045-1797729300",
+   "334045-1797736099",
    true
   ],
   "img/escena/oficina-movil/2.jpg": [
-   "341208-1797729300",
+   "341208-1797736099",
    true
   ],
   "img/escena/oficina-movil/3.jpg": [
@@ -2333,187 +2504,387 @@
    true
   ],
   "img/escena/oficina-movil/4.jpg": [
-   "215040-1797729300",
+   "215040-1797736099",
    true
   ],
   "img/escena/obra-social/1.jpg": [
-   "333234-1797729300",
+   "333234-1797736099",
    true
   ],
   "img/escena/obra-social/2.jpg": [
-   "264260-1797729300",
+   "264260-1797736099",
    true
   ],
   "img/escena/obra-social/3.jpg": [
-   "267171-1797652709",
+   "363233-1797736099",
    true
   ],
   "img/escena/obra-social/4.jpg": [
-   "274806-1797729300",
+   "274806-1797736099",
    true
   ],
   "img/escena/obra-social/5.jpg": [
-   "351008-1797729300",
+   "351008-1797736099",
    true
   ],
   "img/escena/obra-social/6.jpg": [
-   "317389-1797729300",
+   "317389-1797736099",
    true
   ],
   "img/escena/caro/1.jpg": [
-   "303535-1797729300",
+   "303535-1797736099",
    true
   ],
   "img/escena/caro/2.jpg": [
-   "322181-1797729300",
+   "322181-1797736099",
    true
   ],
   "img/escena/caro/3.jpg": [
-   "241276-1797729300",
+   "241276-1797736099",
    true
   ],
   "img/escena/caro/4.jpg": [
-   "285263-1797652709",
+   "251404-1797736099",
    true
   ],
   "img/escena/caro/5.jpg": [
-   "355719-1797729300",
+   "355719-1797736099",
    true
   ],
   "img/escena/caro/6.jpg": [
-   "320011-1797729300",
+   "320011-1797736099",
    true
   ],
   "img/escena/cambiala/1.jpg": [
-   "304621-1797729300",
+   "304621-1797736099",
    true
   ],
   "img/escena/cambiala/2.jpg": [
-   "275903-1797729300",
+   "275903-1797736099",
    true
   ],
   "img/escena/cambiala/3.jpg": [
-   "276861-1797729300",
+   "276861-1797736099",
    true
   ],
   "img/escena/cambiala/4.jpg": [
-   "279409-1797729300",
+   "279409-1797736099",
    true
   ],
   "img/escena/cambiala/5.jpg": [
-   "329122-1797729300",
+   "329122-1797736099",
    true
   ],
   "img/escena/cambiala/6.jpg": [
-   "282165-1797729300",
+   "282165-1797736099",
    true
   ],
   "img/escena/secreto/1.jpg": [
-   "349789-1797729300",
+   "349789-1797736099",
    true
   ],
   "img/escena/secreto/2.jpg": [
-   "301889-1797729300",
+   "301889-1797736099",
    true
   ],
   "img/escena/secreto/4.jpg": [
-   "218203-1797729300",
+   "218203-1797736099",
    true
   ],
   "img/escena/secreto/5.jpg": [
-   "367514-1797729300",
+   "367514-1797736099",
    true
   ],
   "img/escena/en-blanco/1.jpg": [
-   "212416-1797729300",
+   "212416-1797736099",
    true
   ],
   "img/escena/cobertura/2.jpg": [
-   "195935-1797729300",
+   "195935-1797736099",
    true
   ],
   "img/escena/cobertura/3.jpg": [
-   "189928-1797729300",
+   "189928-1797736099",
    true
   ],
   "img/escena/cobertura/4.jpg": [
-   "296070-1797729300",
+   "296070-1797736099",
    true
   ],
   "img/escena/desde-casa/1.jpg": [
-   "196813-1797729300",
+   "196813-1797736099",
    true
   ],
   "img/escena/companero/1.jpg": [
-   "270107-1797729300",
+   "270107-1797736099",
    true
   ],
   "img/escena/companero/2.jpg": [
-   "167360-1797729300",
+   "167360-1797736099",
    true
   ],
   "img/escena/companero/4.jpg": [
-   "236979-1797729300",
+   "236979-1797736099",
    true
   ],
   "img/escena/sueldo/1.jpg": [
-   "137559-1797652709",
+   "245498-1797736099",
    true
   ],
   "img/escena/sueldo/2.jpg": [
-   "291132-1797729300",
+   "291132-1797736099",
    true
   ],
   "img/escena/sueldo/3.jpg": [
-   "176242-1797652709",
+   "218382-1797736099",
    true
   ],
   "img/escena/sueldo/4.jpg": [
-   "353195-1797729300",
+   "353195-1797736099",
    true
   ],
   "img/escena/sueldo/5.jpg": [
-   "243935-1797729300",
+   "243935-1797736099",
    true
   ],
   "img/escena/plataforma/1.jpg": [
-   "288454-1797729300",
+   "288454-1797736099",
    true
   ],
   "img/escena/plataforma/2.jpg": [
-   "239243-1797729300",
+   "239243-1797736099",
    true
   ],
   "img/escena/plataforma/3.jpg": [
-   "161941-1797729300",
+   "161941-1797736099",
    true
   ],
   "img/escena/plataforma/4.jpg": [
-   "274374-1797729300",
+   "274374-1797736099",
    true
   ],
   "img/escena/plataforma/5.jpg": [
-   "316076-1797729300",
+   "316076-1797736099",
    true
   ],
   "img/escena/plataforma/6.jpg": [
-   "264864-1797729300",
+   "264864-1797736099",
    true
   ],
   "img/escena/experiencia/2.jpg": [
-   "256730-1797729300",
+   "256730-1797736099",
    true
   ],
   "img/escena/experiencia/5.jpg": [
-   "260402-1797729300",
+   "260402-1797736099",
    true
   ],
   "img/escena/experiencia/6.jpg": [
-   "220876-1797729300",
+   "220876-1797736099",
    true
   ],
   "img/escena/cuanto/2.jpg": [
-   "217803-1797729300",
+   "217803-1797736099",
+   true
+  ],
+  "img/escena/asado/8.jpg": [
+   "367117-1797736099",
+   true
+  ],
+  "img/escena/consultado/7.jpg": [
+   "367989-1797736099",
+   true
+  ],
+  "img/escena/consultado/8.jpg": [
+   "299642-1797736099",
+   true
+  ],
+  "img/escena/invitacion/1.jpg": [
+   "341831-1797736099",
+   true
+  ],
+  "img/escena/comentar/2.jpg": [
+   "295093-1797736099",
+   true
+  ],
+  "img/escena/asesor/2.jpg": [
+   "258509-1797736099",
+   true
+  ],
+  "img/escena/asesor/4.jpg": [
+   "293884-1797736099",
+   true
+  ],
+  "img/escena/asesor/5.jpg": [
+   "266996-1797736099",
+   true
+  ],
+  "img/escena/asesor/6.jpg": [
+   "290501-1797736099",
+   true
+  ],
+  "img/escena/asesor/8.jpg": [
+   "243752-1797736099",
+   true
+  ],
+  "img/escena/formacion/7.jpg": [
+   "293277-1797736099",
+   true
+  ],
+  "img/escena/formacion/8.jpg": [
+   "311784-1797736099",
+   true
+  ],
+  "img/escena/ciudad/7.jpg": [
+   "396792-1797736099",
+   true
+  ],
+  "img/escena/ciudad/8.jpg": [
+   "377002-1797736099",
+   true
+  ],
+  "img/escena/celular/3.jpg": [
+   "300596-1797736099",
+   true
+  ],
+  "img/escena/celular/7.jpg": [
+   "379397-1797736099",
+   true
+  ],
+  "img/escena/celular/8.jpg": [
+   "432594-1797736099",
+   true
+  ],
+  "img/escena/mismo-dia/1.jpg": [
+   "265231-1797736099",
+   true
+  ],
+  "img/escena/certificado/1.jpg": [
+   "240489-1797736099",
+   true
+  ],
+  "img/escena/link/1.jpg": [
+   "257695-1797736099",
+   true
+  ],
+  "img/escena/comisiones/1.jpg": [
+   "286931-1797736099",
+   true
+  ],
+  "img/escena/oficina-movil/1.jpg": [
+   "311280-1797736099",
+   true
+  ],
+  "img/escena/obra-social/7.jpg": [
+   "265954-1797736099",
+   true
+  ],
+  "img/escena/obra-social/8.jpg": [
+   "310352-1797736099",
+   true
+  ],
+  "img/escena/caro/7.jpg": [
+   "320241-1797736099",
+   true
+  ],
+  "img/escena/caro/8.jpg": [
+   "243302-1797736099",
+   true
+  ],
+  "img/escena/cambiala/7.jpg": [
+   "248636-1797736099",
+   true
+  ],
+  "img/escena/cambiala/8.jpg": [
+   "280699-1797736099",
+   true
+  ],
+  "img/escena/secreto/3.jpg": [
+   "348153-1797736099",
+   true
+  ],
+  "img/escena/secreto/6.jpg": [
+   "286451-1797736099",
+   true
+  ],
+  "img/escena/secreto/7.jpg": [
+   "345697-1797736099",
+   true
+  ],
+  "img/escena/secreto/8.jpg": [
+   "276121-1797736099",
+   true
+  ],
+  "img/escena/cobertura/1.jpg": [
+   "289171-1797736099",
+   true
+  ],
+  "img/escena/sueldo/6.jpg": [
+   "272844-1797736099",
+   true
+  ],
+  "img/escena/sueldo/7.jpg": [
+   "245043-1797736099",
+   true
+  ],
+  "img/escena/sueldo/8.jpg": [
+   "295602-1797736099",
+   true
+  ],
+  "img/escena/plataforma/7.jpg": [
+   "210614-1797736099",
+   true
+  ],
+  "img/escena/plataforma/8.jpg": [
+   "253756-1797736099",
+   true
+  ],
+  "img/escena/experiencia/1.jpg": [
+   "328605-1797736099",
+   true
+  ],
+  "img/escena/experiencia/3.jpg": [
+   "318335-1797736099",
+   true
+  ],
+  "img/escena/experiencia/4.jpg": [
+   "320072-1797736099",
+   true
+  ],
+  "img/escena/experiencia/7.jpg": [
+   "283505-1797736099",
+   true
+  ],
+  "img/escena/experiencia/8.jpg": [
+   "266059-1797736099",
+   true
+  ],
+  "img/escena/cuanto/1.jpg": [
+   "314598-1797736099",
+   true
+  ],
+  "img/escena/cuanto/3.jpg": [
+   "342095-1797736099",
+   true
+  ],
+  "img/escena/cuanto/4.jpg": [
+   "316919-1797736099",
+   true
+  ],
+  "img/escena/cuanto/5.jpg": [
+   "314419-1797736099",
+   true
+  ],
+  "img/escena/cuanto/6.jpg": [
+   "314898-1797736099",
+   true
+  ],
+  "img/escena/cuanto/7.jpg": [
+   "301363-1797736099",
+   true
+  ],
+  "img/escena/cuanto/8.jpg": [
+   "321382-1797736099",
    true
   ]
  }
