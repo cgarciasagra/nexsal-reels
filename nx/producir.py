@@ -284,8 +284,12 @@ def revisar_video(video, dur, puntos=(0.05, 0.3, 0.55, 0.8, 0.97)):
     from PIL import Image, ImageStat
     import io as _io
     malos = []
+    try:                       # 20/12: se mide sobre el largo REAL del archivo (en reels de 4 s el último cuadro puede no existir)
+        dur = min(dur, duracion(video))
+    except Exception:
+        pass
     for p in puntos:
-        t = max(0.0, min(dur - 0.1, dur * p))
+        t = max(0.0, min(dur - 0.35, dur * p))
         r = subprocess.run(["ffmpeg", "-v", "error", "-ss", "%.2f" % t, "-i", video, "-frames:v", "1", "-vf", "scale=108:192",
                             "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True)
         try:
