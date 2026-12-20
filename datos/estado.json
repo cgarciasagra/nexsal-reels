@@ -4676,6 +4676,75 @@
    "previa": "20261220-160539-k-e04-c344ec10e816.mp4",
    "issue": 35,
    "asset": "20261220-160539-k-e04.mp4"
+  },
+  "20261220-160840-k-v03": {
+   "id": "20261220-160840-k-v03",
+   "estado": "aprobado",
+   "creado": "2026-12-20T16:10:18-03:00",
+   "programado": "2026-12-21T19:30:00-03:00",
+   "hora": "19:30",
+   "publico": "vendedor",
+   "estructura": "F:k-v03",
+   "frases": [
+    "k-v03"
+   ],
+   "variantes": [
+    0
+   ],
+   "combinacion": "F:k-v03",
+   "duracion": 4.72,
+   "voz": "hombre",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#empleo #trabajo #busquedalaboral #ingresoextra #jujuy",
+   "caption_fb": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261220160840\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#empleo #trabajo #busquedalaboral #ingresoextra #jujuy",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261220160840",
+   "ciudad": "Jujuy",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-A-v03"
+    ],
+    [
+     "gancho",
+     "k-v03"
+    ],
+    [
+     "cuerpo",
+     "-"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "19:30"
+    ],
+    [
+     "voz",
+     "vendedor:hombre"
+    ],
+    [
+     "foto",
+     "img/escena/experiencia/5.jpg"
+    ]
+   ],
+   "previa": "20261220-160840-k-v03-aae70d9d2198.mp4",
+   "issue": 36,
+   "asset": "20261220-160840-k-v03.mp4"
   }
  },
  "brazos": {
@@ -4688,7 +4757,7 @@
    "19:30": {
     "ok": 3.5989000000000004,
     "mal": 3.8011,
-    "usos": 10
+    "usos": 11
    },
    "21:30": {
     "ok": 3.2233,
@@ -4778,6 +4847,11 @@
     "usos": 0
    },
    "k-e04": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "k-v03": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -4989,7 +5063,7 @@
    "corto": {
     "ok": 2.9852999999999996,
     "mal": 3.8147,
-    "usos": 11
+    "usos": 12
    },
    "largo": {
     "ok": 1.4862000000000002,
@@ -5160,7 +5234,7 @@
    "vendedor:hombre": {
     "ok": 1.9849,
     "mal": 2.0151,
-    "usos": 5
+    "usos": 6
    },
    "embajador:hombre": {
     "ok": 1.8486,
@@ -5526,7 +5600,7 @@
    "foto": {
     "ok": 0.1131,
     "mal": 1.0869,
-    "usos": 8
+    "usos": 9
    }
   },
   "cuerpo": {
@@ -5568,7 +5642,7 @@
    "-": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "cierre": {
@@ -5625,7 +5699,7 @@
    "web-en-pantalla": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "foto": {
@@ -5723,6 +5797,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "img/escena/experiencia/5.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "guion": {
@@ -5800,6 +5879,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 0
+   },
+   "K-A-v03": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   }
  },
