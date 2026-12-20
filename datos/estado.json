@@ -4605,6 +4605,77 @@
    "previa": "20261220-000901-as-01-e60f5c3b79e4.mp4",
    "issue": 34,
    "asset": "20261220-000901-as-01.mp4"
+  },
+  "20261220-160539-k-e04": {
+   "id": "20261220-160539-k-e04",
+   "estado": "aprobado",
+   "creado": "2026-12-20T16:07:06-03:00",
+   "programado": "2026-12-21T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "embajador",
+   "estructura": "F:k-e04",
+   "frases": [
+    "k-e04"
+   ],
+   "variantes": [
+    0
+   ],
+   "combinacion": "F:k-e04",
+   "duracion": 4.2,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "Recomendá y ganá, sin vender nada 🙌\n\nTus compañeros pueden pasarse a una prepaga con los aportes de su recibo. Vos compartís tu enlace y cobrás un pago único por cada alta aprobada, según su sueldo.\n\n👉 Creá tu panel de Embajador: nexsal.com.ar/embajadores\n🔗 El link está en nuestro perfil 👆\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#ingresoextra #recomendaciones #trabajo #ganardinero #misiones",
+   "caption_fb": "Recomendá y ganá, sin vender nada 🙌\n\nTus compañeros pueden pasarse a una prepaga con los aportes de su recibo. Vos compartís tu enlace y cobrás un pago único por cada alta aprobada, según su sueldo.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261220160539\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#ingresoextra #recomendaciones #trabajo #ganardinero #misiones",
+   "link": "https://nexsal.com.ar/embajadores?src=w-r261220160539",
+   "ciudad": "Misiones",
+   "trial": false,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-A-e04"
+    ],
+    [
+     "gancho",
+     "k-e04"
+    ],
+    [
+     "cuerpo",
+     "-"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "embajador:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/cobras/2.jpg"
+    ]
+   ],
+   "duracion_ig": 3.82,
+   "asset_ig": "20261220-160539-k-e04-ig.mp4",
+   "previa": "20261220-160539-k-e04-c344ec10e816.mp4",
+   "issue": 35,
+   "asset": "20261220-160539-k-e04.mp4"
   }
  },
  "brazos": {
@@ -4622,7 +4693,7 @@
    "21:30": {
     "ok": 3.2233,
     "mal": 4.1767,
-    "usos": 10
+    "usos": 11
    }
   },
   "gancho": {
@@ -4690,6 +4761,26 @@
     "ok": 1.9252,
     "mal": 1.0748,
     "usos": 2
+   },
+   "k-e01": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-e02": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-e03": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-e04": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "estructura": {
@@ -4898,7 +4989,7 @@
    "corto": {
     "ok": 2.9852999999999996,
     "mal": 3.8147,
-    "usos": 10
+    "usos": 11
    },
    "largo": {
     "ok": 1.4862000000000002,
@@ -5075,6 +5166,11 @@
     "ok": 1.8486,
     "mal": 2.1514,
     "usos": 7
+   },
+   "embajador:mujer": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "variante:as-04": {
@@ -5430,7 +5526,7 @@
    "foto": {
     "ok": 0.1131,
     "mal": 1.0869,
-    "usos": 7
+    "usos": 8
    }
   },
   "cuerpo": {
@@ -5468,6 +5564,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "-": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "cierre": {
@@ -5492,6 +5593,36 @@
     "usos": 3
    },
    "as-09": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "k-e01": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-er1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-e02": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-e03": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-e04": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "web-en-pantalla": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -5541,7 +5672,7 @@
    "img/escena/cobras/2.jpg": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "img/escena/invitacion/2.jpg": {
     "ok": 0.0,
@@ -5626,6 +5757,46 @@
     "usos": 0
    },
    "V-celular-bloque4": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-A-e01": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-e01-er1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-A-e02": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-e02-er1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-A-e03": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-B-e03-er1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-A-e04": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "K-B-e04-er1": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 0
