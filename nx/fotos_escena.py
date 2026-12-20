@@ -248,6 +248,25 @@ GRUPOS = {
         "an Argentine man rubbing his chin thoughtfully",
         "an Argentine woman looking at her phone with a curious expression",
     ],
+    # 20/12: grupos de los reels cortos
+    "busca-trabajo": [
+        "a worried Argentine man in his thirties scrolling job listings on his phone at a kitchen table",
+        "an Argentine woman in her forties looking at classified job ads on her laptop with a tired expression",
+        "a young Argentine man holding a folder with his resume, waiting on a city sidewalk",
+        "an Argentine woman in her thirties thinking with her chin on her hand next to a laptop at home",
+    ],
+    "mayor": [
+        "a confident Argentine man about 58 years old with gray hair smiling while using his smartphone at home",
+        "a cheerful Argentine woman about 55 years old with short gray hair talking on her phone at a café",
+        "an Argentine man in his sixties with reading glasses smiling at a laptop on a wooden table",
+        "an energetic Argentine woman in her late fifties smiling at the camera in a bright living room",
+    ],
+    "turno": [
+        "a frustrated Argentine woman on the phone in a crowded clinic waiting room",
+        "an annoyed Argentine man looking at a long queue at a hospital reception desk",
+        "a tired Argentine woman checking her phone in a waiting room full of people",
+        "an Argentine man in his forties sighing while holding a paper appointment slip",
+    ],
 }
 
 # 18/12 (dueño): "para que no se repitan, generalas mientras haya cupo". Cada foto nueva de una escena toma una de sus
@@ -286,7 +305,11 @@ FRASE_GRUPO = {
     "em-09": "companero", "em-10": "cobras", "em-11": "cobras", "cl-13": "en-blanco", "as-11": "comisiones",
     "s4-plataforma": "plataforma", "s4-experiencia": "experiencia", "s4-capacita": "formacion", "s4-tugente": "tu-gente",
     "s4-cuantoganas": "cuanto", "s4-pagounico": "comisiones", "s4-ejemplo": "comisiones", "s4-creatucuenta": "mismo-dia",
+    # 20/12: reels cortos
+    "k-v01": "busca-trabajo", "k-v02": "sueldo", "k-v03": "experiencia", "k-v04": "mayor", "k-v05": "sueldo", "k-v06": "busca-trabajo", "k-v07": "oficina-movil", "k-v08": "mayor", "k-v09": "horario", "k-v10": "libertad", "k-vr1": "celular", "k-vr2": "formacion", "k-vr3": "certificado", "k-vr4": "mayor", "k-vr5": "horario", "k-vc": "link", "k-e01": "cobras", "k-e02": "companero", "k-e03": "consultado", "k-er1": "cobras", "k-ec": "link", "k-c01": "caro", "k-c02": "obra-social", "k-c03": "turno", "k-c04": "en-blanco", "k-cr1": "en-blanco", "k-cr2": "desde-casa", "k-cc": "link",
 }
+# mientras un grupo nuevo no tenga fotos generadas, se usa uno parecido que ya tiene
+RESPALDO = {"busca-trabajo": "experiencia", "mayor": "experiencia", "turno": "obra-social"}
 
 
 def conf(c=None):
@@ -322,7 +345,10 @@ def disponibles(grupo):
 
 
 def grupo_de(frase):
-    return FRASE_GRUPO.get(frase)
+    g = FRASE_GRUPO.get(frase)
+    if g in RESPALDO and not disponibles(g):
+        return RESPALDO[g]
+    return g
 
 
 def faltantes(E=None):

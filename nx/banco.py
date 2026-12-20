@@ -244,3 +244,36 @@ ESTRUCTURAS = {
  "C11": ["cl-03", "cl-05", "cl-09"],
  "C12": ["cl-02", "cl-07", "cl-09"],
 }
+
+# 20/12 (dueño): reels CORTOS (5 a 8 s) · pregunta con un dolor + "En NexSal…" diciendo QUÉ es + la web dicha en voz.
+# Se graban en el BLOQUE 5 (bloque-cortos.mp3). "voz": lo que lee ElevenLabs cuando difiere de lo que se ve en pantalla.
+BANCO.update({
+    'k-v01': dict(texto='¿Estás buscando *trabajo*?', rol='gancho', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-v02': dict(texto='¿Querés tener un *ingreso extra*?', rol='gancho', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-v03': dict(texto='¿En todos lados | te piden *experiencia*?', rol='gancho', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-v04': dict(texto='¿No te toman | *por tu edad*?', rol='gancho', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-v05': dict(texto='¿El sueldo | *no te alcanza*?', rol='gancho', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-v06': dict(texto='¿Te quedaste | *sin trabajo*?', rol='gancho', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-v07': dict(texto='¿Querés trabajar | *desde tu casa*?', rol='gancho', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-v08': dict(texto='¿Tenés más de cincuenta | y *nadie te llama*?', rol='gancho', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-v09': dict(texto='¿Necesitás *manejar tus horarios*?', rol='gancho', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-v10': dict(texto='¿Te cansaste | de *cumplir horario*?', rol='gancho', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-vr1': dict(texto='En NexSal vendés prepagas | desde tu celular | y *cobrás por cada afiliación.*', rol='cuerpo', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-vr2': dict(texto='En NexSal te formamos *gratis* | y cobrás por cada afiliación.', rol='cuerpo', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-vr3': dict(texto='En NexSal | te aceptamos *sin experiencia:* | te formamos gratis.', rol='cuerpo', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-vr4': dict(texto='En NexSal | *la edad no importa:* | vendés prepagas desde tu celular.', rol='cuerpo', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-vr5': dict(texto='En NexSal vendés prepagas | *con tus horarios* | y cobrás por cada afiliación.', rol='cuerpo', publico='vendedor', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-vc': dict(texto='Entrá a | *nexsal.com.ar/sumate*', rol='cierre', publico='vendedor', bloque="cortos", voz='Entrá a nexsal punto com punto ar, barra sumate.', variantes=[dict(tipo="frase")]),
+    'k-e01': dict(texto='¿Querés ganar plata | *sin dejar tu trabajo*?', rol='gancho', publico='embajador', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-e02': dict(texto='¿Tus compañeros | se quejan de *su obra social*?', rol='gancho', publico='embajador', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-e03': dict(texto='¿Todos te piden *consejo*?', rol='gancho', publico='embajador', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-er1': dict(texto='En NexSal recomendás una prepaga | y *cobrás por cada compañero* que se afilia.', rol='cuerpo', publico='embajador', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-ec': dict(texto='Entrá a | *nexsal.com.ar/embajadores*', rol='cierre', publico='embajador', bloque="cortos", voz='Entrá a nexsal punto com punto ar, barra embajadores.', variantes=[dict(tipo="frase")]),
+    'k-c01': dict(texto='¿Te aumentó *otra vez* | la prepaga?', rol='gancho', publico='cliente', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-c02': dict(texto='¿Pagás obra social | y *no la usás*?', rol='gancho', publico='cliente', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-c03': dict(texto='¿Turno para | *dentro de tres meses*?', rol='gancho', publico='cliente', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-c04': dict(texto='¿Trabajás en blanco | y *no tenés prepaga*?', rol='gancho', publico='cliente', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-cr1': dict(texto='En NexSal, | *tus aportes* | pueden pagar tu prepaga.', rol='cuerpo', publico='cliente', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-cr2': dict(texto='En NexSal cotizás gratis | y *elegís la mejor.*', rol='cuerpo', publico='cliente', bloque="cortos", variantes=[dict(tipo="frase")]),
+    'k-cc': dict(texto='Cotizá gratis en | *nexsal.com.ar*', rol='cierre', publico='cliente', bloque="cortos", voz='Cotizá gratis en nexsal punto com punto ar.', variantes=[dict(tipo="frase")]),
+})

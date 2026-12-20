@@ -22,6 +22,7 @@ def _de(prefijos, bloque=None):
 
 BLOQUES = {
     "nuevas": [k for k in BANCO if BANCO[k].get("bloque") == "nuevas"],   # BLOQUE 4 (19/12): bloque-nuevas.mp3
+    "cortos": [k for k in BANCO if BANCO[k].get("bloque") == "cortos"],   # BLOQUE 5 (20/12): bloque-cortos.mp3
     "clientes": _de("cl-"),
     "embajadores": _de("em-"),
     "asesores": _de("as-") + _de("pi-"),
@@ -67,7 +68,7 @@ def alinear(archivo, nombres):
     sil = [(a, b) for a, b in _silencios(archivo) if a > 0.3 and b < total - 0.05]
     lim = [0.0] + [(a + b) / 2 for a, b in sil] + [total]
     gap = [0.0] + [b - a for a, b in sil] + [0.0]
-    chars = [len(re.sub(r"[*|]", "", BANCO[n]["texto"])) + 6 for n in nombres]
+    chars = [len(re.sub(r"[*|]", "", BANCO[n].get("voz") or BANCO[n]["texto"])) + 6 for n in nombres]
     habla = total - sum(b - a for a, b in sil)
     esp = [c * habla / sum(chars) for c in chars]
     N, M = len(nombres), len(lim)

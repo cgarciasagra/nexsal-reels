@@ -71,6 +71,29 @@ GUIONES = {
     "V-celular-ejemplo": ["as-04", "s4-cuantoganas", "s4-ejemplo", "as-09"],
     "V-asesor-gente": ["as-01", "as-07", "pi-02", "as-09"],
     "V-celular-bloque4": ["as-04", "as-11", "as-05", "as-09"],   # BLOQUE 4: vendés la mejor prepaga y cobrás por cada afiliación
+    # 20/12 (dueño): REELS CORTOS · pregunta-dolor + "En NexSal…" + web. Cuando sus voces están grabadas, salen SOLO estos.
+    'K-busca-celular': ['k-v01', 'k-vr1', 'k-vc'],
+    'K-busca-gratis': ['k-v01', 'k-vr2', 'k-vc'],
+    'K-extra-celular': ['k-v02', 'k-vr1', 'k-vc'],
+    'K-extra-horarios': ['k-v02', 'k-vr5', 'k-vc'],
+    'K-experiencia': ['k-v03', 'k-vr3', 'k-vc'],
+    'K-edad': ['k-v04', 'k-vr4', 'k-vc'],
+    'K-sueldo-celular': ['k-v05', 'k-vr1', 'k-vc'],
+    'K-sueldo-gratis': ['k-v05', 'k-vr2', 'k-vc'],
+    'K-sintrabajo-gratis': ['k-v06', 'k-vr2', 'k-vc'],
+    'K-sintrabajo-experiencia': ['k-v06', 'k-vr3', 'k-vc'],
+    'K-casa-celular': ['k-v07', 'k-vr1', 'k-vc'],
+    'K-cincuenta': ['k-v08', 'k-vr4', 'k-vc'],
+    'K-horarios': ['k-v09', 'k-vr5', 'k-vc'],
+    'K-cansado-horario': ['k-v10', 'k-vr5', 'k-vc'],
+    'K-E-sindejar': ['k-e01', 'k-er1', 'k-ec'],
+    'K-E-quejan': ['k-e02', 'k-er1', 'k-ec'],
+    'K-E-consejo': ['k-e03', 'k-er1', 'k-ec'],
+    'K-C-aumento-cotiza': ['k-c01', 'k-cr2', 'k-cc'],
+    'K-C-aumento-aportes': ['k-c01', 'k-cr1', 'k-cc'],
+    'K-C-nolausas': ['k-c02', 'k-cr1', 'k-cc'],
+    'K-C-turno': ['k-c03', 'k-cr2', 'k-cc'],
+    'K-C-blanco': ['k-c04', 'k-cr1', 'k-cc'],
 }
 DURACION_TOPE = 17.5   # un guion que se entiende vale más que uno corto: el tope duro es este
 
@@ -94,7 +117,8 @@ def combinaciones(publico, voz, c, dur_de):
         d = V["inicio"] + sum(dur_de(f) for f in fr) + (len(fr) - 1) * V["pausa_entre_frases"] + V["final"]
         if d <= DURACION_TOPE:
             out.append((tuple(fr), round(d, 2), gid))
-    return out
+    cortos = [x for x in out if x[2].startswith("K-")]
+    return cortos or out      # 20/12: si ya están grabados los cortos de este público, solo salen esos
 
 
 def id_guion(frases):

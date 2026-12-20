@@ -39,7 +39,7 @@ CUERPOS = {
 }
 
 LLAMADO = {
- "cliente": "📩 Mandanos PREPAGA por mensaje y te pasamos el enlace. O cotizá directo: {link}",
+ "cliente": "👉 Cotizá gratis con tus aportes: {link}",
  "vendedor": "👉 Creá tu cuenta de asesor: {link}",
  "embajador": "👉 Creá tu panel de Embajador: {link}",
 }
