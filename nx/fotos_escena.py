@@ -347,8 +347,8 @@ def disponibles(grupo):
 
 def grupo_de(frase):
     g = FRASE_GRUPO.get(frase)
-    if g in RESPALDO and not disponibles(g):
-        return RESPALDO[g]
+    if g and not disponibles(g):
+        return RESPALDO.get(g)       # sin fotos propias: uno parecido, o ninguno (y ese guion espera)
     return g
 
 
