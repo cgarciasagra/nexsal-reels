@@ -493,6 +493,9 @@ def generar(cantidad=None):
     if not activo():
         log("Fotos de escena: faltan los secretos CLOUDFLARE_ACCOUNT_ID y CLOUDFLARE_API_TOKEN. No se genera nada.")
         return []
+    if not E.get("generar", True):   # 21/12 (dueño): con el banco actual alcanza; el cupo de Cloudflare queda libre
+        log("Fotos de escena: generación pausada (config.json → escenas.generar=false). Se usan las fotos guardadas.")
+        return []
     cantidad = int(cantidad or E["max_por_tanda"])
     ind = indice()
     revisar_composicion(ind, E)

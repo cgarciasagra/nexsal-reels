@@ -208,6 +208,8 @@
   "_publicacion_pausada": "18/12: el dueño soltó la pausa: se publica con el formato nuevo (foto protagonista). Para volver a frenar: true.",
   "escenas": {
     "activo": true,
+    "generar": false,
+    "_generar": "21/12 (dueño): NO se generan más fotos. Con las que hay (163) alcanzan para muchas combinaciones y el cupo gratis de Cloudflare queda libre para Punto Límite y Clima Tuc. Las fotos guardadas se siguen usando igual. Para volver a generar: true.",
     "cada_seg": 3,
     "por_grupo": 8,
     "max_por_tanda": 40,
