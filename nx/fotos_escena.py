@@ -308,7 +308,7 @@ FRASE_GRUPO = {
     # 20/12: reels cortos
     "k-v01": "busca-trabajo", "k-v02": "sueldo", "k-v03": "experiencia", "k-v04": "mayor", "k-v05": "sueldo", "k-v06": "busca-trabajo", "k-v07": "oficina-movil", "k-v08": "mayor", "k-v09": "horario", "k-v10": "libertad", "k-v11": "celular", "k-v12": "horario", "k-v13": "tiempo-libre", "k-vr1": "formacion", "k-vr2": "celular", "k-vr3": "certificado", "k-vr4": "mayor", "k-vr5": "horario", "k-vr6": "comisiones", "k-e01": "cobras", "k-e02": "companero", "k-e03": "consultado", "k-e04": "cobras", "k-er1": "cobras", "k-c01": "caro", "k-c02": "obra-social", "k-c03": "turno", "k-c04": "en-blanco", "k-c05": "obra-social", "k-c06": "sueldo", "k-cr1": "en-blanco", "k-cr2": "desde-casa", "k-cr3": "en-blanco",
     # 21/12: respuestas completas
-    "k-rv1": "celular", "k-rv2": "formacion", "k-rv3": "certificado", "k-rv4": "mayor", "k-rv5": "horario", "k-rv6": "comisiones", "k-re1": "cobras", "k-re2": "cobras", "k-rc1": "en-blanco", "k-rc2": "desde-casa", "k-rc3": "en-blanco",
+    "k-rv1": "comisiones", "k-rv2": "formacion", "k-rv3": "certificado", "k-rv4": "mayor", "k-rv5": "horario", "k-rv6": "comisiones", "k-re1": "cobras", "k-re2": "cobras", "k-rc1": "en-blanco", "k-rc2": "desde-casa", "k-rc3": "en-blanco",
 }
 # mientras un grupo nuevo no tenga fotos generadas, se usa uno parecido que ya tiene
 RESPALDO = {"busca-trabajo": "experiencia", "turno": "obra-social"}

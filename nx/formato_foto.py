@@ -73,13 +73,8 @@ GUIONES = {
     "V-celular-bloque4": ["as-04", "as-11", "as-05", "as-09"],   # BLOQUE 4: vendés la mejor prepaga y cobrás por cada afiliación
     # 20/12 (dueño): REELS CORTOS. K-B: pregunta + "En NexSal…". La web va en pantalla, no en voz.
     # Cuando sus voces están grabadas salen SOLO estos, y el sistema aprende cuál de las dos versiones trae más visitas.
-    'K-B-v01-vr2': ['k-v01', 'k-vr2'],
-    'K-B-v02-vr2': ['k-v02', 'k-vr2'],
     'K-B-v02-vr6': ['k-v02', 'k-vr6'],
-    'K-B-v05-vr2': ['k-v05', 'k-vr2'],
     'K-B-v05-vr6': ['k-v05', 'k-vr6'],
-    'K-B-v07-vr2': ['k-v07', 'k-vr2'],
-    'K-B-v11-vr2': ['k-v11', 'k-vr2'],
     'K-B-v13-vr6': ['k-v13', 'k-vr6'],
     'K-B-e01-er1': ['k-e01', 'k-er1'],
     'K-B-e02-er1': ['k-e02', 'k-er1'],
@@ -104,7 +99,6 @@ GUIONES = {
     'K-C-v08-rv4': ['k-v08', 'k-rv4'],
     'K-C-v09-rv5': ['k-v09', 'k-rv5'],
     'K-C-v10-rv5': ['k-v10', 'k-rv5'],
-    'K-C-v11-rv1': ['k-v11', 'k-rv1'],
     'K-C-v12-rv5': ['k-v12', 'k-rv5'],
     'K-C-v13-rv6': ['k-v13', 'k-rv6'],
     'K-C-e01-re2': ['k-e01', 'k-re2'],

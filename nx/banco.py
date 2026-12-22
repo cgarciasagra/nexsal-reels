@@ -285,12 +285,12 @@ BANCO.update({
 
 # 21/12 (dueño): la versión de solo pregunta no se entendía. Respuestas COMPLETAS: qué es + cómo + qué ganás (BLOQUE 6).
 BANCO.update({
-    'k-rv1': dict(texto='Sumate a NexSal: | vendés prepagas desde tu celular | y *cobrás por cada afiliación.*', rol="cuerpo", publico='vendedor', bloque="respuestas", variantes=[dict(tipo="frase")]),
+    'k-rv1': dict(texto='Sumate a NexSal: | vendés prepagas | y *cobrás por cada afiliación.*', rol="cuerpo", publico='vendedor', bloque="respuestas", variantes=[dict(tipo="frase")]),
     'k-rv2': dict(texto='En NexSal te capacitamos *gratis* | para vender prepagas, | y cobrás por cada afiliación.', rol="cuerpo", publico='vendedor', bloque="respuestas", variantes=[dict(tipo="frase")]),
     'k-rv3': dict(texto='En NexSal *no pedimos experiencia:* | te enseñamos a vender prepagas | y cobrás por cada venta.', rol="cuerpo", publico='vendedor', bloque="respuestas", variantes=[dict(tipo="frase")]),
-    'k-rv4': dict(texto='En NexSal *la edad no importa:* | vendés prepagas desde tu celular | y cobrás comisión.', rol="cuerpo", publico='vendedor', bloque="respuestas", variantes=[dict(tipo="frase")]),
-    'k-rv5': dict(texto='En NexSal vendés prepagas | *en tus horarios,* desde tu casa, | y cobrás por cada afiliación.', rol="cuerpo", publico='vendedor', bloque="respuestas", variantes=[dict(tipo="frase")]),
-    'k-rv6': dict(texto='Con NexSal sumás un ingreso | vendiendo prepagas desde el celular, | *sin dejar lo que hacés.*', rol="cuerpo", publico='vendedor', bloque="respuestas", variantes=[dict(tipo="frase")]),
+    'k-rv4': dict(texto='En NexSal *la edad no importa:* | vendés prepagas | y cobrás por cada afiliación.', rol="cuerpo", publico='vendedor', bloque="respuestas", variantes=[dict(tipo="frase")]),
+    'k-rv5': dict(texto='En NexSal vendés prepagas | *en tus horarios* | y cobrás por cada afiliación.', rol="cuerpo", publico='vendedor', bloque="respuestas", variantes=[dict(tipo="frase")]),
+    'k-rv6': dict(texto='Con NexSal sumás un ingreso | vendiendo prepagas, | *sin dejar lo que hacés.*', rol="cuerpo", publico='vendedor', bloque="respuestas", variantes=[dict(tipo="frase")]),
     'k-re1': dict(texto='Con NexSal les recomendás una prepaga | que pagan con sus aportes, | y *cobrás por cada uno que se pasa.*', rol="cuerpo", publico='embajador', bloque="respuestas", variantes=[dict(tipo="frase")]),
     'k-re2': dict(texto='Sumate como embajador de NexSal: | recomendás prepagas | y *cobrás por cada persona que se afilia.*', rol="cuerpo", publico='embajador', bloque="respuestas", variantes=[dict(tipo="frase")]),
     'k-rc1': dict(texto='En NexSal te ayudamos | a pasar tus aportes a una prepaga. | Cotizás *gratis y sin compromiso.*', rol="cuerpo", publico='cliente', bloque="respuestas", variantes=[dict(tipo="frase")]),
