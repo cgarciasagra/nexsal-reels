@@ -71,58 +71,51 @@ GUIONES = {
     "V-celular-ejemplo": ["as-04", "s4-cuantoganas", "s4-ejemplo", "as-09"],
     "V-asesor-gente": ["as-01", "as-07", "pi-02", "as-09"],
     "V-celular-bloque4": ["as-04", "as-11", "as-05", "as-09"],   # BLOQUE 4: vendés la mejor prepaga y cobrás por cada afiliación
-    # 20/12 (dueño): REELS CORTOS. K-A: solo la pregunta · K-B: pregunta + "En NexSal…". La web va en pantalla, no en voz.
+    # 20/12 (dueño): REELS CORTOS. K-B: pregunta + "En NexSal…". La web va en pantalla, no en voz.
     # Cuando sus voces están grabadas salen SOLO estos, y el sistema aprende cuál de las dos versiones trae más visitas.
-    'K-A-v01': ['k-v01'],
-    'K-B-v01-vr1': ['k-v01', 'k-vr1'],
     'K-B-v01-vr2': ['k-v01', 'k-vr2'],
-    'K-A-v02': ['k-v02'],
     'K-B-v02-vr2': ['k-v02', 'k-vr2'],
     'K-B-v02-vr6': ['k-v02', 'k-vr6'],
-    'K-A-v03': ['k-v03'],
-    'K-B-v03-vr3': ['k-v03', 'k-vr3'],
-    'K-A-v04': ['k-v04'],
-    'K-B-v04-vr4': ['k-v04', 'k-vr4'],
-    'K-A-v05': ['k-v05'],
     'K-B-v05-vr2': ['k-v05', 'k-vr2'],
     'K-B-v05-vr6': ['k-v05', 'k-vr6'],
-    'K-A-v06': ['k-v06'],
-    'K-B-v06-vr1': ['k-v06', 'k-vr1'],
-    'K-A-v07': ['k-v07'],
     'K-B-v07-vr2': ['k-v07', 'k-vr2'],
-    'K-A-v08': ['k-v08'],
-    'K-B-v08-vr4': ['k-v08', 'k-vr4'],
-    'K-A-v09': ['k-v09'],
-    'K-B-v09-vr5': ['k-v09', 'k-vr5'],
-    'K-A-v10': ['k-v10'],
-    'K-B-v10-vr5': ['k-v10', 'k-vr5'],
-    'K-A-v11': ['k-v11'],
     'K-B-v11-vr2': ['k-v11', 'k-vr2'],
-    'K-A-v12': ['k-v12'],
-    'K-B-v12-vr5': ['k-v12', 'k-vr5'],
-    'K-A-v13': ['k-v13'],
     'K-B-v13-vr6': ['k-v13', 'k-vr6'],
-    'K-A-e01': ['k-e01'],
     'K-B-e01-er1': ['k-e01', 'k-er1'],
-    'K-A-e02': ['k-e02'],
     'K-B-e02-er1': ['k-e02', 'k-er1'],
-    'K-A-e03': ['k-e03'],
-    'K-B-e03-er1': ['k-e03', 'k-er1'],
-    'K-A-e04': ['k-e04'],
     'K-B-e04-er1': ['k-e04', 'k-er1'],
-    'K-A-c01': ['k-c01'],
     'K-B-c01-cr1': ['k-c01', 'k-cr1'],
-    'K-B-c01-cr2': ['k-c01', 'k-cr2'],
-    'K-A-c02': ['k-c02'],
     'K-B-c02-cr3': ['k-c02', 'k-cr3'],
-    'K-A-c03': ['k-c03'],
-    'K-B-c03-cr2': ['k-c03', 'k-cr2'],
-    'K-A-c04': ['k-c04'],
     'K-B-c04-cr1': ['k-c04', 'k-cr1'],
-    'K-A-c05': ['k-c05'],
-    'K-B-c05-cr2': ['k-c05', 'k-cr2'],
-    'K-A-c06': ['k-c06'],
     'K-B-c06-cr1': ['k-c06', 'k-cr1'],
+    # 21/12 (dueño): la versión de solo pregunta se sacó (no se entendía). K-C: pregunta + respuesta COMPLETA (qué es, cómo, qué ganás).
+    # Cuando las respuestas completas están grabadas (BLOQUE 6), salen SOLO las K-C.
+    'K-C-v01-rv1': ['k-v01', 'k-rv1'],
+    'K-C-v01-rv2': ['k-v01', 'k-rv2'],
+    'K-C-v02-rv6': ['k-v02', 'k-rv6'],
+    'K-C-v02-rv1': ['k-v02', 'k-rv1'],
+    'K-C-v03-rv3': ['k-v03', 'k-rv3'],
+    'K-C-v04-rv4': ['k-v04', 'k-rv4'],
+    'K-C-v05-rv6': ['k-v05', 'k-rv6'],
+    'K-C-v05-rv1': ['k-v05', 'k-rv1'],
+    'K-C-v06-rv2': ['k-v06', 'k-rv2'],
+    'K-C-v06-rv3': ['k-v06', 'k-rv3'],
+    'K-C-v07-rv5': ['k-v07', 'k-rv5'],
+    'K-C-v08-rv4': ['k-v08', 'k-rv4'],
+    'K-C-v09-rv5': ['k-v09', 'k-rv5'],
+    'K-C-v10-rv5': ['k-v10', 'k-rv5'],
+    'K-C-v11-rv1': ['k-v11', 'k-rv1'],
+    'K-C-v12-rv5': ['k-v12', 'k-rv5'],
+    'K-C-v13-rv6': ['k-v13', 'k-rv6'],
+    'K-C-e01-re2': ['k-e01', 'k-re2'],
+    'K-C-e02-re1': ['k-e02', 'k-re1'],
+    'K-C-e04-re2': ['k-e04', 'k-re2'],
+    'K-C-c01-rc2': ['k-c01', 'k-rc2'],
+    'K-C-c02-rc1': ['k-c02', 'k-rc1'],
+    'K-C-c03-rc1': ['k-c03', 'k-rc1'],
+    'K-C-c04-rc3': ['k-c04', 'k-rc3'],
+    'K-C-c05-rc1': ['k-c05', 'k-rc1'],
+    'K-C-c06-rc2': ['k-c06', 'k-rc2'],
 }
 DURACION_TOPE = 17.5
 FINAL_CORTO = 2.0      # segundos de tarjeta final (con la web) después de la voz, en los reels cortos
@@ -154,8 +147,9 @@ def combinaciones(publico, voz, c, dur_de):
         d = V["inicio"] + sum(dur_de(f) for f in fr) + (len(fr) - 1) * V["pausa_entre_frases"] + fin
         if d <= DURACION_TOPE:
             out.append((tuple(fr), round(d, 2), gid))
+    completos = [x for x in out if x[2].startswith("K-C-")]
     cortos = [x for x in out if x[2].startswith("K-")]
-    return cortos or out      # 20/12: si ya están grabados los cortos de este público, solo salen esos
+    return completos or cortos or out     # 21/12: primero las respuestas completas; si no están grabadas, las cortas claras      # 20/12: si ya están grabados los cortos de este público, solo salen esos
 
 
 def id_guion(frases):

@@ -174,6 +174,39 @@ k-cr1  «En NexSal, tus aportes pueden pagar tu prepaga.»
 k-cr2  «En NexSal cotizás gratis.»
 k-cr3  «En NexSal usás tus aportes en una prepaga.»
 
+
+======================================================================
+BLOQUE 6 · RESPUESTAS COMPLETAS (21/12)  →  bloque-respuestas.mp3   (y bloque-respuestas-hombre.mp3)
+(11 frases · copiá desde acá ↓)  MISMAS voces que el bloque 5. Modelo «Eleven Multilingual v2». No cambies texto ni orden.
+======================================================================
+
+Sumate a NexSal: vendés prepagas desde tu celular y cobrás por cada afiliación. <break time="1.5s" />
+En NexSal te capacitamos gratis para vender prepagas, y cobrás por cada afiliación. <break time="1.5s" />
+En NexSal no pedimos experiencia: te enseñamos a vender prepagas y cobrás por cada venta. <break time="1.5s" />
+En NexSal la edad no importa: vendés prepagas desde tu celular y cobrás comisión. <break time="1.5s" />
+En NexSal vendés prepagas en tus horarios, desde tu casa, y cobrás por cada afiliación. <break time="1.5s" />
+Con NexSal sumás un ingreso vendiendo prepagas desde el celular, sin dejar lo que hacés. <break time="1.5s" />
+Con NexSal les recomendás una prepaga que pagan con sus aportes, y cobrás por cada uno que se pasa. <break time="1.5s" />
+Sumate como embajador de NexSal: recomendás prepagas y cobrás por cada persona que se afilia. <break time="1.5s" />
+En NexSal te ayudamos a pasar tus aportes a una prepaga. Cotizás gratis y sin compromiso. <break time="1.5s" />
+Con tus aportes podés pagar una prepaga. En NexSal te cotizamos gratis. <break time="1.5s" />
+Si trabajás en blanco, tus aportes pueden pagar tu prepaga. En NexSal te lo cotizamos gratis.
+
+(hasta acá ↑)
+
+QUÉ FRASE ES CADA UNA (bloque 6)
+k-rv1  «Sumate a NexSal: vendés prepagas desde tu celular y cobrás por cada afiliación.»
+k-rv2  «En NexSal te capacitamos gratis para vender prepagas, y cobrás por cada afiliación.»
+k-rv3  «En NexSal no pedimos experiencia: te enseñamos a vender prepagas y cobrás por cada venta.»
+k-rv4  «En NexSal la edad no importa: vendés prepagas desde tu celular y cobrás comisión.»
+k-rv5  «En NexSal vendés prepagas en tus horarios, desde tu casa, y cobrás por cada afiliación.»
+k-rv6  «Con NexSal sumás un ingreso vendiendo prepagas desde el celular, sin dejar lo que hacés.»
+k-re1  «Con NexSal les recomendás una prepaga que pagan con sus aportes, y cobrás por cada uno que se pasa.»
+k-re2  «Sumate como embajador de NexSal: recomendás prepagas y cobrás por cada persona que se afilia.»
+k-rc1  «En NexSal te ayudamos a pasar tus aportes a una prepaga. Cotizás gratis y sin compromiso.»
+k-rc2  «Con tus aportes podés pagar una prepaga. En NexSal te cotizamos gratis.»
+k-rc3  «Si trabajás en blanco, tus aportes pueden pagar tu prepaga. En NexSal te lo cotizamos gratis.»
+
 ======================================================================
 QUÉ FRASE ES CADA UNA
 ======================================================================

@@ -23,6 +23,7 @@ def _de(prefijos, bloque=None):
 BLOQUES = {
     "nuevas": [k for k in BANCO if BANCO[k].get("bloque") == "nuevas"],   # BLOQUE 4 (19/12): bloque-nuevas.mp3
     "cortos": [k for k in BANCO if BANCO[k].get("bloque") == "cortos"],   # BLOQUE 5 (20/12): bloque-cortos.mp3
+    "respuestas": [k for k in BANCO if BANCO[k].get("bloque") == "respuestas"],   # BLOQUE 6 (21/12): bloque-respuestas.mp3
     "clientes": _de("cl-"),
     "embajadores": _de("em-"),
     "asesores": _de("as-") + _de("pi-"),
@@ -138,7 +139,7 @@ def main():
         nombre = os.path.basename(f).lower()
         bloque = next((b for b in BLOQUES if b in nombre), None)
         if not bloque:
-            errores.append("No sé a qué bloque corresponde %s (el nombre tiene que incluir clientes, embajadores, asesores o nuevas)." % nombre); continue
+            errores.append("No sé a qué bloque corresponde %s (el nombre tiene que incluir clientes, embajadores, asesores, nuevas, cortos o respuestas)." % nombre); continue
         # voz de hombre: el nombre del archivo incluye "hombre" o "masculin" → voces/hombre/
         carpeta = os.path.join(VOCES, "hombre") if ("hombre" in nombre or "masculin" in nombre) else VOCES
         log("Cortando", nombre, "(voz de hombre)" if carpeta != VOCES else "")
