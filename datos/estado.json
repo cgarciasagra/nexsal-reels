@@ -7031,6 +7031,57 @@
    "previa": "20261225-111507-k-v04-b029ee9b196f.mp4",
    "issue": 40,
    "asset": "20261225-111507-k-v04.mp4"
+  },
+  "20261226-193000-av-experiencia-laura": {
+   "id": "20261226-193000-av-experiencia-laura",
+   "estado": "aprobado",
+   "creado": "2026-12-25T12:39:08-03:00",
+   "programado": "2026-12-26T19:30:00-03:00",
+   "hora": "19:30",
+   "publico": "vendedor",
+   "estructura": "AV-experiencia-laura",
+   "frases": [],
+   "variantes": [],
+   "combinacion": "AV-experiencia-laura",
+   "duracion": 14.4,
+   "voz": "mujer",
+   "formato": "avatar",
+   "estilo": {
+    "formato": "avatar"
+   },
+   "caption": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#ingresoextra #trabajo #empleo #argentina",
+   "caption_fb": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261226193000\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#ingresoextra #trabajo #empleo #argentina",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261226193000",
+   "ciudad": null,
+   "trial": false,
+   "musica": null,
+   "brazos": [
+    [
+     "formato",
+     "avatar"
+    ],
+    [
+     "guion",
+     "AV-experiencia-laura"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "19:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ]
+   ],
+   "guion_avatar": "¿En todos lados te piden experiencia? Nosotros no. Te capacitamos gratis para vender prepagas, y cobrás por cada persona que afiliás. Manejás tus horarios y empezás cuando quieras. Entrá a nexsal.com.ar/sumate.",
+   "avatar": "experiencia-laura",
+   "previa": "20261226-193000-av-experiencia-laura-a062d460435f.mp4",
+   "issue": 41,
+   "asset": "20261226-193000-av-experiencia-laura.mp4"
   }
  },
  "brazos": {
@@ -7043,7 +7094,7 @@
    "19:30": {
     "ok": 4.857600000000001,
     "mal": 5.1424,
-    "usos": 13
+    "usos": 14
    },
    "21:30": {
     "ok": 4.466000000000001,
@@ -7434,7 +7485,7 @@
    "medio": {
     "ok": 8.7463,
     "mal": 9.253699999999997,
-    "usos": 19
+    "usos": 20
    },
    "corto": {
     "ok": 4.795,
@@ -7595,7 +7646,7 @@
    "vendedor:mujer": {
     "ok": 6.155200000000001,
     "mal": 5.8448,
-    "usos": 13
+    "usos": 14
    },
    "cliente:mujer": {
     "ok": 1.5766,
@@ -7977,6 +8028,11 @@
     "ok": 1.3616000000000001,
     "mal": 1.1384,
     "usos": 13
+   },
+   "avatar": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "cuerpo": {
@@ -8665,6 +8721,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 0
+   },
+   "AV-experiencia-laura": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   }
  },
@@ -8728,5 +8789,8 @@
   }
  ],
  "trial_no_disponible": "2026-12-18T22:30:18-03:00",
- "aprendizaje_v2": "2026-12-25T11:21:40-03:00"
+ "aprendizaje_v2": "2026-12-25T11:21:40-03:00",
+ "avatares_usados": [
+  "experiencia-laura"
+ ]
 }
