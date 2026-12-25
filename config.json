@@ -238,5 +238,7 @@
   ],
   "respuesta_link_fb": "¡Gracias! 🙌 Acá tenés el link: {link}",
   "aviso_ia": "🤖 Imágenes y voz creadas con IA.",
-  "aviso_ia_video": "Imágenes y voz creadas con IA"
+  "aviso_ia_video": "Imágenes y voz creadas con IA",
+  "avatares_por_dia": 3,
+  "_avatares": "25/12: los reels con avatar salen primero (cada video una sola vez); si no quedan, salen los de fotos. avatares_por_dia = cuántos de los reels del día pueden ser avatar."
 }

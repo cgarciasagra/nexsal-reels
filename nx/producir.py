@@ -581,12 +581,27 @@ def main():
         guardar_estado(est)
         log("Reel de prueba con frases elegidas:", ", ".join(frases))
         return hechos
-    # 25/12: como mucho UN reel con avatar por día (cada video una sola vez), en el primer horario libre de ese día
+    # 25/12: reels con avatar primero (cada video una sola vez): los terminados en avatares/listos/ (uno por día)
+    # y los de labios sincronizados en avatares/sincronizados/, hasta "avatares_por_dia". Si no hay, salen los de fotos.
     from . import avatar
-    if huecos and avatar.disponibles(est) and not avatar.hay_avatar_el_dia(est, huecos[0][1].date().isoformat()):
-        hora, dt = huecos.pop(0)
-        hechos.append(avatar.registrar(c, est, avatar.disponibles(est)[0], hora, dt, SALIDA))
-        guardar_estado(est)
+    por_dia = c.get("avatares_por_dia", 3)
+    quedan = []
+    for hora, dt in huecos:
+        fecha = dt.date().isoformat()
+        hecho = None
+        try:
+            if avatar.avatares_el_dia(est, fecha) < por_dia:
+                if avatar.disponibles(est) and not avatar.hay_avatar_el_dia(est, fecha):
+                    hecho = avatar.registrar(c, est, avatar.disponibles(est)[0], hora, dt, SALIDA)
+                elif avatar.sincronizados(est):
+                    hecho = avatar.registrar_sincronizado(c, est, avatar.sincronizados(est)[0], hora, dt, SALIDA)
+        except Exception as e:
+            log("No salió el reel con avatar de las %s (%s): va uno de fotos" % (hora, str(e)[:200]))
+        if hecho:
+            hechos.append(hecho); guardar_estado(est)
+        else:
+            quedan.append((hora, dt))
+    huecos = quedan
     ab = c.get("ab_ganchos", {})
     # 18/12: si Instagram no deja publicar reels de prueba (cuenta con menos de 200 seguidores o fuera de recomendaciones),
     # los pares A/B salían como dos reels comunes casi iguales el mismo día: eso parece contenido repetido y baja el alcance.

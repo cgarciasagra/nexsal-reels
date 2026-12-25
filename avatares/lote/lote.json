@@ -1,0 +1,602 @@
+[
+ {
+  "id": "K-C-v01-rv1-laura-oficina",
+  "guion": "K-C-v01-rv1",
+  "publico": "vendedor",
+  "base": "laura-oficina",
+  "voz": "mujer",
+  "duracion": 6.411,
+  "frases": [
+   {
+    "clave": "k-v01",
+    "texto": "¿Estás buscando *trabajo*?",
+    "texto_partes": "¿Estás buscando *trabajo*?",
+    "t0": 0.15,
+    "t1": 1.717
+   },
+   {
+    "clave": "k-rv1",
+    "texto": "Sumate a NexSal: vendés prepagas y *cobrás por cada afiliación.*",
+    "texto_partes": "Sumate a NexSal: | vendés prepagas | y *cobrás por cada afiliación.*",
+    "t0": 1.877,
+    "t1": 6.161
+   }
+  ]
+ },
+ {
+  "id": "K-C-v01-rv2-laura-auto",
+  "guion": "K-C-v01-rv2",
+  "publico": "vendedor",
+  "base": "laura-auto",
+  "voz": "mujer",
+  "duracion": 7.43,
+  "frases": [
+   {
+    "clave": "k-v01",
+    "texto": "¿Estás buscando *trabajo*?",
+    "texto_partes": "¿Estás buscando *trabajo*?",
+    "t0": 0.15,
+    "t1": 1.717
+   },
+   {
+    "clave": "k-rv2",
+    "texto": "En NexSal te capacitamos *gratis* para vender prepagas, y cobrás por cada afiliación.",
+    "texto_partes": "En NexSal te capacitamos *gratis* | para vender prepagas, | y cobrás por cada afiliación.",
+    "t0": 1.877,
+    "t1": 7.18
+   }
+  ]
+ },
+ {
+  "id": "K-C-v02-rv6-laura-oficina",
+  "guion": "K-C-v02-rv6",
+  "publico": "vendedor",
+  "base": "laura-oficina",
+  "voz": "mujer",
+  "duracion": 6.542,
+  "frases": [
+   {
+    "clave": "k-v02",
+    "texto": "¿Querés un *ingreso extra*?",
+    "texto_partes": "¿Querés un *ingreso extra*?",
+    "t0": 0.15,
+    "t1": 1.874
+   },
+   {
+    "clave": "k-rv6",
+    "texto": "Con NexSal sumás un ingreso vendiendo prepagas, *sin dejar lo que hacés.*",
+    "texto_partes": "Con NexSal sumás un ingreso | vendiendo prepagas, | *sin dejar lo que hacés.*",
+    "t0": 2.034,
+    "t1": 6.292
+   }
+  ]
+ },
+ {
+  "id": "K-C-v02-rv1-laura-auto",
+  "guion": "K-C-v02-rv1",
+  "publico": "vendedor",
+  "base": "laura-auto",
+  "voz": "mujer",
+  "duracion": 6.568,
+  "frases": [
+   {
+    "clave": "k-v02",
+    "texto": "¿Querés un *ingreso extra*?",
+    "texto_partes": "¿Querés un *ingreso extra*?",
+    "t0": 0.15,
+    "t1": 1.874
+   },
+   {
+    "clave": "k-rv1",
+    "texto": "Sumate a NexSal: vendés prepagas y *cobrás por cada afiliación.*",
+    "texto_partes": "Sumate a NexSal: | vendés prepagas | y *cobrás por cada afiliación.*",
+    "t0": 2.034,
+    "t1": 6.318
+   }
+  ]
+ },
+ {
+  "id": "K-C-v03-rv3-laura-oficina",
+  "guion": "K-C-v03-rv3",
+  "publico": "vendedor",
+  "base": "laura-oficina",
+  "voz": "mujer",
+  "duracion": 8.867,
+  "frases": [
+   {
+    "clave": "k-v03",
+    "texto": "¿En todos lados te piden *experiencia*?",
+    "texto_partes": "¿En todos lados | te piden *experiencia*?",
+    "t0": 0.15,
+    "t1": 2.658
+   },
+   {
+    "clave": "k-rv3",
+    "texto": "En NexSal *no pedimos experiencia:* te enseñamos a vender prepagas y cobrás por cada venta.",
+    "texto_partes": "En NexSal *no pedimos experiencia:* | te enseñamos a vender prepagas | y cobrás por cada venta.",
+    "t0": 2.818,
+    "t1": 8.617
+   }
+  ]
+ },
+ {
+  "id": "K-C-v04-rv4-laura-auto",
+  "guion": "K-C-v04-rv4",
+  "publico": "vendedor",
+  "base": "laura-auto",
+  "voz": "mujer",
+  "duracion": 7.43,
+  "frases": [
+   {
+    "clave": "k-v04",
+    "texto": "¿No te toman *por tu edad*?",
+    "texto_partes": "¿No te toman | *por tu edad*?",
+    "t0": 0.15,
+    "t1": 1.796
+   },
+   {
+    "clave": "k-rv4",
+    "texto": "En NexSal *la edad no importa:* vendés prepagas y cobrás por cada afiliación.",
+    "texto_partes": "En NexSal *la edad no importa:* | vendés prepagas | y cobrás por cada afiliación.",
+    "t0": 1.956,
+    "t1": 7.18
+   }
+  ]
+ },
+ {
+  "id": "K-C-v05-rv6-laura-oficina",
+  "guion": "K-C-v05-rv6",
+  "publico": "vendedor",
+  "base": "laura-oficina",
+  "voz": "mujer",
+  "duracion": 6.699,
+  "frases": [
+   {
+    "clave": "k-v05",
+    "texto": "¿El sueldo *no te alcanza*?",
+    "texto_partes": "¿El sueldo | *no te alcanza*?",
+    "t0": 0.15,
+    "t1": 2.031
+   },
+   {
+    "clave": "k-rv6",
+    "texto": "Con NexSal sumás un ingreso vendiendo prepagas, *sin dejar lo que hacés.*",
+    "texto_partes": "Con NexSal sumás un ingreso | vendiendo prepagas, | *sin dejar lo que hacés.*",
+    "t0": 2.191,
+    "t1": 6.449
+   }
+  ]
+ },
+ {
+  "id": "K-C-v05-rv1-laura-auto",
+  "guion": "K-C-v05-rv1",
+  "publico": "vendedor",
+  "base": "laura-auto",
+  "voz": "mujer",
+  "duracion": 6.725,
+  "frases": [
+   {
+    "clave": "k-v05",
+    "texto": "¿El sueldo *no te alcanza*?",
+    "texto_partes": "¿El sueldo | *no te alcanza*?",
+    "t0": 0.15,
+    "t1": 2.031
+   },
+   {
+    "clave": "k-rv1",
+    "texto": "Sumate a NexSal: vendés prepagas y *cobrás por cada afiliación.*",
+    "texto_partes": "Sumate a NexSal: | vendés prepagas | y *cobrás por cada afiliación.*",
+    "t0": 2.191,
+    "t1": 6.475
+   }
+  ]
+ },
+ {
+  "id": "K-C-v06-rv2-laura-oficina",
+  "guion": "K-C-v06-rv2",
+  "publico": "vendedor",
+  "base": "laura-oficina",
+  "voz": "mujer",
+  "duracion": 7.587,
+  "frases": [
+   {
+    "clave": "k-v06",
+    "texto": "¿Te quedaste *sin trabajo*?",
+    "texto_partes": "¿Te quedaste | *sin trabajo*?",
+    "t0": 0.15,
+    "t1": 1.874
+   },
+   {
+    "clave": "k-rv2",
+    "texto": "En NexSal te capacitamos *gratis* para vender prepagas, y cobrás por cada afiliación.",
+    "texto_partes": "En NexSal te capacitamos *gratis* | para vender prepagas, | y cobrás por cada afiliación.",
+    "t0": 2.034,
+    "t1": 7.337
+   }
+  ]
+ },
+ {
+  "id": "K-C-v06-rv3-laura-auto",
+  "guion": "K-C-v06-rv3",
+  "publico": "vendedor",
+  "base": "laura-auto",
+  "voz": "mujer",
+  "duracion": 8.083,
+  "frases": [
+   {
+    "clave": "k-v06",
+    "texto": "¿Te quedaste *sin trabajo*?",
+    "texto_partes": "¿Te quedaste | *sin trabajo*?",
+    "t0": 0.15,
+    "t1": 1.874
+   },
+   {
+    "clave": "k-rv3",
+    "texto": "En NexSal *no pedimos experiencia:* te enseñamos a vender prepagas y cobrás por cada venta.",
+    "texto_partes": "En NexSal *no pedimos experiencia:* | te enseñamos a vender prepagas | y cobrás por cada venta.",
+    "t0": 2.034,
+    "t1": 7.833
+   }
+  ]
+ },
+ {
+  "id": "K-C-v07-rv5-laura-oficina",
+  "guion": "K-C-v07-rv5",
+  "publico": "vendedor",
+  "base": "laura-oficina",
+  "voz": "mujer",
+  "duracion": 7.091,
+  "frases": [
+   {
+    "clave": "k-v07",
+    "texto": "¿Querés trabajar *desde tu casa*?",
+    "texto_partes": "¿Querés trabajar | *desde tu casa*?",
+    "t0": 0.15,
+    "t1": 2.109
+   },
+   {
+    "clave": "k-rv5",
+    "texto": "En NexSal vendés prepagas *en tus horarios* y cobrás por cada afiliación.",
+    "texto_partes": "En NexSal vendés prepagas | *en tus horarios* | y cobrás por cada afiliación.",
+    "t0": 2.269,
+    "t1": 6.841
+   }
+  ]
+ },
+ {
+  "id": "K-C-v08-rv4-laura-auto",
+  "guion": "K-C-v08-rv4",
+  "publico": "vendedor",
+  "base": "laura-auto",
+  "voz": "mujer",
+  "duracion": 8.397,
+  "frases": [
+   {
+    "clave": "k-v08",
+    "texto": "¿Tenés más de cincuenta y *nadie te llama*?",
+    "texto_partes": "¿Tenés más de cincuenta | y *nadie te llama*?",
+    "t0": 0.15,
+    "t1": 2.762
+   },
+   {
+    "clave": "k-rv4",
+    "texto": "En NexSal *la edad no importa:* vendés prepagas y cobrás por cada afiliación.",
+    "texto_partes": "En NexSal *la edad no importa:* | vendés prepagas | y cobrás por cada afiliación.",
+    "t0": 2.922,
+    "t1": 8.147
+   }
+  ]
+ },
+ {
+  "id": "K-C-v09-rv5-laura-oficina",
+  "guion": "K-C-v09-rv5",
+  "publico": "vendedor",
+  "base": "laura-oficina",
+  "voz": "mujer",
+  "duracion": 7.195,
+  "frases": [
+   {
+    "clave": "k-v09",
+    "texto": "¿Necesitás *manejar tus horarios*?",
+    "texto_partes": "¿Necesitás | *manejar tus horarios*?",
+    "t0": 0.15,
+    "t1": 2.214
+   },
+   {
+    "clave": "k-rv5",
+    "texto": "En NexSal vendés prepagas *en tus horarios* y cobrás por cada afiliación.",
+    "texto_partes": "En NexSal vendés prepagas | *en tus horarios* | y cobrás por cada afiliación.",
+    "t0": 2.374,
+    "t1": 6.945
+   }
+  ]
+ },
+ {
+  "id": "K-C-v10-rv5-laura-auto",
+  "guion": "K-C-v10-rv5",
+  "publico": "vendedor",
+  "base": "laura-auto",
+  "voz": "mujer",
+  "duracion": 7.247,
+  "frases": [
+   {
+    "clave": "k-v10",
+    "texto": "¿Te cansaste de *cumplir horario*?",
+    "texto_partes": "¿Te cansaste | de *cumplir horario*?",
+    "t0": 0.15,
+    "t1": 2.266
+   },
+   {
+    "clave": "k-rv5",
+    "texto": "En NexSal vendés prepagas *en tus horarios* y cobrás por cada afiliación.",
+    "texto_partes": "En NexSal vendés prepagas | *en tus horarios* | y cobrás por cada afiliación.",
+    "t0": 2.426,
+    "t1": 6.997
+   }
+  ]
+ },
+ {
+  "id": "K-C-v12-rv5-laura-oficina",
+  "guion": "K-C-v12-rv5",
+  "publico": "vendedor",
+  "base": "laura-oficina",
+  "voz": "mujer",
+  "duracion": 8.136,
+  "frases": [
+   {
+    "clave": "k-v12",
+    "texto": "¿Sos mamá y necesitás *trabajar sin horarios*?",
+    "texto_partes": "¿Sos mamá | y necesitás *trabajar sin horarios*?",
+    "t0": 0.15,
+    "t1": 3.154
+   },
+   {
+    "clave": "k-rv5",
+    "texto": "En NexSal vendés prepagas *en tus horarios* y cobrás por cada afiliación.",
+    "texto_partes": "En NexSal vendés prepagas | *en tus horarios* | y cobrás por cada afiliación.",
+    "t0": 3.314,
+    "t1": 7.886
+   }
+  ]
+ },
+ {
+  "id": "K-C-v13-rv6-laura-auto",
+  "guion": "K-C-v13-rv6",
+  "publico": "vendedor",
+  "base": "laura-auto",
+  "voz": "mujer",
+  "duracion": 7.038,
+  "frases": [
+   {
+    "clave": "k-v13",
+    "texto": "¿Te sobra tiempo y *te falta plata*?",
+    "texto_partes": "¿Te sobra tiempo | y *te falta plata*?",
+    "t0": 0.15,
+    "t1": 2.37
+   },
+   {
+    "clave": "k-rv6",
+    "texto": "Con NexSal sumás un ingreso vendiendo prepagas, *sin dejar lo que hacés.*",
+    "texto_partes": "Con NexSal sumás un ingreso | vendiendo prepagas, | *sin dejar lo que hacés.*",
+    "t0": 2.53,
+    "t1": 6.788
+   }
+  ]
+ },
+ {
+  "id": "K-C-e01-re2-hombre-gris",
+  "guion": "K-C-e01-re2",
+  "publico": "embajador",
+  "base": "hombre-gris",
+  "voz": "hombre",
+  "duracion": 8.998,
+  "frases": [
+   {
+    "clave": "k-e01",
+    "texto": "¿Querés ganar plata *sin dejar tu trabajo*?",
+    "texto_partes": "¿Querés ganar plata | *sin dejar tu trabajo*?",
+    "t0": 0.15,
+    "t1": 2.762
+   },
+   {
+    "clave": "k-re2",
+    "texto": "Sumate como embajador de NexSal: recomendás prepagas y *cobrás por cada persona que se afilia.*",
+    "texto_partes": "Sumate como embajador de NexSal: | recomendás prepagas | y *cobrás por cada persona que se afilia.*",
+    "t0": 2.922,
+    "t1": 8.748
+   }
+  ]
+ },
+ {
+  "id": "K-C-e02-re1-hombre-gris",
+  "guion": "K-C-e02-re1",
+  "publico": "embajador",
+  "base": "hombre-gris",
+  "voz": "hombre",
+  "duracion": 9.102,
+  "frases": [
+   {
+    "clave": "k-e02",
+    "texto": "¿Tus compañeros se quejan de *su obra social*?",
+    "texto_partes": "¿Tus compañeros | se quejan de *su obra social*?",
+    "t0": 0.15,
+    "t1": 2.841
+   },
+   {
+    "clave": "k-re1",
+    "texto": "Con NexSal les recomendás una prepaga que pagan con sus aportes, y *cobrás por cada uno que se pasa.*",
+    "texto_partes": "Con NexSal les recomendás una prepaga | que pagan con sus aportes, | y *cobrás por cada uno que se pasa.*",
+    "t0": 3.001,
+    "t1": 8.852
+   }
+  ]
+ },
+ {
+  "id": "K-C-e04-re2-hombre-gris",
+  "guion": "K-C-e04-re2",
+  "publico": "embajador",
+  "base": "hombre-gris",
+  "voz": "hombre",
+  "duracion": 8.318,
+  "frases": [
+   {
+    "clave": "k-e04",
+    "texto": "¿Querés cobrar *por recomendar*?",
+    "texto_partes": "¿Querés cobrar | *por recomendar*?",
+    "t0": 0.15,
+    "t1": 2.083
+   },
+   {
+    "clave": "k-re2",
+    "texto": "Sumate como embajador de NexSal: recomendás prepagas y *cobrás por cada persona que se afilia.*",
+    "texto_partes": "Sumate como embajador de NexSal: | recomendás prepagas | y *cobrás por cada persona que se afilia.*",
+    "t0": 2.243,
+    "t1": 8.068
+   }
+  ]
+ },
+ {
+  "id": "K-C-c01-rc2-hombre-gris",
+  "guion": "K-C-c01-rc2",
+  "publico": "cliente",
+  "base": "hombre-gris",
+  "voz": "hombre",
+  "duracion": 7.718,
+  "frases": [
+   {
+    "clave": "k-c01",
+    "texto": "¿Te aumentó *otra vez* la prepaga?",
+    "texto_partes": "¿Te aumentó *otra vez* | la prepaga?",
+    "t0": 0.15,
+    "t1": 2.397
+   },
+   {
+    "clave": "k-rc2",
+    "texto": "Con tus aportes podés pagar una prepaga. En NexSal te cotizamos *gratis.*",
+    "texto_partes": "Con tus aportes | podés pagar una prepaga. | En NexSal te cotizamos *gratis.*",
+    "t0": 2.557,
+    "t1": 7.468
+   }
+  ]
+ },
+ {
+  "id": "K-C-c02-rc1-laura-oficina",
+  "guion": "K-C-c02-rc1",
+  "publico": "cliente",
+  "base": "laura-oficina",
+  "voz": "mujer",
+  "duracion": 8.553,
+  "frases": [
+   {
+    "clave": "k-c02",
+    "texto": "¿Pagás obra social y *no la usás*?",
+    "texto_partes": "¿Pagás obra social | y *no la usás*?",
+    "t0": 0.15,
+    "t1": 2.344
+   },
+   {
+    "clave": "k-rc1",
+    "texto": "En NexSal te ayudamos a pasar tus aportes a una prepaga. Cotizás *gratis y sin compromiso.*",
+    "texto_partes": "En NexSal te ayudamos | a pasar tus aportes a una prepaga. | Cotizás *gratis y sin compromiso.*",
+    "t0": 2.504,
+    "t1": 8.303
+   }
+  ]
+ },
+ {
+  "id": "K-C-c03-rc1-hombre-gris",
+  "guion": "K-C-c03-rc1",
+  "publico": "cliente",
+  "base": "hombre-gris",
+  "voz": "hombre",
+  "duracion": 8.841,
+  "frases": [
+   {
+    "clave": "k-c03",
+    "texto": "¿Turno para *dentro de tres meses*?",
+    "texto_partes": "¿Turno para | *dentro de tres meses*?",
+    "t0": 0.15,
+    "t1": 2.397
+   },
+   {
+    "clave": "k-rc1",
+    "texto": "En NexSal te ayudamos a pasar tus aportes a una prepaga. Cotizás *gratis y sin compromiso.*",
+    "texto_partes": "En NexSal te ayudamos | a pasar tus aportes a una prepaga. | Cotizás *gratis y sin compromiso.*",
+    "t0": 2.557,
+    "t1": 8.591
+   }
+  ]
+ },
+ {
+  "id": "K-C-c04-rc3-laura-oficina",
+  "guion": "K-C-c04-rc3",
+  "publico": "cliente",
+  "base": "laura-oficina",
+  "voz": "mujer",
+  "duracion": 8.762,
+  "frases": [
+   {
+    "clave": "k-c04",
+    "texto": "¿Trabajás en blanco y *no tenés prepaga*?",
+    "texto_partes": "¿Trabajás en blanco | y *no tenés prepaga*?",
+    "t0": 0.15,
+    "t1": 2.553
+   },
+   {
+    "clave": "k-rc3",
+    "texto": "Si trabajás en blanco, tus aportes pueden pagar tu prepaga. En NexSal *te lo cotizamos gratis.*",
+    "texto_partes": "Si trabajás en blanco, | tus aportes pueden pagar tu prepaga. | En NexSal *te lo cotizamos gratis.*",
+    "t0": 2.713,
+    "t1": 8.512
+   }
+  ]
+ },
+ {
+  "id": "K-C-c05-rc1-hombre-gris",
+  "guion": "K-C-c05-rc1",
+  "publico": "cliente",
+  "base": "hombre-gris",
+  "voz": "hombre",
+  "duracion": 8.632,
+  "frases": [
+   {
+    "clave": "k-c05",
+    "texto": "¿Tu obra social *no te atiende*?",
+    "texto_partes": "¿Tu obra social | *no te atiende*?",
+    "t0": 0.15,
+    "t1": 2.188
+   },
+   {
+    "clave": "k-rc1",
+    "texto": "En NexSal te ayudamos a pasar tus aportes a una prepaga. Cotizás *gratis y sin compromiso.*",
+    "texto_partes": "En NexSal te ayudamos | a pasar tus aportes a una prepaga. | Cotizás *gratis y sin compromiso.*",
+    "t0": 2.348,
+    "t1": 8.382
+   }
+  ]
+ },
+ {
+  "id": "K-C-c06-rc2-laura-oficina",
+  "guion": "K-C-c06-rc2",
+  "publico": "cliente",
+  "base": "laura-oficina",
+  "voz": "mujer",
+  "duracion": 8.031,
+  "frases": [
+   {
+    "clave": "k-c06",
+    "texto": "¿Pagás prepaga y aportes *al mismo tiempo*?",
+    "texto_partes": "¿Pagás prepaga | y aportes *al mismo tiempo*?",
+    "t0": 0.15,
+    "t1": 2.788
+   },
+   {
+    "clave": "k-rc2",
+    "texto": "Con tus aportes podés pagar una prepaga. En NexSal te cotizamos *gratis.*",
+    "texto_partes": "Con tus aportes | podés pagar una prepaga. | En NexSal te cotizamos *gratis.*",
+    "t0": 2.948,
+    "t1": 7.781
+   }
+  ]
+ }
+]
