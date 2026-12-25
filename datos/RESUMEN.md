@@ -1,22 +1,21 @@
 # Lo que aprendió el sistema
 
-_Actualizado: 21/12/2026 04:26_
+_Actualizado: 25/12/2026 11:22_
 
-**Reels publicados:** 28 · **Reels por día ahora:** 2
+**Reels publicados:** 30 · **Reels por día ahora:** 3
 
 ## Ganchos (primera frase)
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| em-02 | 2 | 1.9 | 1.1 | 59% |
-| as-01 | 5 | 3.1 | 1.9 | 58% |
-| cl-02 | 3 | 1.1 | 0.9 | 52% |
-| as-03 | 4 | 1.8 | 1.6 | 51% |
-| cl-01 | 1 | 0.5 | 0.5 | 51% |
-| cl-03 | 1 | 0.5 | 0.5 | 51% |
+| as-01 | 5 | 2.8 | 2.2 | 54% |
+| s4-plataforma | 2 | 1.1 | 0.9 | 52% |
+| cl-04 | 2 | 1.1 | 0.9 | 52% |
+| k-v09 | 1 | 0.5 | 0.5 | 51% |
+| cl-01 | 1 | 0.5 | 0.5 | 50% |
+| k-e03 | 1 | 0.5 | 0.5 | 50% |
 | k-e01 | 0 | 0.0 | 0.0 | 50% |
 | k-e02 | 0 | 0.0 | 0.0 | 50% |
-| k-e03 | 1 | 0.0 | 0.0 | 50% |
 | k-e04 | 1 | 0.0 | 0.0 | 50% |
 | k-v03 | 1 | 0.0 | 0.0 | 50% |
 | k-v01 | 0 | 0.0 | 0.0 | 50% |
@@ -24,34 +23,39 @@ _Actualizado: 21/12/2026 04:26_
 | k-v05 | 0 | 0.0 | 0.0 | 50% |
 | k-v06 | 0 | 0.0 | 0.0 | 50% |
 | k-v07 | 0 | 0.0 | 0.0 | 50% |
-| k-v09 | 1 | 0.0 | 0.0 | 50% |
 | k-v10 | 0 | 0.0 | 0.0 | 50% |
 | k-v11 | 0 | 0.0 | 0.0 | 50% |
 | k-v12 | 0 | 0.0 | 0.0 | 50% |
 | k-v13 | 0 | 0.0 | 0.0 | 50% |
-| s4-experiencia | 1 | 0.5 | 0.5 | 49% |
-| cl-04 | 2 | 1.0 | 1.0 | 49% |
-| as-02 | 2 | 1.0 | 1.0 | 49% |
-| s4-cuantoganas | 2 | 1.4 | 1.6 | 49% |
-| as-04 | 2 | 1.0 | 2.0 | 40% |
-| s4-plataforma | 2 | 0.9 | 2.1 | 39% |
-| em-01 | 5 | 0.9 | 2.1 | 38% |
+| k-c01 | 1 | 0.0 | 0.0 | 50% |
+| k-c02 | 0 | 0.0 | 0.0 | 50% |
+| k-c03 | 0 | 0.0 | 0.0 | 50% |
+| k-c04 | 0 | 0.0 | 0.0 | 50% |
+| k-c05 | 0 | 0.0 | 0.0 | 50% |
+| k-c06 | 0 | 0.0 | 0.0 | 50% |
+| k-v04 | 1 | 0.0 | 0.0 | 50% |
+| k-v08 | 0 | 0.0 | 0.0 | 50% |
+| s4-experiencia | 1 | 0.5 | 0.5 | 50% |
+| as-02 | 2 | 1.0 | 1.0 | 50% |
+| as-03 | 4 | 2.0 | 2.0 | 49% |
+| em-02 | 2 | 1.0 | 1.0 | 49% |
+| as-04 | 2 | 0.9 | 1.1 | 49% |
+| s4-cuantoganas | 2 | 0.4 | 0.6 | 48% |
+| cl-02 | 3 | 0.9 | 1.1 | 48% |
+| em-01 | 5 | 1.4 | 1.6 | 48% |
+| cl-03 | 1 | 0.4 | 0.6 | 46% |
 
 ## Estructuras
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| C2 | 1 | 0.6 | 0.4 | 52% |
-| A1 | 2 | 1.1 | 0.9 | 52% |
-| V3 | 1 | 0.5 | 0.5 | 51% |
-| C4 | 1 | 0.5 | 0.5 | 51% |
-| A13 | 2 | 1.0 | 1.0 | 51% |
-| A10 | 2 | 1.0 | 1.0 | 51% |
-| C10 | 1 | 0.5 | 0.5 | 51% |
-| C8 | 1 | 0.5 | 0.5 | 51% |
-| C9 | 1 | 0.5 | 0.5 | 50% |
-| A12 | 2 | 1.0 | 1.0 | 50% |
-| A5 | 1 | 0.5 | 0.5 | 50% |
+| A1 | 2 | 1.1 | 0.9 | 54% |
+| V3 | 1 | 0.6 | 0.4 | 53% |
+| C4 | 1 | 0.6 | 0.4 | 53% |
+| A13 | 2 | 1.1 | 0.9 | 51% |
+| A7 | 1 | 0.5 | 0.5 | 51% |
+| C10 | 1 | 0.5 | 0.5 | 50% |
+| A4 | 2 | 1.0 | 1.0 | 50% |
 | V2 | 0 | 0.0 | 0.0 | 50% |
 | A2 | 0 | 0.0 | 0.0 | 50% |
 | A3 | 0 | 0.0 | 0.0 | 50% |
@@ -74,63 +78,67 @@ _Actualizado: 21/12/2026 04:26_
 | E6 | 0 | 0.0 | 0.0 | 50% |
 | E8 | 0 | 0.0 | 0.0 | 50% |
 | E9 | 0 | 0.0 | 0.0 | 50% |
+| C7 | 1 | 0.5 | 0.5 | 50% |
 | E3 | 2 | 1.0 | 1.0 | 49% |
-| A4 | 2 | 1.0 | 1.0 | 49% |
-| A7 | 1 | 0.5 | 0.5 | 49% |
-| C7 | 1 | 0.4 | 0.6 | 48% |
-| E7 | 2 | 0.9 | 1.1 | 47% |
-| V1 | 2 | 0.8 | 1.2 | 46% |
+| C2 | 1 | 0.5 | 0.5 | 49% |
+| A12 | 2 | 1.0 | 1.0 | 49% |
+| A5 | 1 | 0.5 | 0.5 | 49% |
+| C9 | 1 | 0.5 | 0.5 | 48% |
+| V1 | 2 | 0.9 | 1.1 | 48% |
+| C8 | 1 | 0.4 | 0.6 | 46% |
+| A10 | 2 | 0.8 | 1.2 | 46% |
+| E7 | 2 | 0.8 | 1.2 | 46% |
 
 ## Duración
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| largo | 3 | 1.5 | 1.5 | 50% |
-| medio | 19 | 7.8 | 8.2 | 49% |
-| corto | 14 | 3.3 | 4.1 | 46% |
+| corto | 16 | 4.8 | 4.2 | 53% |
+| largo | 3 | 1.5 | 1.5 | 49% |
+| medio | 19 | 8.7 | 9.3 | 49% |
 
 ## Horarios
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| 12:30 | 13 | 5.4 | 5.6 | 50% |
-| 19:30 | 12 | 3.6 | 3.8 | 49% |
-| 21:30 | 11 | 3.6 | 4.4 | 46% |
+| 21:30 | 12 | 4.5 | 3.5 | 55% |
+| 19:30 | 13 | 4.9 | 5.1 | 49% |
+| 12:30 | 13 | 5.7 | 6.3 | 48% |
 
 ## Voz
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| cliente:hombre | 4 | 1.6 | 1.4 | 52% |
+| cliente:mujer | 4 | 1.6 | 1.4 | 52% |
+| vendedor:mujer | 13 | 6.2 | 5.8 | 51% |
 | embajador:mujer | 1 | 0.0 | 0.0 | 50% |
-| vendedor:hombre | 6 | 2.0 | 2.0 | 50% |
-| cliente:mujer | 3 | 1.5 | 1.5 | 50% |
-| embajador:hombre | 8 | 1.8 | 2.2 | 47% |
-| vendedor:mujer | 13 | 5.1 | 6.3 | 46% |
+| embajador:hombre | 8 | 2.9 | 3.1 | 48% |
+| vendedor:hombre | 7 | 2.4 | 2.6 | 48% |
+| cliente:hombre | 4 | 1.3 | 1.7 | 46% |
 
 ## Colores
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| petroleo | 5 | 1.3 | 1.2 | 52% |
-| bosque | 3 | 0.8 | 0.7 | 51% |
+| bosque | 3 | 0.9 | 0.6 | 54% |
+| terracota | 1 | 0.3 | 0.2 | 51% |
 | vino | 1 | 0.3 | 0.2 | 50% |
-| medianoche | 1 | 0.3 | 0.2 | 50% |
 | violeta | 0 | 0.0 | 0.0 | 50% |
-| terracota | 1 | 0.2 | 0.3 | 50% |
-| noche | 4 | 1.0 | 1.0 | 50% |
+| petroleo | 5 | 1.2 | 1.3 | 50% |
+| medianoche | 1 | 0.2 | 0.3 | 49% |
+| noche | 4 | 1.0 | 1.0 | 49% |
 | turquesa | 1 | 0.2 | 0.3 | 49% |
-| grafito | 5 | 1.2 | 1.3 | 48% |
-| oceano | 4 | 0.9 | 1.1 | 48% |
+| grafito | 5 | 1.2 | 1.3 | 49% |
+| oceano | 4 | 0.9 | 1.1 | 47% |
 
 ## Animaciones
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| nitido | 3 | 0.8 | 0.7 | 51% |
-| suave | 5 | 1.2 | 1.3 | 50% |
+| zoom | 10 | 2.5 | 2.5 | 50% |
 | deslizar | 7 | 1.7 | 1.8 | 50% |
-| zoom | 10 | 2.4 | 2.6 | 49% |
+| nitido | 3 | 0.7 | 0.8 | 49% |
+| suave | 5 | 1.2 | 1.3 | 48% |
 
 ## Pruebas A/B de ganchos (últimas)
 
@@ -143,8 +151,8 @@ _Actualizado: 21/12/2026 04:26_
 
 ## Los 5 mejores reels
 
-- 20261205-204452-A1 · A1 · alcance 0 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/DglsD0btMfc/)
-- 20261218-165412-as-03 · F:as-03+as-05+as-10 · alcance None · compartidos None · guardados None · conversiones 0 · [ver](https://www.instagram.com/reel/DhHJqkSyM4z/)
-- 20261217-055520-C2 · C2 · alcance 0 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/DhEk7Tjq4-c/)
-- 20261212-062853-A13-as-04 · A13/as-04 · alcance 0 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/Dg2vnT2uts9/)
-- 20261213-065225-V3 · V3 · alcance 9 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/Dg6XNBDMeu6/)
+- 20261205-204452-A1 · A1 · alcance 17 · compartidos 5 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/DglsD0btMfc/)
+- 20261212-062805-A13 · A13 · alcance 250 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/Dg3x8vBpgHs/)
+- 20261218-165412-as-03 · F:as-03+as-05+as-10 · alcance 263 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/DhHJqkSyM4z/)
+- 20261213-065225-V3 · V3 · alcance 17 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/Dg6XNBDMeu6/)
+- 20261213-065118-C4 · C4 · alcance 22 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/Dg5UEjGybgL/)
