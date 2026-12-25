@@ -39,6 +39,43 @@ def ajustar_frecuencia(c, est):
         log("Frecuencia: %d → %d reels por día (alcance mediano %d vs %d)" % (actual, nuevo, m_rec, m_ant))
 
 
+def rehacer_aprendizaje(est, pub, tok):
+    """25/12 (una sola vez): el aprendizaje se hizo con métricas de Instagram que daban 0 en casi todos los reels,
+    así que todo puntuaba igual. Se vuelven a medir todos los reels con Instagram + Facebook y se recalcula desde cero."""
+    log("Rehaciendo el aprendizaje con métricas de Instagram + Facebook…")
+    for grupo in est.get("brazos", {}).values():
+        for b in grupo.values():
+            b["ok"], b["mal"] = 0.0, 0.0
+    for r in pub:
+        for k in ("metricas_24h", "metricas_72h", "metricas_7d", "acreditado", "pendiente_acreditar", "puntaje", "puntaje_24h", "puntaje_72h"):
+            r.pop(k, None)
+    for r in sorted(pub, key=lambda x: x["publicado"]):
+        h = (ahora() - desde_iso(r["publicado"])).total_seconds() / 3600
+        if h < 24:
+            continue
+        try:
+            m = meta.metricas_reel(r, tok)
+        except Exception as e:
+            log("No pude medir", r["id"], e); continue
+        m["comentarios_clave"] = r.get("comentarios_clave", 0)
+        if r.get("conversiones") is not None:
+            m["conversiones"] = r["conversiones"]
+        r["metricas_24h"] = m
+        if h >= 72:
+            r["metricas_72h"] = m
+        if h >= 168:
+            r["metricas_7d"] = m
+    for r in sorted(pub, key=lambda x: x["publicado"]):
+        for etapa in ("24h", "72h"):
+            if r.get("metricas_" + etapa):
+                aprender.acreditar(est, r, etapa)
+    aprender.reacreditar_pendientes(est)
+    est["aprendizaje_v2"] = iso()
+    medidos = [r for r in pub if r.get("metricas_24h")]
+    log("Aprendizaje rehecho con %d reels. Vistas totales (IG+FB): %d" % (len(medidos), sum(r["metricas_24h"].get("views") or 0 for r in medidos)))
+    guardar_estado(est)
+
+
 def main():
     c, est = cfg(), leer_estado()
     pub = [r for r in est["reels"].values() if r["estado"] == "publicado" and r.get("media_id")]
@@ -51,6 +88,8 @@ def main():
     except Exception as e:
         conv = None
         log("Conversiones no disponibles todavía:", e)
+    if not est.get("aprendizaje_v2"):
+        rehacer_aprendizaje(est, pub, tok)
     for r in sorted(pub, key=lambda x: x["publicado"]):
         h = (ahora() - desde_iso(r["publicado"])).total_seconds() / 3600
         if conv is not None:
@@ -58,7 +97,7 @@ def main():
         for etapa, horas in (("24h", 24), ("72h", 72), ("7d", 168)):
             k = "metricas_" + etapa
             if h >= horas and k not in r:
-                m = meta.metricas(r["media_id"], tok)
+                m = meta.metricas_reel(r, tok)          # 25/12: Instagram + Facebook
                 m["comentarios_clave"] = r.get("comentarios_clave", 0)
                 if conv is not None:
                     m["conversiones"] = r.get("conversiones", 0)

@@ -243,6 +243,28 @@ def metricas_facebook(video_id, token):
             "_error": out.get("_error")}
 
 
+def metricas_reel(reel, token):
+    """25/12: métricas de Instagram + Facebook sumadas. Antes el aprendizaje usaba solo Instagram, donde casi todo da 0,
+    y la audiencia real (Facebook) no contaba. Se guardan también las crudas de cada red en "ig" y "fb"."""
+    ig = metricas(reel["media_id"], token) if reel.get("media_id") else {}
+    fb = metricas_facebook(reel["facebook_id"], token) if reel.get("facebook_id") else {}
+    n = lambda d, k: d.get(k) if isinstance(d.get(k), (int, float)) else 0
+    v_ig, v_fb = n(ig, "views"), n(fb, "views")
+    alc_fb = n(fb, "reach") or v_fb          # Facebook casi nunca da alcance único de reels: se usan las reproducciones
+    out = {k: n(ig, k) + n(fb, k) for k in ("saved", "shares", "comments", "likes")}
+    out["views"] = v_ig + v_fb
+    out["reach"] = n(ig, "reach") + alc_fb
+    # tiempo visto promedio, ponderado por reproducciones de cada red (en milisegundos, como Instagram)
+    t_ig, t_fb = n(ig, "ig_reels_avg_watch_time"), n(fb, "avg_ms")
+    out["ig_reels_avg_watch_time"] = round((t_ig * v_ig + t_fb * v_fb) / (v_ig + v_fb)) if (v_ig + v_fb) else 0
+    # la tasa de salteo solo existe en Instagram, y solo tiene sentido si allá hubo vistas
+    if v_ig and ig.get("reels_skip_rate") is not None:
+        out["reels_skip_rate"] = ig["reels_skip_rate"]
+    out["ig"] = ig
+    out["fb"] = {k: v for k, v in fb.items() if k != "_error" or v}
+    return out
+
+
 def comentarios(media_id, token):
     j = llamar("GET", "%s/comments" % media_id, token, {"fields": "id,text,username,timestamp", "limit": 100})
     return j.get("data", [])
