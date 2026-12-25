@@ -214,7 +214,7 @@ def limpiar_cola(est, c=None):
         from .formato_foto import GUIONES
         revisados = {tuple(v) for v in GUIONES.values()}
         for r in est["reels"].values():
-            if r["estado"] not in ("pendiente", "aprobado"):
+            if r["estado"] not in ("pendiente", "aprobado") or r.get("formato") == "avatar":   # 25/12: los avatares no se filtran por guion
                 continue
             if r.get("formato") != "foto":
                 _descartar(r, "formato anterior", "🗑️ Descartado: es del formato anterior (se rehízo el formato de raíz el 18/12).")

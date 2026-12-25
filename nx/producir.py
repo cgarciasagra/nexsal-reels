@@ -581,6 +581,12 @@ def main():
         guardar_estado(est)
         log("Reel de prueba con frases elegidas:", ", ".join(frases))
         return hechos
+    # 25/12: como mucho UN reel con avatar por día (cada video una sola vez), en el primer horario libre de ese día
+    from . import avatar
+    if huecos and avatar.disponibles(est) and not avatar.hay_avatar_el_dia(est, huecos[0][1].date().isoformat()):
+        hora, dt = huecos.pop(0)
+        hechos.append(avatar.registrar(c, est, avatar.disponibles(est)[0], hora, dt, SALIDA))
+        guardar_estado(est)
     ab = c.get("ab_ganchos", {})
     # 18/12: si Instagram no deja publicar reels de prueba (cuenta con menos de 200 seguidores o fuera de recomendaciones),
     # los pares A/B salían como dos reels comunes casi iguales el mismo día: eso parece contenido repetido y baja el alcance.

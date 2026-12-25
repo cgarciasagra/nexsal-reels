@@ -38,7 +38,7 @@ def armar(est, fotos=None):
         f = dict(r.get("metricas_fb_hoy") or {})
         reels.append({
             "codigo": conversiones.codigo(r["id"]), "id": r["id"], "publicado": r["publicado"], "publico": r["publico"],
-            "estructura": r.get("estructura", ""), "gancho": _txt(r["frases"][0]) if r.get("frases") else "",
+            "estructura": r.get("estructura", ""), "gancho": _txt(r["frases"][0]) if r.get("frases") else (r.get("guion_avatar", "")[:80]),
             "trial": bool(r.get("trial")), "permalink": r.get("permalink") or "", "duracion": _num(r.get("duracion")),
             "vistas": _num(m.get("views")), "alcance": _num(m.get("reach")), "likes": _num(m.get("likes")),
             "comentarios": _num(m.get("comments")), "compartidos": _num(m.get("shares")), "guardados": _num(m.get("saved")),
