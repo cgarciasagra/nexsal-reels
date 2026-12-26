@@ -7326,6 +7326,138 @@
    "issue": 43,
    "asset": "20261226-054952-k-c01.mp4",
    "descartado_por": "repetido"
+  },
+  "20261226-213000-av-06-vacaciones-cafe": {
+   "id": "20261226-213000-av-06-vacaciones-cafe",
+   "estado": "aprobado",
+   "creado": "2026-12-26T12:05:18-03:00",
+   "programado": "2026-12-26T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "vendedor",
+   "estructura": "AV-06-vacaciones-cafe",
+   "frases": [],
+   "variantes": [],
+   "combinacion": "AV-06-vacaciones-cafe",
+   "duracion": 11.1,
+   "voz": "mujer",
+   "formato": "avatar",
+   "estilo": {
+    "formato": "avatar"
+   },
+   "caption": "Ingreso extra con tus horarios 👇\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#asesorcomercial #empleo #argentina #ingresoextra",
+   "caption_fb": "Ingreso extra con tus horarios 👇\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261226213000\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#asesorcomercial #empleo #argentina #ingresoextra",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261226213000",
+   "ciudad": null,
+   "trial": false,
+   "musica": null,
+   "brazos": [
+    [
+     "formato",
+     "avatar"
+    ],
+    [
+     "guion",
+     "AV-06-vacaciones-cafe"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ]
+   ],
+   "guion_avatar": "Agarré a mis compañeros de trabajo, los pasé a una prepaga mejor, no pusieron un peso extra... y con lo que me quedó de comisión, me voy de vacaciones.",
+   "avatar": "06-vacaciones-cafe",
+   "previa": "20261226-213000-av-06-vacaciones-cafe-ac029b94cd7c.mp4",
+   "issue": 44,
+   "asset": "20261226-213000-av-06-vacaciones-cafe.mp4"
+  },
+  "20261226-120520-k-e02": {
+   "id": "20261226-120520-k-e02",
+   "estado": "aprobado",
+   "creado": "2026-12-26T12:08:27-03:00",
+   "programado": "2026-12-26T19:30:00-03:00",
+   "hora": "19:30",
+   "publico": "embajador",
+   "estructura": "F:k-e02+k-re1",
+   "frases": [
+    "k-e02",
+    "k-re1"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-e02+k-re1",
+   "duracion": 10.83,
+   "voz": "hombre",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "Cobrá por recomendar algo que a tu gente le sirve 👇\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: nexsal.com.ar/embajadores\n🔗 El link está en nuestro perfil 👆\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#trabajo #recomendaciones #argentina #ganardinero #jujuy",
+   "caption_fb": "Cobrá por recomendar algo que a tu gente le sirve 👇\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261226120520\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#trabajo #recomendaciones #argentina #ganardinero #jujuy",
+   "link": "https://nexsal.com.ar/embajadores?src=w-r261226120520",
+   "ciudad": "Jujuy",
+   "trial": true,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-e02-re1"
+    ],
+    [
+     "gancho",
+     "k-e02"
+    ],
+    [
+     "cuerpo",
+     "k-re1"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "19:30"
+    ],
+    [
+     "voz",
+     "embajador:hombre"
+    ],
+    [
+     "foto",
+     "img/escena/companero/4.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/cobras/2.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/cobras/1.jpg"
+    ]
+   ],
+   "duracion_ig": 9.79,
+   "asset_ig": "20261226-120520-k-e02-ig.mp4",
+   "previa": "20261226-120520-k-e02-c01397dd43c0.mp4",
+   "issue": 45,
+   "asset": "20261226-120520-k-e02.mp4"
   }
  },
  "brazos": {
@@ -7338,12 +7470,12 @@
    "19:30": {
     "ok": 4.857600000000001,
     "mal": 5.1424,
-    "usos": 14
+    "usos": 15
    },
    "21:30": {
     "ok": 4.466000000000001,
     "mal": 3.5340000000000007,
-    "usos": 13
+    "usos": 14
    }
   },
   "gancho": {
@@ -7420,7 +7552,7 @@
    "k-e02": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "k-e03": {
     "ok": 0.5014000000000001,
@@ -7734,7 +7866,7 @@
    "corto": {
     "ok": 4.795,
     "mal": 4.205,
-    "usos": 18
+    "usos": 20
    },
    "largo": {
     "ok": 1.4558999999999997,
@@ -7890,7 +8022,7 @@
    "vendedor:mujer": {
     "ok": 6.155200000000001,
     "mal": 5.8448,
-    "usos": 14
+    "usos": 15
    },
    "cliente:mujer": {
     "ok": 1.5766,
@@ -7910,7 +8042,7 @@
    "embajador:hombre": {
     "ok": 2.8791,
     "mal": 3.1209,
-    "usos": 8
+    "usos": 9
    },
    "embajador:mujer": {
     "ok": 0.0,
@@ -8271,12 +8403,12 @@
    "foto": {
     "ok": 1.3616000000000001,
     "mal": 1.1384,
-    "usos": 15
+    "usos": 16
    },
    "avatar": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "cuerpo": {
@@ -8331,6 +8463,11 @@
     "usos": 3
    },
    "k-rv4": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "k-re1": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -8390,7 +8527,7 @@
    "web-en-pantalla": {
     "ok": 0.5116,
     "mal": 0.4884,
-    "usos": 8
+    "usos": 9
    },
    "k-v01": {
     "ok": 0.0,
@@ -8511,6 +8648,16 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 0
+   },
+   "k-re2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "k-re1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "foto": {
@@ -8557,7 +8704,7 @@
    "img/escena/cobras/2.jpg": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "img/escena/invitacion/2.jpg": {
     "ok": 0.27949999999999997,
@@ -8587,7 +8734,7 @@
    "img/escena/cobras/1.jpg": {
     "ok": 0.27949999999999997,
     "mal": 0.2205,
-    "usos": 1
+    "usos": 2
    },
    "img/escena/asesor/7.jpg": {
     "ok": 0.268,
@@ -8660,6 +8807,11 @@
     "usos": 1
    },
    "img/escena/caro/7.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/companero/4.jpg": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -8980,6 +9132,26 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "AV-06-vacaciones-cafe": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "K-C-e01-re2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "K-C-e02-re1": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "K-C-e04-re2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   }
  },
@@ -9044,5 +9216,7 @@
  ],
  "trial_no_disponible": "2026-12-18T22:30:18-03:00",
  "aprendizaje_v2": "2026-12-25T11:21:40-03:00",
- "avatares_usados": []
+ "avatares_usados": [
+  "06-vacaciones-cafe"
+ ]
 }
