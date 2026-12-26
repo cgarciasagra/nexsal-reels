@@ -7170,6 +7170,162 @@
    "previa": "20261226-193000-av-experiencia-laura-a062d460435f.mp4",
    "issue": 41,
    "asset": "20261226-193000-av-experiencia-laura.mp4"
+  },
+  "20261226-054655-k-c06": {
+   "id": "20261226-054655-k-c06",
+   "estado": "aprobado",
+   "creado": "2026-12-26T05:49:52-03:00",
+   "programado": "2026-12-26T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "cliente",
+   "estructura": "F:k-c06+k-rc2",
+   "frases": [
+    "k-c06",
+    "k-rc2"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-c06+k-rc2",
+   "duracion": 9.76,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Te cansaste de tu obra social? 😮‍💨\n\nCon NexSal accedés a la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n👉 Cotizá gratis con tus aportes: nexsal.com.ar\n🔗 El link está en nuestro perfil 👆\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#recibodesueldo #prepaga #argentina #aportes #catamarca",
+   "caption_fb": "¿Te cansaste de tu obra social? 😮‍💨\n\nCon NexSal accedés a la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n👉 Cotizá gratis con tus aportes: https://nexsal.com.ar/?modo=afiliacion&src=w-f261226054655\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#recibodesueldo #prepaga #argentina #aportes #catamarca",
+   "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261226054655",
+   "ciudad": "Catamarca",
+   "trial": true,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-c06-rc2"
+    ],
+    [
+     "gancho",
+     "k-c06"
+    ],
+    [
+     "cuerpo",
+     "k-rc2"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "cliente:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/sueldo/1.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/desde-casa/2.jpg"
+    ]
+   ],
+   "duracion_ig": 8.82,
+   "par_ab": "20261226-F-k-rc2",
+   "asset_ig": "20261226-054655-k-c06-ig.mp4",
+   "previa": "20261226-054655-k-c06-9d7ee49c31de.mp4",
+   "issue": 42,
+   "asset": "20261226-054655-k-c06.mp4"
+  },
+  "20261226-054952-k-c01": {
+   "id": "20261226-054952-k-c01",
+   "estado": "aprobado",
+   "creado": "2026-12-26T05:52:31-03:00",
+   "programado": "2026-12-26T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "cliente",
+   "estructura": "F:k-c01+k-rc2",
+   "frases": [
+    "k-c01",
+    "k-rc2"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-c01+k-rc2",
+   "duracion": 9.22,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Tu prepaga no te cubre nada? Cambiala 👇\n\nCon NexSal accedés a la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n👉 Cotizá gratis con tus aportes: nexsal.com.ar\n🔗 El link está en nuestro perfil 👆\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#obrasocial #prepaga #medicinaprepaga #recibodesueldo #chaco",
+   "caption_fb": "¿Tu prepaga no te cubre nada? Cambiala 👇\n\nCon NexSal accedés a la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n👉 Cotizá gratis con tus aportes: https://nexsal.com.ar/?modo=afiliacion&src=w-f261226054952\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#obrasocial #prepaga #medicinaprepaga #recibodesueldo #chaco",
+   "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261226054952",
+   "ciudad": "Chaco",
+   "trial": true,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-c01-rc2"
+    ],
+    [
+     "gancho",
+     "k-c01"
+    ],
+    [
+     "cuerpo",
+     "k-rc2"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "cliente:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/caro/7.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/desde-casa/2.jpg"
+    ]
+   ],
+   "duracion_ig": 8.33,
+   "par_ab": "20261226-F-k-rc2",
+   "asset_ig": "20261226-054952-k-c01-ig.mp4",
+   "previa": "20261226-054952-k-c01-e619a747bc45.mp4",
+   "issue": 43,
+   "asset": "20261226-054952-k-c01.mp4"
   }
  },
  "brazos": {
@@ -7177,7 +7333,7 @@
    "12:30": {
     "ok": 5.6736,
     "mal": 6.3264000000000005,
-    "usos": 13
+    "usos": 14
    },
    "19:30": {
     "ok": 4.857600000000001,
@@ -7187,7 +7343,7 @@
    "21:30": {
     "ok": 4.466000000000001,
     "mal": 3.5340000000000007,
-    "usos": 12
+    "usos": 13
    }
   },
   "gancho": {
@@ -7334,7 +7490,7 @@
    "k-c01": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "k-c02": {
     "ok": 0.0,
@@ -7359,7 +7515,7 @@
    "k-c06": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "k-v04": {
     "ok": 0.0,
@@ -7578,7 +7734,7 @@
    "corto": {
     "ok": 4.795,
     "mal": 4.205,
-    "usos": 16
+    "usos": 18
    },
    "largo": {
     "ok": 1.4558999999999997,
@@ -7739,7 +7895,7 @@
    "cliente:mujer": {
     "ok": 1.5766,
     "mal": 1.4234,
-    "usos": 4
+    "usos": 6
    },
    "cliente:hombre": {
     "ok": 1.3177,
@@ -8115,7 +8271,7 @@
    "foto": {
     "ok": 1.3616000000000001,
     "mal": 1.1384,
-    "usos": 13
+    "usos": 15
    },
    "avatar": {
     "ok": 0.0,
@@ -8172,7 +8328,7 @@
    "k-rc2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 3
    },
    "k-rv4": {
     "ok": 0.0,
@@ -8234,7 +8390,7 @@
    "web-en-pantalla": {
     "ok": 0.5116,
     "mal": 0.4884,
-    "usos": 6
+    "usos": 8
    },
    "k-v01": {
     "ok": 0.0,
@@ -8481,7 +8637,7 @@
    "img/escena/desde-casa/2.jpg": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 3
    },
    "img/escena/mayor/8.jpg": {
     "ok": 0.0,
@@ -8494,6 +8650,16 @@
     "usos": 1
    },
    "img/escena/mayor/7.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/sueldo/1.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/caro/7.jpg": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -8703,7 +8869,7 @@
    "K-C-c01-rc2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "K-C-c02-rc1": {
     "ok": 0.0,
@@ -8728,7 +8894,7 @@
    "K-C-c06-rc2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "K-C-v01-rv1": {
     "ok": 0.0,
