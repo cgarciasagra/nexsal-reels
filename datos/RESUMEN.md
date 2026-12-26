@@ -1,8 +1,8 @@
 # Lo que aprendió el sistema
 
-_Actualizado: 25/12/2026 11:22_
+_Actualizado: 26/12/2026 03:59_
 
-**Reels publicados:** 30 · **Reels por día ahora:** 3
+**Reels publicados:** 32 · **Reels por día ahora:** 3
 
 ## Ganchos (primera frase)
 
@@ -95,14 +95,14 @@ _Actualizado: 25/12/2026 11:22_
 |---|---|---|---|---|
 | corto | 16 | 4.8 | 4.2 | 53% |
 | largo | 3 | 1.5 | 1.5 | 49% |
-| medio | 19 | 8.7 | 9.3 | 49% |
+| medio | 20 | 8.7 | 9.3 | 49% |
 
 ## Horarios
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
 | 21:30 | 12 | 4.5 | 3.5 | 55% |
-| 19:30 | 13 | 4.9 | 5.1 | 49% |
+| 19:30 | 14 | 4.9 | 5.1 | 49% |
 | 12:30 | 13 | 5.7 | 6.3 | 48% |
 
 ## Voz
@@ -110,7 +110,7 @@ _Actualizado: 25/12/2026 11:22_
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
 | cliente:mujer | 4 | 1.6 | 1.4 | 52% |
-| vendedor:mujer | 13 | 6.2 | 5.8 | 51% |
+| vendedor:mujer | 14 | 6.2 | 5.8 | 51% |
 | embajador:mujer | 1 | 0.0 | 0.0 | 50% |
 | embajador:hombre | 8 | 2.9 | 3.1 | 48% |
 | vendedor:hombre | 7 | 2.4 | 2.6 | 48% |
