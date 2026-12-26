@@ -22,6 +22,12 @@ src = src.replace("        sample = pipeline(\n            prompt, \n",
     "            negative_prompt_embeds=[e.to(device, weight_dtype) for e in _EMB['neg']],\n")
 s1 = '        print(f"missing keys: {len(m)}, unexpected keys: {len(u)}")\n'
 src = src.replace(s1, s1 + "        del state_dict; import gc; gc.collect()\n", 1)
+# menos RAM (Colab gratis tiene ~12 GB): el modelo va a la GPU apenas se carga
+src = src.replace("            state_dict = load_file(transformer_path)",
+    "            transformer = transformer.to('cuda'); import gc; gc.collect()\n            state_dict = load_file(transformer_path, device='cuda')", 1)
+src = src.replace("    clip_image_encoder = clip_image_encoder.eval()",
+    "    clip_image_encoder = clip_image_encoder.to('cuda').eval(); import gc; gc.collect(); torch.cuda.empty_cache()", 1)
+assert "device='cuda')" in src and "clip_image_encoder.to('cuda')" in src
 assert "_EMB['neg']" in src and "_TextoFijo" in src
 open("/content/echomimic_v3/correr_nx.py", "w", encoding="utf-8").write(src)
 print("✅ correr_nx.py listo")
