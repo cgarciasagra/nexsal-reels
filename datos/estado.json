@@ -7166,14 +7166,13 @@
    ],
    "guion_avatar": "¿En todos lados te piden experiencia? Nosotros no. Te capacitamos gratis para vender prepagas, y cobrás por cada persona que afiliás. Manejás tus horarios y empezás cuando quieras. Entrá a nexsal.com.ar/sumate.",
    "avatar": "experiencia-laura",
-   "previa": "20261226-193000-av-experiencia-laura-a062d460435f.mp4",
    "issue": 41,
    "asset": "20261226-193000-av-experiencia-laura.mp4",
    "motivo": "reemplazado por el avatar de vacaciones (pedido del 26/12)"
   },
   "20261226-054655-k-c06": {
    "id": "20261226-054655-k-c06",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-26T05:49:52-03:00",
    "programado": "2026-12-26T12:30:00-03:00",
    "hora": "12:30",
@@ -7198,7 +7197,7 @@
    "caption_fb": "¿Te cansaste de tu obra social? 😮‍💨\n\nCon NexSal accedés a la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n👉 Cotizá gratis con tus aportes: https://nexsal.com.ar/?modo=afiliacion&src=w-f261226054655\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#recibodesueldo #prepaga #argentina #aportes #catamarca",
    "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261226054655",
    "ciudad": "Catamarca",
-   "trial": true,
+   "trial": false,
    "musica": "sidewalk-sway.mp3",
    "brazos": [
     [
@@ -7247,7 +7246,14 @@
    "asset_ig": "20261226-054655-k-c06-ig.mp4",
    "previa": "20261226-054655-k-c06-9d7ee49c31de.mp4",
    "issue": 42,
-   "asset": "20261226-054655-k-c06.mp4"
+   "asset": "20261226-054655-k-c06.mp4",
+   "publicado": "2026-12-26T12:58:42-03:00",
+   "media_id": "18087328703349246",
+   "permalink": "https://www.instagram.com/reel/Dhaul06BX8v/",
+   "etiqueta_ia": true,
+   "facebook_id": "1523578473019521",
+   "youtube_id": "KmhX6vuuwzg",
+   "youtube_publicado": "2026-12-26T12:58:52-03:00"
   },
   "20261226-054952-k-c01": {
    "id": "20261226-054952-k-c01",
@@ -9214,7 +9220,7 @@
    "gana": "em-02"
   }
  ],
- "trial_no_disponible": "2026-12-18T22:30:18-03:00",
+ "trial_no_disponible": "2026-12-26T12:58:42-03:00",
  "aprendizaje_v2": "2026-12-25T11:21:40-03:00",
  "avatares_usados": [
   "06-vacaciones-cafe"
