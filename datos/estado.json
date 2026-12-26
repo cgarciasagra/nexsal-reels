@@ -7244,7 +7244,6 @@
    "duracion_ig": 8.82,
    "par_ab": "20261226-F-k-rc2",
    "asset_ig": "20261226-054655-k-c06-ig.mp4",
-   "previa": "20261226-054655-k-c06-9d7ee49c31de.mp4",
    "issue": 42,
    "asset": "20261226-054655-k-c06.mp4",
    "publicado": "2026-12-26T12:58:42-03:00",
@@ -7386,7 +7385,7 @@
   },
   "20261226-120520-k-e02": {
    "id": "20261226-120520-k-e02",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-26T12:08:27-03:00",
    "programado": "2026-12-26T16:30:00-03:00",
    "hora": "16:30",
@@ -7411,7 +7410,7 @@
    "caption_fb": "Cobrá por recomendar algo que a tu gente le sirve 👇\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261226120520\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#trabajo #recomendaciones #argentina #ganardinero #jujuy",
    "link": "https://nexsal.com.ar/embajadores?src=w-r261226120520",
    "ciudad": "Jujuy",
-   "trial": true,
+   "trial": false,
    "musica": "slick.mp3",
    "brazos": [
     [
@@ -7463,7 +7462,14 @@
    "asset_ig": "20261226-120520-k-e02-ig.mp4",
    "previa": "20261226-120520-k-e02-c01397dd43c0.mp4",
    "issue": 45,
-   "asset": "20261226-120520-k-e02.mp4"
+   "asset": "20261226-120520-k-e02.mp4",
+   "publicado": "2026-12-26T16:58:30-03:00",
+   "media_id": "18073875653716476",
+   "permalink": "https://www.instagram.com/reel/DhbKDfSN5eJ/",
+   "etiqueta_ia": true,
+   "facebook_id": "29522052217446214",
+   "youtube_id": "fafrFNWRnzo",
+   "youtube_publicado": "2026-12-26T16:58:39-03:00"
   }
  },
  "brazos": {
@@ -9220,7 +9226,7 @@
    "gana": "em-02"
   }
  ],
- "trial_no_disponible": "2026-12-26T12:58:42-03:00",
+ "trial_no_disponible": "2026-12-26T16:58:30-03:00",
  "aprendizaje_v2": "2026-12-25T11:21:40-03:00",
  "avatares_usados": [
   "06-vacaciones-cafe"
