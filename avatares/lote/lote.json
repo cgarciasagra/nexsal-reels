@@ -1,5 +1,29 @@
 [
  {
+  "id": "K-C-v01-rv1-laura-neutra",
+  "guion": "K-C-v01-rv1",
+  "publico": "vendedor",
+  "base": "laura-neutra",
+  "voz": "mujer",
+  "duracion": 6.411,
+  "frases": [
+   {
+    "clave": "k-v01",
+    "texto": "¿Estás buscando *trabajo*?",
+    "texto_partes": "¿Estás buscando *trabajo*?",
+    "t0": 0.15,
+    "t1": 1.717
+   },
+   {
+    "clave": "k-rv1",
+    "texto": "Sumate a NexSal: vendés prepagas y *cobrás por cada afiliación.*",
+    "texto_partes": "Sumate a NexSal: | vendés prepagas | y *cobrás por cada afiliación.*",
+    "t0": 1.877,
+    "t1": 6.161
+   }
+  ]
+ },
+ {
   "id": "K-C-v01-rv1-laura-oficina",
   "guion": "K-C-v01-rv1",
   "publico": "vendedor",
