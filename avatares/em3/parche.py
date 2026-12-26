@@ -1,0 +1,27 @@
+"""Paso 2: arma /content/echomimic_v3/correr_nx.py a partir de infer_flash.py, adaptado a la T4 gratis:
+- usa los vectores de texto ya calculados (sin cargar el T5 de 11 GB),
+- todo en float16 (la T4 no tiene bfloat16 rápido)."""
+import re
+src = open("/content/echomimic_v3/infer_flash.py", encoding="utf-8").read()
+src = src.replace("import decord\n", "")
+ini = src.index("    # Get Text encoder")
+fin = src.index("    text_encoder = text_encoder.eval()") + len("    text_encoder = text_encoder.eval()")
+src = src[:ini] + '''    # Texto ya codificado (texto.py)
+    _EMB = torch.load(os.environ["NX_EMB"], map_location="cpu")
+    class _TextoFijo(torch.nn.Module):
+        def __init__(self, dt):
+            super().__init__(); self.p = torch.nn.Parameter(torch.zeros(1, dtype=dt), requires_grad=False)
+        @property
+        def dtype(self): return self.p.dtype
+        @property
+        def device(self): return self.p.device
+    text_encoder = _TextoFijo(weight_dtype)''' + src[fin:]
+src = src.replace("        sample = pipeline(\n            prompt, \n",
+    "        sample = pipeline(\n            prompt, \n"
+    "            prompt_embeds=[e.to(device, weight_dtype) for e in _EMB['pos']],\n"
+    "            negative_prompt_embeds=[e.to(device, weight_dtype) for e in _EMB['neg']],\n")
+s1 = '        print(f"missing keys: {len(m)}, unexpected keys: {len(u)}")\n'
+src = src.replace(s1, s1 + "        del state_dict; import gc; gc.collect()\n", 1)
+assert "_EMB['neg']" in src and "_TextoFijo" in src
+open("/content/echomimic_v3/correr_nx.py", "w", encoding="utf-8").write(src)
+print("✅ correr_nx.py listo")
