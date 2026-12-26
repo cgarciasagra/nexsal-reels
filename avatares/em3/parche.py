@@ -35,6 +35,8 @@ src = src.replace("    clip_image_encoder = clip_image_encoder.eval()",
 src = src.replace("import torch\n", "import torch\n_tl = torch.load\ntorch.load = lambda *a, **k: _tl(*a, **{'mmap': True, 'weights_only': False, **k})\n", 1)
 src = src.replace("    clip_image_encoder = CLIPModel.from_pretrained(", "    torch.set_default_dtype(torch.float16)\n    clip_image_encoder = CLIPModel.from_pretrained(", 1)
 src = src.replace("clip_image_encoder.to('cuda').eval();", "clip_image_encoder.to('cuda').eval(); torch.set_default_dtype(torch.float32);", 1)
+src = src.replace("    pipeline.to(device=device)\n", "    pipeline.to(device=device)\n    pipeline.check_inputs = lambda *a, **k: None\n", 1)
+assert "check_inputs = lambda" in src
 assert "set_default_dtype(torch.float32)" in src and "_tl(*a" in src
 assert "assign=True)" in src and "device='cuda')" in src and "clip_image_encoder.to('cuda')" in src
 assert "_EMB['neg']" in src and "_TextoFijo" in src
