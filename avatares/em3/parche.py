@@ -31,6 +31,11 @@ src = src.replace("        m, u = transformer.load_state_dict(state_dict, strict
     "        print('parametros sin datos:', [n for n, p in transformer.named_parameters() if p.is_meta][:5])\n", 1)
 src = src.replace("    clip_image_encoder = clip_image_encoder.eval()",
     "    clip_image_encoder = clip_image_encoder.to('cuda').eval(); import gc; gc.collect(); torch.cuda.empty_cache()", 1)
+# torch.load sin cargar todo en RAM, y CLIP armado directo en float16
+src = src.replace("import torch\n", "import torch\n_tl = torch.load\ntorch.load = lambda *a, **k: _tl(*a, **{'mmap': True, 'weights_only': False, **k})\n", 1)
+src = src.replace("    clip_image_encoder = CLIPModel.from_pretrained(", "    torch.set_default_dtype(torch.float16)\n    clip_image_encoder = CLIPModel.from_pretrained(", 1)
+src = src.replace("clip_image_encoder.to('cuda').eval();", "clip_image_encoder.to('cuda').eval(); torch.set_default_dtype(torch.float32);", 1)
+assert "set_default_dtype(torch.float32)" in src and "_tl(*a" in src
 assert "assign=True)" in src and "device='cuda')" in src and "clip_image_encoder.to('cuda')" in src
 assert "_EMB['neg']" in src and "_TextoFijo" in src
 open("/content/echomimic_v3/correr_nx.py", "w", encoding="utf-8").write(src)
