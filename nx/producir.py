@@ -581,7 +581,7 @@ def main():
         guardar_estado(est)
         log("Reel de prueba con frases elegidas:", ", ".join(frases))
         return hechos
-    # 25/12: reels con avatar primero (cada video una sola vez): los terminados en avatares/listos/ (uno por día)
+    # 25/12: reels con avatar primero (26/12: los listos se repiten en rueda si no hay nuevos): los terminados en avatares/listos/ (uno por día)
     # y los de labios sincronizados en avatares/sincronizados/, hasta "avatares_por_dia". Si no hay, salen los de fotos.
     from . import avatar
     por_dia = c.get("avatares_por_dia", 3)

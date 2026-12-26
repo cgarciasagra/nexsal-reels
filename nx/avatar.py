@@ -6,8 +6,9 @@ Videos de avatar (HeyGen + voz de ElevenLabs) ya terminados: acomodados a 9:16, 
 y la tarjeta final a la altura del pecho (la cara no se tapa nunca). Se guardan en avatares/listos/ como NOMBRE.mp4
 con un NOMBRE.json al lado: {"publico": "vendedor|embajador|cliente", "titulo": "...", "voz": "mujer|hombre", "guion": "..."}.
 
-La producción diaria mete como mucho UN avatar por día entre los reels de imágenes, cada video una sola vez
-(repetirlo sería contenido duplicado). Llevan el brazo ["formato", "avatar"], así el aprendizaje compara avatar contra fotos.
+La producción diaria mete como mucho UN avatar por día entre los reels de imágenes. 26/12: primero los que nunca
+salieron; cuando se usaron todos, se repiten en rueda (el que hace más tiempo que no sale), con un retoque leve de
+color y grano para que no sea el archivo idéntico, hasta que haya videos nuevos. Llevan el brazo ["formato", "avatar"], así el aprendizaje compara avatar contra fotos.
 """
 import os, re, json, shutil, subprocess
 from .comun import RAIZ, iso, log
@@ -175,12 +176,25 @@ def registrar_sincronizado(c, est, nombre, hora, dt, salida):
     return rid
 
 
-def disponibles(est):
-    usados = set(est.get("avatares_usados", []))
+def _todos():
     if not os.path.isdir(CARPETA):
         return []
-    return sorted(f[:-4] for f in os.listdir(CARPETA) if f.endswith(".mp4") and f[:-4] not in usados
-                  and os.path.exists(os.path.join(CARPETA, f[:-4] + ".json")))
+    return sorted(f[:-4] for f in os.listdir(CARPETA) if f.endswith(".mp4") and os.path.exists(os.path.join(CARPETA, f[:-4] + ".json")))
+
+
+def disponibles(est):
+    """Los que nunca salieron primero; si ya salieron todos, en rueda: el que hace más tiempo que no sale."""
+    usados = est.get("avatares_usados", [])
+    todos = _todos()
+    nuevos = [n for n in todos if n not in usados]
+    if nuevos:
+        return nuevos
+    ultimo = {n: i for i, n in enumerate(usados)}          # posición de la última vez que salió
+    return sorted(todos, key=lambda n: ultimo.get(n, -1))
+
+
+def veces_usado(est, nombre):
+    return est.get("avatares_usados", []).count(nombre)
 
 
 def hay_avatar_el_dia(est, fecha):
@@ -194,7 +208,15 @@ def registrar(c, est, nombre, hora, dt, salida):
     rid = dt.strftime("%Y%m%d-%H%M%S") + "-av-" + nombre[:20]
     os.makedirs(salida, exist_ok=True)
     mp4 = os.path.join(salida, rid + ".mp4")
-    shutil.copy(os.path.join(CARPETA, nombre + ".mp4"), mp4)
+    vez = veces_usado(est, nombre)
+    if vez == 0:
+        shutil.copy(os.path.join(CARPETA, nombre + ".mp4"), mp4)
+    else:
+        # repetición: retoque leve de color y grano distinto cada vez, sin recortar (arriba está la barra y abajo el aviso de IA)
+        b, sat, ct = ((0.012, 1.04, 1.02), (-0.01, 1.06, 1.0), (0.006, 0.97, 1.03), (-0.006, 1.02, 0.98))[vez % 4]
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(CARPETA, nombre + ".mp4"), "-vf",
+                        "eq=brightness=%.3f:saturation=%.2f:contrast=%.2f,noise=alls=2:allf=t,format=yuv420p" % (b, sat, ct),
+                        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-c:a", "copy", "-movflags", "+faststart", mp4], check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "0.3", "-i", mp4, "-frames:v", "1", "-q:v", "3", mp4[:-4] + ".jpg"], check=False)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp4],
                                capture_output=True, text=True).stdout.strip() or 0)
@@ -213,5 +235,5 @@ def registrar(c, est, nombre, hora, dt, salida):
         "brazos": brazos, "guion_avatar": meta.get("guion", ""), "avatar": nombre,
     }
     est.setdefault("avatares_usados", []).append(nombre)
-    log("Reel con avatar %s (%s, %.1fs) para las %s" % (rid, meta.get("titulo", nombre), dur, hora))
+    log("Reel con avatar %s (%s, %.1fs, vez %d) para las %s" % (rid, meta.get("titulo", nombre), dur, vez + 1, hora))
     return rid
