@@ -586,7 +586,8 @@ def main():
     from . import avatar
     por_dia = c.get("avatares_por_dia", 3)
     quedan = []
-    for hora, dt in huecos:
+    # 26/12: el avatar va en el último horario del día (21:30): nada lo pisa después hasta el día siguiente
+    for hora, dt in sorted(huecos, key=lambda h: h[1], reverse=True):
         fecha = dt.date().isoformat()
         hecho = None
         try:
@@ -601,7 +602,7 @@ def main():
             hechos.append(hecho); guardar_estado(est)
         else:
             quedan.append((hora, dt))
-    huecos = quedan
+    huecos = sorted(quedan, key=lambda h: h[1])
     ab = c.get("ab_ganchos", {})
     # 18/12: si Instagram no deja publicar reels de prueba (cuenta con menos de 200 seguidores o fuera de recomendaciones),
     # los pares A/B salían como dos reels comunes casi iguales el mismo día: eso parece contenido repetido y baja el alcance.
