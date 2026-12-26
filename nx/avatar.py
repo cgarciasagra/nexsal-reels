@@ -72,6 +72,42 @@ def _spec_textos(item):
     return spec
 
 
+def _filtro_camara(item, spec):
+    """25/12: para que no canse ver siempre el mismo plano:
+    - acercamiento lento durante la pregunta,
+    - corte a primer plano cuando arranca la respuesta,
+    - una escena intercalada (~1,5 s) en el medio de la respuesta, con la foto que ilustra esa frase y un zoom suave,
+    - vuelta al avatar (plano casi completo) para el cierre con la tarjeta.
+    La cara del avatar está siempre al principio y al final."""
+    from . import fotos_escena
+    fr = item["frases"]
+    g1 = fr[0]["t1"]
+    r0, r1 = (fr[1]["t0"], fr[-1]["t1"]) if len(fr) > 1 else (g1, g1)
+    corte = None
+    if r1 - r0 >= 2.8:
+        a = round(r0 + 0.38 * (r1 - r0), 2)
+        corte = (a, round(a + min(1.6, 0.35 * (r1 - r0)), 2))
+    fin_primer_plano = corte[1] if corte else r1
+    z = ("if(lt(on/25,{g1}),1+0.05*(on/25)/{g1},if(lt(on/25,{f}),1.10,1.03))").format(g1=max(g1, 0.5), f=fin_primer_plano)
+    # el centro del acercamiento va a la altura de la cara (tercio superior), no al medio de la imagen
+    camara = ("[0:v]fps=25,scale=-2:1920,crop=1080:1920,setsar=1,tpad=stop_mode=clone:stop_duration=4,"
+              "zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih*0.3-(ih/zoom*0.3)':d=1:s=1080x1920:fps=25[v];").format(z=z)
+    foto = None
+    if corte:
+        clave = fr[1]["clave"]
+        g = fotos_escena.grupo_de(clave)
+        fotos = fotos_escena.disponibles(g) if g else []
+        if fotos:
+            import random
+            foto = os.path.join(MOTOR, random.choice(fotos))
+    if not foto:
+        return camara.replace("[v];", "[vc];"), []
+    a, b = corte
+    filtro = camara + ("[2:v]scale=1080:1920,setsar=1,zoompan=z='1+0.0016*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=25,"
+                       "setpts=PTS-STARTPTS+{a}/TB[ph];[v][ph]overlay=0:0:enable='between(t,{a},{b})':eof_action=pass[vc];").format(a=a, b=b)
+    return filtro, ["-loop", "1", "-t", "%.2f" % (b - a + 0.2), "-i", foto]
+
+
 def armar_video_sincronizado(item, entrada, destino, rid):
     """Agrega pregunta, subtítulos y tarjeta (motor/avatar.html) al video sincronizado y lo deja en 9:16."""
     from playwright.sync_api import sync_playwright
@@ -81,10 +117,9 @@ def armar_video_sincronizado(item, entrada, destino, rid):
     pagina = os.path.join(MOTOR, "_%s.html" % rid)
     open(pagina, "w", encoding="utf-8").write(open(os.path.join(MOTOR, "avatar.html"), encoding="utf-8").read().replace("__ID__", rid))
     fps, n = 25, int(spec["dur"] * 25)
-    cmd = ["ffmpeg", "-v", "error", "-y", "-i", entrada, "-f", "image2pipe", "-framerate", str(fps), "-i", "-",
-           "-filter_complex",
-           "[0:v]fps=25,scale=-2:1920,crop=1080:1920,setsar=1,tpad=stop_mode=clone:stop_duration=4[v];"
-           "[v][1:v]overlay=0:0:shortest=1,format=yuv420p[o];"
+    filtro, extra = _filtro_camara(item, spec)
+    cmd = ["ffmpeg", "-v", "error", "-y", "-i", entrada, "-f", "image2pipe", "-framerate", str(fps), "-i", "-"] + extra + [
+           "-filter_complex", filtro + "[vc][1:v]overlay=0:0:shortest=1,format=yuv420p[o];"
            "[0:a]apad,atrim=0:%.2f,loudnorm=I=-14:TP=-1.5:LRA=11[a]" % spec["dur"],
            "-map", "[o]", "-map", "[a]", "-t", "%.2f" % spec["dur"], "-c:v", "libx264", "-preset", "medium", "-crf", "19",
            "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", destino]
