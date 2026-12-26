@@ -7121,7 +7121,7 @@
   },
   "20261226-193000-av-experiencia-laura": {
    "id": "20261226-193000-av-experiencia-laura",
-   "estado": "aprobado",
+   "estado": "descartado",
    "creado": "2026-12-25T12:39:08-03:00",
    "programado": "2026-12-26T19:30:00-03:00",
    "hora": "19:30",
@@ -7168,7 +7168,8 @@
    "avatar": "experiencia-laura",
    "previa": "20261226-193000-av-experiencia-laura-a062d460435f.mp4",
    "issue": 41,
-   "asset": "20261226-193000-av-experiencia-laura.mp4"
+   "asset": "20261226-193000-av-experiencia-laura.mp4",
+   "motivo": "reemplazado por el avatar de vacaciones (pedido del 26/12)"
   },
   "20261226-054655-k-c06": {
    "id": "20261226-054655-k-c06",
@@ -9043,7 +9044,5 @@
  ],
  "trial_no_disponible": "2026-12-18T22:30:18-03:00",
  "aprendizaje_v2": "2026-12-25T11:21:40-03:00",
- "avatares_usados": [
-  "experiencia-laura"
- ]
+ "avatares_usados": []
 }

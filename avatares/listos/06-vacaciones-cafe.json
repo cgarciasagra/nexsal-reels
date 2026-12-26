@@ -2,5 +2,6 @@
  "publico": "vendedor",
  "titulo": "Vacaciones con la comisión (avatar café)",
  "voz": "mujer",
- "guion": "Agarré a mis compañeros de trabajo, los pasé a una prepaga mejor, no pusieron un peso extra... y con lo que me quedó de comisión, me voy de vacaciones."
+ "guion": "Agarré a mis compañeros de trabajo, los pasé a una prepaga mejor, no pusieron un peso extra... y con lo que me quedó de comisión, me voy de vacaciones.",
+ "prioridad": 10
 }

@@ -182,13 +182,21 @@ def _todos():
     return sorted(f[:-4] for f in os.listdir(CARPETA) if f.endswith(".mp4") and os.path.exists(os.path.join(CARPETA, f[:-4] + ".json")))
 
 
+def _meta(nombre):
+    try:
+        return json.load(open(os.path.join(CARPETA, nombre + ".json"), encoding="utf-8"))
+    except Exception:
+        return {}
+
+
 def disponibles(est):
     """Los que nunca salieron primero; si ya salieron todos, en rueda: el que hace más tiempo que no sale."""
     usados = est.get("avatares_usados", [])
     todos = _todos()
     nuevos = [n for n in todos if n not in usados]
     if nuevos:
-        return nuevos
+        # "prioridad" en el .json adelanta un video nuevo (más alto sale antes)
+        return sorted(nuevos, key=lambda n: -_meta(n).get("prioridad", 0))
     ultimo = {n: i for i, n in enumerate(usados)}          # posición de la última vez que salió
     return sorted(todos, key=lambda n: ultimo.get(n, -1))
 
