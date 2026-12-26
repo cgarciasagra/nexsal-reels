@@ -6947,7 +6947,6 @@
    ],
    "duracion_ig": 8.33,
    "asset_ig": "20261225-111234-k-c01-ig.mp4",
-   "previa": "20261225-111234-k-c01-34fbac65ee42.mp4",
    "issue": 39,
    "asset": "20261225-111234-k-c01.mp4",
    "publicado": "2026-12-25T19:59:34-03:00",
@@ -6960,7 +6959,7 @@
   },
   "20261225-111507-k-v04": {
    "id": "20261225-111507-k-v04",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-25T11:17:46-03:00",
    "programado": "2026-12-25T21:30:00-03:00",
    "hora": "21:30",
@@ -7037,7 +7036,14 @@
    "asset_ig": "20261225-111507-k-v04-ig.mp4",
    "previa": "20261225-111507-k-v04-b029ee9b196f.mp4",
    "issue": 40,
-   "asset": "20261225-111507-k-v04.mp4"
+   "asset": "20261225-111507-k-v04.mp4",
+   "publicado": "2026-12-25T22:33:00-03:00",
+   "media_id": "17984837286159172",
+   "permalink": "https://www.instagram.com/reel/DhZLiAWB4bv/",
+   "etiqueta_ia": true,
+   "facebook_id": "2115610189152827",
+   "youtube_id": "axAqNj6f318",
+   "youtube_publicado": "2026-12-25T22:33:14-03:00"
   },
   "20261226-193000-av-experiencia-laura": {
    "id": "20261226-193000-av-experiencia-laura",
