@@ -34,6 +34,9 @@ def _lote():
 
 def sincronizados(est):
     """Videos con labios sincronizados que todavía no salieron (cada uno una sola vez)."""
+    from .comun import cfg
+    if not cfg().get("usar_sincronizados", True):
+        return []
     usados = set(est.get("avatares_usados", []))
     lote = _lote()
     if not os.path.isdir(SINCRO):

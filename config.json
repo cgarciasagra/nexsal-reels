@@ -240,5 +240,7 @@
   "aviso_ia": "🤖 Imágenes y voz creadas con IA.",
   "aviso_ia_video": "Imágenes y voz creadas con IA",
   "avatares_por_dia": 3,
-  "_avatares": "25/12: los reels con avatar salen primero (cada video una sola vez); si no quedan, salen los de fotos. avatares_por_dia = cuántos de los reels del día pueden ser avatar."
+  "_avatares": "25/12: los reels con avatar salen primero (cada video una sola vez); si no quedan, salen los de fotos. avatares_por_dia = cuántos de los reels del día pueden ser avatar.",
+  "usar_sincronizados": false,
+  "_usar_sincronizados": "25/12: los videos con labios sincronizados por LatentSync se ven desfasados (el video base ya habla otro texto). Quedan apagados hasta tener videos base sin hablar."
 }
