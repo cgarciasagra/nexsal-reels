@@ -7668,7 +7668,7 @@
   },
   "20261227-054736-k-c02": {
    "id": "20261227-054736-k-c02",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-27T05:50:06-03:00",
    "programado": "2026-12-27T12:30:00-03:00",
    "hora": "12:30",
@@ -7741,7 +7741,14 @@
    "asset_ig": "20261227-054736-k-c02-ig.mp4",
    "previa": "20261227-054736-k-c02-9fa4363e20d6.mp4",
    "issue": 47,
-   "asset": "20261227-054736-k-c02.mp4"
+   "asset": "20261227-054736-k-c02.mp4",
+   "publicado": "2026-12-27T12:59:37-03:00",
+   "media_id": "18127123955050739",
+   "permalink": "https://www.instagram.com/reel/DhdTfqTsmmp/",
+   "etiqueta_ia": true,
+   "facebook_id": "1227112443082658",
+   "youtube_id": "uCGH4xgQA24",
+   "youtube_publicado": "2026-12-27T12:59:50-03:00"
   },
   "20261227-055008-k-e01": {
    "id": "20261227-055008-k-e01",
