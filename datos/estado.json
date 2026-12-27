@@ -7334,7 +7334,7 @@
   },
   "20261226-213000-av-06-vacaciones-cafe": {
    "id": "20261226-213000-av-06-vacaciones-cafe",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-26T12:05:18-03:00",
    "programado": "2026-12-26T21:30:00-03:00",
    "hora": "21:30",
@@ -7381,7 +7381,14 @@
    "avatar": "06-vacaciones-cafe",
    "previa": "20261226-213000-av-06-vacaciones-cafe-ac029b94cd7c.mp4",
    "issue": 44,
-   "asset": "20261226-213000-av-06-vacaciones-cafe.mp4"
+   "asset": "20261226-213000-av-06-vacaciones-cafe.mp4",
+   "publicado": "2026-12-26T22:33:04-03:00",
+   "media_id": "18437998657147643",
+   "permalink": "https://www.instagram.com/reel/DhbwVo5SdzD/",
+   "etiqueta_ia": true,
+   "facebook_id": "2271879270060083",
+   "youtube_id": "Af1FucfwRck",
+   "youtube_publicado": "2026-12-26T22:33:13-03:00"
   },
   "20261226-120520-k-e02": {
    "id": "20261226-120520-k-e02",
