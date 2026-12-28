@@ -7617,7 +7617,7 @@
   },
   "20261227-213000-av-07-sueldo-mujer": {
    "id": "20261227-213000-av-07-sueldo-mujer",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-27T05:47:34-03:00",
    "programado": "2026-12-27T21:30:00-03:00",
    "hora": "21:30",
@@ -7664,7 +7664,14 @@
    "avatar": "07-sueldo-mujer",
    "previa": "20261227-213000-av-07-sueldo-mujer-0c9837f643c4.mp4",
    "issue": 46,
-   "asset": "20261227-213000-av-07-sueldo-mujer.mp4"
+   "asset": "20261227-213000-av-07-sueldo-mujer.mp4",
+   "publicado": "2026-12-27T22:44:48-03:00",
+   "media_id": "18122898788332395",
+   "permalink": "https://www.instagram.com/reel/DheWfSUMVEB/",
+   "etiqueta_ia": true,
+   "facebook_id": "1037227535510245",
+   "youtube_id": "lp-aAabP7oQ",
+   "youtube_publicado": "2026-12-27T22:44:56-03:00"
   },
   "20261227-054736-k-c02": {
    "id": "20261227-054736-k-c02",
