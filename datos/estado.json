@@ -8077,6 +8077,211 @@
     "avg_ms": 2516,
     "_error": null
    }
+  },
+  "20261228-213000-av-08-prepaga-asesora": {
+   "id": "20261228-213000-av-08-prepaga-asesora",
+   "estado": "aprobado",
+   "creado": "2026-12-28T06:03:57-03:00",
+   "programado": "2026-12-28T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "cliente",
+   "estructura": "AV-08-prepaga-asesora",
+   "frases": [],
+   "variantes": [],
+   "combinacion": "AV-08-prepaga-asesora",
+   "duracion": 8.06,
+   "voz": "mujer",
+   "formato": "avatar",
+   "estilo": {
+    "formato": "avatar"
+   },
+   "caption": "¿Tu prepaga no te cubre nada? Cambiala 👇\n\nSi trabajás en blanco, tus aportes pueden cubrir todo o gran parte de tu plan. Cotizá en NexSal: la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico.\n\n👉 Cotizá gratis con tus aportes: nexsal.com.ar\n🔗 El link está en nuestro perfil 👆\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#salud #obrasocial #recibodesueldo #aportes",
+   "caption_fb": "¿Tu prepaga no te cubre nada? Cambiala 👇\n\nSi trabajás en blanco, tus aportes pueden cubrir todo o gran parte de tu plan. Cotizá en NexSal: la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico.\n\n👉 Cotizá gratis con tus aportes: https://nexsal.com.ar/?modo=afiliacion&src=w-f261228213000\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#salud #obrasocial #recibodesueldo #aportes",
+   "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261228213000",
+   "ciudad": null,
+   "trial": false,
+   "musica": null,
+   "brazos": [
+    [
+     "formato",
+     "avatar"
+    ],
+    [
+     "guion",
+     "AV-08-prepaga-asesora"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "cliente:mujer"
+    ]
+   ],
+   "guion_avatar": "¿Tu prepaga es impagable? Cotizá con nosotros en un minuto y te afiliás en el acto.",
+   "avatar": "08-prepaga-asesora",
+   "previa": "20261228-213000-av-08-prepaga-asesora-eb997159f1d8.mp4",
+   "issue": 49,
+   "asset": "20261228-213000-av-08-prepaga-asesora.mp4"
+  },
+  "20261228-060359-k-e04": {
+   "id": "20261228-060359-k-e04",
+   "estado": "aprobado",
+   "creado": "2026-12-28T06:06:24-03:00",
+   "programado": "2026-12-28T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "embajador",
+   "estructura": "F:k-e04+k-re2",
+   "frases": [
+    "k-e04",
+    "k-re2"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-e04+k-re2",
+   "duracion": 10.03,
+   "voz": "hombre",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Tus compañeros tienen recibo de sueldo? Esto te conviene 👇\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: nexsal.com.ar/embajadores\n🔗 El link está en nuestro perfil 👆\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#trabajo #recomendaciones #ingresoextra #argentina #tucuman",
+   "caption_fb": "¿Tus compañeros tienen recibo de sueldo? Esto te conviene 👇\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261228060359\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#trabajo #recomendaciones #ingresoextra #argentina #tucuman",
+   "link": "https://nexsal.com.ar/embajadores?src=w-r261228060359",
+   "ciudad": "Tucumán",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-e04-re2"
+    ],
+    [
+     "gancho",
+     "k-e04"
+    ],
+    [
+     "cuerpo",
+     "k-re2"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "embajador:hombre"
+    ],
+    [
+     "foto",
+     "img/escena/cobras/2.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/cobras/1.jpg"
+    ]
+   ],
+   "duracion_ig": 9.06,
+   "asset_ig": "20261228-060359-k-e04-ig.mp4",
+   "previa": "20261228-060359-k-e04-bdf47e2450fc.mp4",
+   "issue": 50,
+   "asset": "20261228-060359-k-e04.mp4"
+  },
+  "20261228-060626-k-c01": {
+   "id": "20261228-060626-k-c01",
+   "estado": "aprobado",
+   "creado": "2026-12-28T06:08:34-03:00",
+   "programado": "2026-12-28T16:30:00-03:00",
+   "hora": "16:30",
+   "publico": "cliente",
+   "estructura": "F:k-c01+k-rc2",
+   "frases": [
+    "k-c01",
+    "k-rc2"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-c01+k-rc2",
+   "duracion": 9.22,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Te cansaste de tu obra social? 😮‍💨\n\nCon NexSal accedés a la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n👉 Cotizá gratis con tus aportes: nexsal.com.ar\n🔗 El link está en nuestro perfil 👆\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#argentina #recibodesueldo #medicinaprepaga #prepaga #misiones",
+   "caption_fb": "¿Te cansaste de tu obra social? 😮‍💨\n\nCon NexSal accedés a la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n👉 Cotizá gratis con tus aportes: https://nexsal.com.ar/?modo=afiliacion&src=w-f261228060626\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#argentina #recibodesueldo #medicinaprepaga #prepaga #misiones",
+   "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261228060626",
+   "ciudad": "Misiones",
+   "trial": false,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-c01-rc2"
+    ],
+    [
+     "gancho",
+     "k-c01"
+    ],
+    [
+     "cuerpo",
+     "k-rc2"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "16:30"
+    ],
+    [
+     "voz",
+     "cliente:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/caro/6.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/desde-casa/2.jpg"
+    ]
+   ],
+   "duracion_ig": 8.33,
+   "asset_ig": "20261228-060626-k-c01-ig.mp4",
+   "previa": "20261228-060626-k-c01-6afeb1b5fa87.mp4",
+   "issue": 51,
+   "asset": "20261228-060626-k-c01.mp4"
   }
  },
  "brazos": {
@@ -8084,7 +8289,7 @@
    "12:30": {
     "ok": 5.9190000000000005,
     "mal": 6.481000000000001,
-    "usos": 15
+    "usos": 16
    },
    "19:30": {
     "ok": 5.2918,
@@ -8094,12 +8299,12 @@
    "21:30": {
     "ok": 4.960200000000001,
     "mal": 3.8398000000000008,
-    "usos": 15
+    "usos": 16
    },
    "16:30": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "gancho": {
@@ -8186,7 +8391,7 @@
    "k-e04": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "k-v03": {
     "ok": 0.0,
@@ -8246,7 +8451,7 @@
    "k-c01": {
     "ok": 0.226,
     "mal": 0.174,
-    "usos": 2
+    "usos": 3
    },
    "k-c02": {
     "ok": 0.0,
@@ -8490,7 +8695,7 @@
    "corto": {
     "ok": 5.9688,
     "mal": 5.031200000000001,
-    "usos": 23
+    "usos": 26
    },
    "largo": {
     "ok": 1.4558999999999997,
@@ -8651,7 +8856,7 @@
    "cliente:mujer": {
     "ok": 2.048,
     "mal": 1.752,
-    "usos": 6
+    "usos": 8
    },
    "cliente:hombre": {
     "ok": 1.3177,
@@ -8666,7 +8871,7 @@
    "embajador:hombre": {
     "ok": 3.0873000000000004,
     "mal": 3.3127,
-    "usos": 10
+    "usos": 11
    },
    "embajador:mujer": {
     "ok": 0.0,
@@ -9027,12 +9232,12 @@
    "foto": {
     "ok": 1.8167000000000002,
     "mal": 1.4833,
-    "usos": 18
+    "usos": 20
    },
    "avatar": {
     "ok": 0.1318,
     "mal": 0.0682,
-    "usos": 3
+    "usos": 4
    }
   },
   "cuerpo": {
@@ -9084,7 +9289,7 @@
    "k-rc2": {
     "ok": 0.23570000000000002,
     "mal": 0.1643,
-    "usos": 3
+    "usos": 4
    },
    "k-rv4": {
     "ok": 0.1153,
@@ -9104,7 +9309,7 @@
    "k-re2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "cierre": {
@@ -9161,7 +9366,7 @@
    "web-en-pantalla": {
     "ok": 0.9667,
     "mal": 0.8333,
-    "usos": 11
+    "usos": 13
    },
    "k-v01": {
     "ok": 0.0,
@@ -9338,7 +9543,7 @@
    "img/escena/cobras/2.jpg": {
     "ok": 0.1041,
     "mal": 0.0959,
-    "usos": 4
+    "usos": 5
    },
    "img/escena/invitacion/2.jpg": {
     "ok": 0.27949999999999997,
@@ -9368,7 +9573,7 @@
    "img/escena/cobras/1.jpg": {
     "ok": 0.38359999999999994,
     "mal": 0.3164,
-    "usos": 3
+    "usos": 4
    },
    "img/escena/asesor/7.jpg": {
     "ok": 0.268,
@@ -9413,12 +9618,12 @@
    "img/escena/caro/6.jpg": {
     "ok": 0.113,
     "mal": 0.087,
-    "usos": 1
+    "usos": 2
    },
    "img/escena/desde-casa/2.jpg": {
     "ok": 0.23570000000000002,
     "mal": 0.1643,
-    "usos": 3
+    "usos": 4
    },
    "img/escena/mayor/8.jpg": {
     "ok": 0.1153,
@@ -9665,7 +9870,7 @@
    "K-C-c01-rc2": {
     "ok": 0.113,
     "mal": 0.087,
-    "usos": 2
+    "usos": 3
    },
    "K-C-c02-rc1": {
     "ok": 0.0,
@@ -9795,9 +10000,14 @@
    "K-C-e04-re2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "AV-07-sueldo-mujer": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "AV-08-prepaga-asesora": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -9867,6 +10077,7 @@
  "aprendizaje_v2": "2026-12-25T11:21:40-03:00",
  "avatares_usados": [
   "06-vacaciones-cafe",
-  "07-sueldo-mujer"
+  "07-sueldo-mujer",
+  "08-prepaga-asesora"
  ]
 }
