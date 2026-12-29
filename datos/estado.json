@@ -8081,7 +8081,7 @@
    "id": "20261228-213000-av-08-prepaga-asesora",
    "estado": "aprobado",
    "creado": "2026-12-28T06:03:57-03:00",
-   "programado": "2026-12-28T21:30:00-03:00",
+   "programado": "2026-12-29T21:30:00-03:00",
    "hora": "21:30",
    "publico": "cliente",
    "estructura": "AV-08-prepaga-asesora",
@@ -8126,7 +8126,8 @@
    "avatar": "08-prepaga-asesora",
    "previa": "20261228-213000-av-08-prepaga-asesora-eb997159f1d8.mp4",
    "issue": 49,
-   "asset": "20261228-213000-av-08-prepaga-asesora.mp4"
+   "asset": "20261228-213000-av-08-prepaga-asesora.mp4",
+   "nota_dueno": "28/12 23:15: el dueño pidió que salga recién mañana (hoy publicó su propio video)."
   },
   "20261228-060359-k-e04": {
    "id": "20261228-060359-k-e04",
