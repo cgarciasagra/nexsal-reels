@@ -35,8 +35,12 @@ jobs:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      PREVIAS_TOKEN: ${{ secrets.PREVIAS_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+      - name: Traer la memoria más nueva
+        # 28/12: una tarea que quedó en cola arranca con el commit de cuando se pidió; sin esto, podía volver a publicar un reel que otra tarea ya había publicado
+        run: git fetch --depth 1 origin "$GITHUB_REF_NAME" && git reset --hard FETCH_HEAD || true
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
