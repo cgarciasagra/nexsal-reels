@@ -8291,7 +8291,7 @@
   },
   "20261228-232500-yo-propio": {
    "id": "20261228-232500-yo-propio",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-28T23:25:00-03:00",
    "programado": "2026-12-28T23:25:00-03:00",
    "hora": "23:25",
@@ -8314,7 +8314,14 @@
    "musica": null,
    "brazos": [],
    "sin_ia": true,
-   "nota_dueno": "28/12: video real del dueño (yo_editado.mp4), publicado sin etiqueta ni aviso de IA."
+   "nota_dueno": "28/12: video real del dueño (yo_editado.mp4), publicado sin etiqueta ni aviso de IA.",
+   "publicado": "2026-12-28T23:29:54-03:00",
+   "media_id": "17975725961960861",
+   "permalink": "https://www.instagram.com/reel/DhhAbo4R7NN/",
+   "etiqueta_ia": null,
+   "facebook_id": "1838323104111700",
+   "youtube_id": "JC8ZgHLnA2o",
+   "youtube_publicado": "2026-12-28T23:30:06-03:00"
   }
  },
  "brazos": {
