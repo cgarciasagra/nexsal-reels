@@ -12,7 +12,7 @@ on:
       tarea:
         description: "¿Qué hacer?"
         type: choice
-        options: [diagnostico, producir, publicar, medir, comentarios, fotos]
+        options: [diagnostico, producir, publicar, medir, comentarios, fotos, ordenes]
         default: diagnostico
       cantidad:
         description: "Producir: cuántos reels (vacío = los que tocan hoy) · Fotos: cuántas fotos (vacío = config)"
@@ -70,12 +70,14 @@ jobs:
           fi
       - name: Ejecutar
         run: |
+          python -m nx.ordenes || echo "No se pudieron aplicar las órdenes del panel (sigue la tarea igual)"   # 29/12: cambios hechos en nexsal.com.ar/reels-panel
           case "${{ steps.t.outputs.tarea }}" in
             producir)    (python -m nx.cortar_voces || true) && (python -m nx.fotos_escena revisar || true) && (python -m nx.fotos_escena generar || true) && python -m nx.producir ${{ github.event.inputs.cantidad }} && python -m nx.publicar subir ;;
             publicar)    (python -m nx.fotos_escena revisar || true) && python -m nx.publicar publicar ;;
             fotos)       (python -m nx.fotos_escena revisar || true) && python -m nx.fotos_escena generar "${{ github.event.inputs.cantidad || '60' }}" ;;
             medir)       python -m nx.medir ;;
             comentarios) python -m nx.comentarios ;;
+            ordenes)     python -m nx.publicar publicar ;;   # 29/12: el panel la lanza al pedir «publicar ya»
             *)           python -m nx.diagnostico ;;
           esac
       - name: Guardar memoria del sistema

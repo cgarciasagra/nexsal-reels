@@ -187,3 +187,13 @@ Podés ver el consumo en GitHub → Settings → Billing.
 El sistema te abre un Issue con la etiqueta **aviso** explicando qué pasó y cómo arreglarlo.
 Lo más común: Meta invalida el permiso (por ejemplo, si cambiás la contraseña de Facebook). Se arregla generando un token nuevo
 en el Explorador de la API Graph (app Nexsal Reels), extendiéndolo en el Depurador de token y pegándolo en el secret `META_USER_TOKEN`.
+
+## Panel «Reels del día» (29/12/2026)
+Página: **https://nexsal.com.ar/reels-panel** (entra con el usuario y la contraseña del Administrador).
+- Muestra lo que sale hoy, mañana y pasado en Instagram, Facebook y YouTube, con el texto exacto de cada red y la vista previa del video.
+- Cada reel en cola se puede **cambiar por un video propio**, pasar a mañana, publicar ya, descartar o editar sus textos.
+- Al cargar un video propio: revisa formato, duración y peso; lo sube al release `videos`; la IA de Cloudflare lo escucha (Whisper) y arma gancho, texto de Instagram y Facebook, título, descripción y etiquetas de YouTube, y marca los montos para verificar con el cotizador. Todo se puede corregir antes de confirmar.
+- Opciones por reel: con o sin etiqueta de IA (`sin_ia`), en qué redes sale (`redes`), portada (`portada_ms`).
+- El panel nunca toca `datos/estado.json`: deja pedidos en `datos/ordenes/` y `nx/ordenes.py` los aplica al principio de cada tarea (cada 30 min de 9 a 24 h). «Publicar ya» lanza la tarea `ordenes`.
+- Lo que hace cada pedido queda en `estado["ordenes_log"]` y se ve en el panel («Últimos cambios aplicados»).
+- Configuración en Cloudflare (Pages → nexo-salud): secreto `REELS_GH_TOKEN` (token de GitHub de este repo con Contents y Actions en lectura y escritura) y binding **Workers AI** con el nombre `AI`.

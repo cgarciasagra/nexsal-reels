@@ -73,6 +73,12 @@ def textos_youtube(r, cfg):
     titulo = re.sub(r"[\U0001F000-\U0001FFFF\u2600-\u27BF\uFE0F\u200D]", "", primera).strip()
     titulo = titulo or cfg.get("marca_" + r.get("publico", "cliente"), "NexSal")
     tags = re.findall(r"#(\w+)", desc)
+    if r.get("yt_titulo"):    # 29/12: textos propios armados en el panel
+        titulo = r["yt_titulo"]
+    if r.get("yt_desc"):
+        desc = r["yt_desc"]
+    if r.get("yt_tags"):
+        tags = [t.lstrip("#") for t in r["yt_tags"]]
     extra = (cfg.get("youtube") or {}).get("pie_descripcion")
     if extra:
         desc += "\n\n" + extra

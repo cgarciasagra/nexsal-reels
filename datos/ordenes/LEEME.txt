@@ -1,0 +1,1 @@
+# Acá el panel (nexsal.com.ar/reels-panel) deja los pedidos; el sistema los aplica y los borra.

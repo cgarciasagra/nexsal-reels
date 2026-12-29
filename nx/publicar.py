@@ -249,7 +249,7 @@ def publicar_listos():
         log("Publicación en pausa (config.json → \"publicacion_pausada\": true): los reels nuevos esperan tu OK."); return
     margen = ahora() + datetime.timedelta(minutes=20)
     listos = sorted([r for r in est["reels"].values() if r["estado"] == "aprobado" and desde_iso(r["programado"]) <= margen],
-                    key=lambda r: r["programado"])
+                    key=lambda r: (not r.get("ya"), r["programado"]))   # 29/12: «publicar ya» del panel va primero
     if not listos:
         log("Nada para publicar ahora."); return
     try:
@@ -277,7 +277,7 @@ def publicar_listos():
             if r.get("caption_fb"):
                 r["caption_fb"] = textos.con_aviso(r["caption_fb"], c)
         try:
-            res = meta.publicar_instagram(local_ig, r["caption"], tok, trial=r.get("trial", False), ia=ia, thumb_ms=400)
+            res = meta.publicar_instagram(local_ig, r["caption"], tok, trial=r.get("trial", False), ia=ia, thumb_ms=int(r.get("portada_ms") or 400))   # 29/12: portada elegida en el panel
             if r.get("trial") and not res["trial"]:
                 # Instagram no deja publicar reels de prueba en esta cuenta: se avisa UNA vez y se deja de pedir por 7 días
                 if not est.get("trial_no_disponible"):
@@ -299,13 +299,14 @@ def publicar_listos():
                               "desde el 2/12/2026 Meta deja de recomendar reels con personas o voces hechas con IA. El aviso sigue "
                               "en el texto y dentro del video." % (res.get("permalink") or r["id"]))
                 est["aviso_etiqueta_ia"] = iso()
-            if c["meta"]["publicar_en_facebook"]:
+            if c["meta"]["publicar_en_facebook"] and (r.get("redes") or {}).get("fb", True):   # 29/12: el panel puede sacar Facebook o YouTube
                 try:
                     fb = meta.publicar_facebook(local, r.get("caption_fb") or textos.caption_facebook(r["caption"], r["id"]), tok, ia=ia)
                     r["facebook_id"] = fb["id"]
                 except meta.ErrorMeta as e:
                     log("Facebook falló (Instagram sí salió):", e)
-            _publicar_youtube(r, local, c, est)
+            if (r.get("redes") or {}).get("yt", True):
+                _publicar_youtube(r, local, c, est)
             if r.get("issue"):
                 links = [res.get("permalink") or res["id"]]
                 if r.get("youtube_id"):
