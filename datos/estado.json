@@ -8288,6 +8288,33 @@
    "issue": 51,
    "asset": "20261228-060626-k-c01.mp4",
    "descartado_por": "repetido"
+  },
+  "20261228-232500-yo-propio": {
+   "id": "20261228-232500-yo-propio",
+   "estado": "aprobado",
+   "creado": "2026-12-28T23:25:00-03:00",
+   "programado": "2026-12-28T23:25:00-03:00",
+   "hora": "23:25",
+   "publico": "cliente",
+   "estructura": "PROPIO",
+   "frases": [],
+   "variantes": [],
+   "combinacion": "PROPIO-yo-editado",
+   "duracion": 38.8,
+   "voz": "dueño",
+   "formato": "propio",
+   "estilo": {
+    "formato": "propio"
+   },
+   "caption": "¿Te dijeron que las prepagas son imposibles de pagar? 👀\nMirá estos 3 ejemplos con los aportes del recibo de sueldo:\n\n👩‍👧 Mujer de 35 + hija de 2 · aporte de $40.000 → paga solo $18.300 de diferencia por un plan premium\n👨‍👩‍👧 Matrimonio de 45 y 40 + hija de 2 · sueldo de $2.100.000 → paga solo $28.300\n👨 Hombre de 45 · aporte de $50.000 → no paga nada por el mejor plan\n\nSi trabajás en blanco, tus aportes pueden cubrir todo o gran parte de tu prepaga.\n\n📩 Mandame PREPAGA por privado y te paso tu cotización\n🔗 O cotizá gratis en el link del perfil\n\nValores de diciembre 2026 · Plan Roble de MepLife, zona interior. Se confirman con tu recibo de sueldo.\n\n#prepaga #obrasocial #recibodesueldo #aportes #salud #tucuman",
+   "caption_fb": "¿Te dijeron que las prepagas son imposibles de pagar? 👀\nMirá estos 3 ejemplos con los aportes del recibo de sueldo:\n\n👩‍👧 Mujer de 35 + hija de 2 · aporte de $40.000 → paga solo $18.300 de diferencia por un plan premium\n👨‍👩‍👧 Matrimonio de 45 y 40 + hija de 2 · sueldo de $2.100.000 → paga solo $28.300\n👨 Hombre de 45 · aporte de $50.000 → no paga nada por el mejor plan\n\nSi trabajás en blanco, tus aportes pueden cubrir todo o gran parte de tu prepaga.\n\n👉 Cotizá gratis en un minuto: https://nexsal.com.ar/?modo=afiliacion&src=w-f261228232500\n📩 O mandame PREPAGA por Messenger\n\nValores de diciembre 2026 · Plan Roble de MepLife, zona interior. Se confirman con tu recibo de sueldo.\n\n#prepaga #obrasocial #recibodesueldo #aportes",
+   "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261228232500",
+   "ciudad": null,
+   "trial": false,
+   "musica": null,
+   "brazos": [],
+   "sin_ia": true,
+   "nota_dueno": "28/12: video real del dueño (yo_editado.mp4), publicado sin etiqueta ni aviso de IA."
   }
  },
  "brazos": {

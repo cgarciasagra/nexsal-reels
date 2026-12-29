@@ -172,7 +172,7 @@ def _subir_youtube(r, local, c, est):
         return
     try:
         titulo, desc, tags = textos.textos_youtube(r, c)
-        r["youtube_id"] = youtube.subir(local, titulo, desc, tags)
+        r["youtube_id"] = youtube.subir(local, titulo, desc, tags, sintetico=False if r.get("sin_ia") else None)
         r["youtube_publicado"] = iso()
         lista = (c.get("youtube", {}).get("listas") or {}).get(r.get("publico"))
         if lista:
@@ -214,7 +214,7 @@ def limpiar_cola(est, c=None):
         from .formato_foto import GUIONES
         revisados = {tuple(v) for v in GUIONES.values()}
         for r in est["reels"].values():
-            if r["estado"] not in ("pendiente", "aprobado") or r.get("formato") == "avatar":   # 25/12: los avatares no se filtran por guion
+            if r["estado"] not in ("pendiente", "aprobado") or r.get("formato") in ("avatar", "propio"):   # 25/12: los avatares no se filtran por guion · 28/12: ni los videos propios del dueño
                 continue
             if r.get("formato") != "foto":
                 _descartar(r, "formato anterior", "🗑️ Descartado: es del formato anterior (se rehízo el formato de raíz el 18/12).")
@@ -271,11 +271,13 @@ def publicar_listos():
             cand = os.path.join(SALIDA, r["asset_ig"])
             if os.path.exists(cand) or (github.activo() and github.bajar_asset(r["asset_ig"], cand)):
                 local_ig = cand
-        r["caption"] = textos.con_aviso(r["caption"], c)
-        if r.get("caption_fb"):
-            r["caption_fb"] = textos.con_aviso(r["caption_fb"], c)
+        ia = c["meta"]["marcar_como_ia"] and not r.get("sin_ia")   # 28/12: «sin_ia» = video real del dueño (sin etiqueta ni aviso de IA)
+        if not r.get("sin_ia"):
+            r["caption"] = textos.con_aviso(r["caption"], c)
+            if r.get("caption_fb"):
+                r["caption_fb"] = textos.con_aviso(r["caption_fb"], c)
         try:
-            res = meta.publicar_instagram(local_ig, r["caption"], tok, trial=r.get("trial", False), ia=c["meta"]["marcar_como_ia"], thumb_ms=400)
+            res = meta.publicar_instagram(local_ig, r["caption"], tok, trial=r.get("trial", False), ia=ia, thumb_ms=400)
             if r.get("trial") and not res["trial"]:
                 # Instagram no deja publicar reels de prueba en esta cuenta: se avisa UNA vez y se deja de pedir por 7 días
                 if not est.get("trial_no_disponible"):
@@ -299,7 +301,7 @@ def publicar_listos():
                 est["aviso_etiqueta_ia"] = iso()
             if c["meta"]["publicar_en_facebook"]:
                 try:
-                    fb = meta.publicar_facebook(local, r.get("caption_fb") or textos.caption_facebook(r["caption"], r["id"]), tok, ia=c["meta"]["marcar_como_ia"])
+                    fb = meta.publicar_facebook(local, r.get("caption_fb") or textos.caption_facebook(r["caption"], r["id"]), tok, ia=ia)
                     r["facebook_id"] = fb["id"]
                 except meta.ErrorMeta as e:
                     log("Facebook falló (Instagram sí salió):", e)

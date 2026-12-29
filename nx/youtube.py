@@ -55,7 +55,7 @@ def _tags(etiquetas):
     return out[:15]
 
 
-def subir(video, titulo, descripcion, etiquetas):
+def subir(video, titulo, descripcion, etiquetas, sintetico=None):
     """Sube el video como Short. Devuelve el id del video en YouTube."""
     y = cfg()["youtube"]
     tok = _token()
@@ -66,7 +66,7 @@ def subir(video, titulo, descripcion, etiquetas):
                         "categoryId": str(y.get("categoria", "22")), "defaultLanguage": y.get("idioma", "es-419"),
                         "defaultAudioLanguage": y.get("idioma", "es-419")},
             "status": {"privacyStatus": y.get("privacidad", "public"), "selfDeclaredMadeForKids": False,
-                       "containsSyntheticMedia": bool(y.get("contenido_sintetico", True))}}
+                       "containsSyntheticMedia": bool(y.get("contenido_sintetico", True)) if sintetico is None else bool(sintetico)}}
     ini = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                         headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json; charset=UTF-8",
                                  "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(os.path.getsize(video))},
