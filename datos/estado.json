@@ -8604,6 +8604,168 @@
     "avg_ms": 4456,
     "_error": null
    }
+  },
+  "20261229-055823-k-v06": {
+   "id": "20261229-055823-k-v06",
+   "estado": "aprobado",
+   "creado": "2026-12-29T06:00:35-03:00",
+   "programado": "2026-12-29T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "vendedor",
+   "estructura": "F:k-v06+k-rv2",
+   "frases": [
+    "k-v06",
+    "k-rv2"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-v06+k-rv2",
+   "duracion": 9.32,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "Ingreso extra con tus horarios 👇\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#busquedalaboral #argentina #ingresoextra #asesorcomercial #mardelplata",
+   "caption_fb": "Ingreso extra con tus horarios 👇\n\nVos decidís cuándo y cuánto trabajar. Cobrás por cada afiliación aprobada.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261229055823\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#busquedalaboral #argentina #ingresoextra #asesorcomercial #mardelplata",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261229055823",
+   "ciudad": "Mar del Plata",
+   "trial": false,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-v06-rv2"
+    ],
+    [
+     "gancho",
+     "k-v06"
+    ],
+    [
+     "cuerpo",
+     "k-rv2"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/busca-trabajo/1.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/formacion/6.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/formacion/8.jpg"
+    ]
+   ],
+   "duracion_ig": 8.42,
+   "asset_ig": "20261229-055823-k-v06-ig.mp4",
+   "previa": "20261229-055823-k-v06-47bac1783ef9.mp4",
+   "issue": 52,
+   "asset": "20261229-055823-k-v06.mp4"
+  },
+  "20261229-060037-k-v03": {
+   "id": "20261229-060037-k-v03",
+   "estado": "aprobado",
+   "creado": "2026-12-29T06:03:06-03:00",
+   "programado": "2026-12-29T16:30:00-03:00",
+   "hora": "16:30",
+   "publico": "vendedor",
+   "estructura": "F:k-v03+k-rv3",
+   "frases": [
+    "k-v03",
+    "k-rv3"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-v03+k-rv3",
+   "duracion": 10.94,
+   "voz": "hombre",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#trabajodesdecasa #empleo #ingresoextra #argentina #mardelplata",
+   "caption_fb": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261229060037\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#trabajodesdecasa #empleo #ingresoextra #argentina #mardelplata",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261229060037",
+   "ciudad": "Mar del Plata",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-v03-rv3"
+    ],
+    [
+     "gancho",
+     "k-v03"
+    ],
+    [
+     "cuerpo",
+     "k-rv3"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "16:30"
+    ],
+    [
+     "voz",
+     "vendedor:hombre"
+    ],
+    [
+     "foto",
+     "img/escena/experiencia/2.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/certificado/1.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/certificado/3.jpg"
+    ]
+   ],
+   "duracion_ig": 9.89,
+   "asset_ig": "20261229-060037-k-v03-ig.mp4",
+   "previa": "20261229-060037-k-v03-dedc18876ef9.mp4",
+   "issue": 53,
+   "asset": "20261229-060037-k-v03.mp4"
   }
  },
  "brazos": {
@@ -8611,7 +8773,7 @@
    "12:30": {
     "ok": 6.1423000000000005,
     "mal": 6.657700000000001,
-    "usos": 16
+    "usos": 17
    },
    "19:30": {
     "ok": 5.6307,
@@ -8626,7 +8788,7 @@
    "16:30": {
     "ok": 0.2171,
     "mal": 0.1829,
-    "usos": 2
+    "usos": 3
    }
   },
   "gancho": {
@@ -8718,7 +8880,7 @@
    "k-v03": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "k-v01": {
     "ok": 0.0,
@@ -8738,7 +8900,7 @@
    "k-v06": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "k-v07": {
     "ok": 0.0,
@@ -9017,7 +9179,7 @@
    "corto": {
     "ok": 7.3207,
     "mal": 6.079300000000001,
-    "usos": 26
+    "usos": 28
    },
    "largo": {
     "ok": 1.4558999999999997,
@@ -9173,7 +9335,7 @@
    "vendedor:mujer": {
     "ok": 6.645400000000001,
     "mal": 6.1546,
-    "usos": 16
+    "usos": 17
    },
    "cliente:mujer": {
     "ok": 2.3869,
@@ -9188,7 +9350,7 @@
    "vendedor:hombre": {
     "ok": 2.9455,
     "mal": 3.0545000000000004,
-    "usos": 7
+    "usos": 8
    },
    "embajador:hombre": {
     "ok": 3.3044000000000002,
@@ -9554,7 +9716,7 @@
    "foto": {
     "ok": 2.3795,
     "mal": 1.9205,
-    "usos": 20
+    "usos": 22
    },
    "avatar": {
     "ok": 0.24509999999999998,
@@ -9632,6 +9794,16 @@
     "ok": 0.1086,
     "mal": 0.0914,
     "usos": 2
+   },
+   "k-rv2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "k-rv3": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "cierre": {
@@ -9688,7 +9860,7 @@
    "web-en-pantalla": {
     "ok": 1.5295,
     "mal": 1.2705,
-    "usos": 13
+    "usos": 15
    },
    "k-v01": {
     "ok": 0.0,
@@ -9905,7 +10077,7 @@
    "img/escena/certificado/1.jpg": {
     "ok": 0.268,
     "mal": 0.23199999999999998,
-    "usos": 1
+    "usos": 2
    },
    "img/escena/comisiones/4.jpg": {
     "ok": 0.268,
@@ -9985,6 +10157,31 @@
    "img/escena/en-blanco/2.jpg": {
     "ok": 0.1117,
     "mal": 0.0883,
+    "usos": 1
+   },
+   "img/escena/busca-trabajo/1.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/formacion/6.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/formacion/8.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/experiencia/2.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/certificado/3.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
     "usos": 1
    }
   },
@@ -10242,7 +10439,7 @@
    "K-C-v03-rv3": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "K-C-v04-rv4": {
     "ok": 0.2883,
@@ -10262,7 +10459,7 @@
    "K-C-v06-rv2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "K-C-v06-rv3": {
     "ok": 0.0,
