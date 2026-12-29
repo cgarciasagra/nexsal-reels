@@ -8682,7 +8682,6 @@
    ],
    "duracion_ig": 8.42,
    "asset_ig": "20261229-055823-k-v06-ig.mp4",
-   "previa": "20261229-055823-k-v06-47bac1783ef9.mp4",
    "issue": 52,
    "asset": "20261229-055823-k-v06.mp4",
    "publicado": "2026-12-29T13:16:50-03:00",
@@ -8695,7 +8694,7 @@
   },
   "20261229-060037-k-v03": {
    "id": "20261229-060037-k-v03",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-29T06:03:06-03:00",
    "programado": "2026-12-29T16:30:00-03:00",
    "hora": "16:30",
@@ -8772,7 +8771,14 @@
    "asset_ig": "20261229-060037-k-v03-ig.mp4",
    "previa": "20261229-060037-k-v03-dedc18876ef9.mp4",
    "issue": 53,
-   "asset": "20261229-060037-k-v03.mp4"
+   "asset": "20261229-060037-k-v03.mp4",
+   "publicado": "2026-12-29T17:14:04-03:00",
+   "media_id": "18122131603826113",
+   "permalink": "https://www.instagram.com/reel/Dhi6NyjAPnn/",
+   "etiqueta_ia": true,
+   "facebook_id": "1240753105189699",
+   "youtube_id": "yccpEda31lA",
+   "youtube_publicado": "2026-12-29T17:14:14-03:00"
   }
  },
  "brazos": {
