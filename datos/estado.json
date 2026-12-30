@@ -9026,6 +9026,211 @@
     "avg_ms": 2403,
     "_error": null
    }
+  },
+  "20261230-213000-av-09-edad-hombre-60": {
+   "id": "20261230-213000-av-09-edad-hombre-60",
+   "estado": "aprobado",
+   "creado": "2026-12-30T05:56:37-03:00",
+   "programado": "2026-12-30T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "vendedor",
+   "estructura": "AV-09-edad-hombre-60",
+   "frases": [],
+   "variantes": [],
+   "combinacion": "AV-09-edad-hombre-60",
+   "duracion": 9.08,
+   "voz": "hombre",
+   "formato": "avatar",
+   "estilo": {
+    "formato": "avatar"
+   },
+   "caption": "Ingreso extra con tus horarios 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#trabajodesdecasa #empleo #trabajo #argentina",
+   "caption_fb": "Ingreso extra con tus horarios 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261230213000\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#trabajodesdecasa #empleo #trabajo #argentina",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261230213000",
+   "ciudad": null,
+   "trial": false,
+   "musica": null,
+   "brazos": [
+    [
+     "formato",
+     "avatar"
+    ],
+    [
+     "guion",
+     "AV-09-edad-hombre-60"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "vendedor:hombre"
+    ]
+   ],
+   "guion_avatar": "¿No conseguís empleo por tu edad? En NexSal valoramos tu experiencia de vida. Sumate a vender prepagas.",
+   "avatar": "09-edad-hombre-60",
+   "previa": "20261230-213000-av-09-edad-hombre-60-0a88ae269a88.mp4",
+   "issue": 54,
+   "asset": "20261230-213000-av-09-edad-hombre-60.mp4"
+  },
+  "20261230-055639-k-c06": {
+   "id": "20261230-055639-k-c06",
+   "estado": "aprobado",
+   "creado": "2026-12-30T05:59:01-03:00",
+   "programado": "2026-12-30T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "cliente",
+   "estructura": "F:k-c06+k-rc2",
+   "frases": [
+    "k-c06",
+    "k-rc2"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-c06+k-rc2",
+   "duracion": 9.76,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "Esto tu obra social no te lo va a contar 🤫\n\nSi trabajás en blanco, tus aportes pueden cubrir todo o gran parte de tu plan. Cotizá en NexSal: la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico.\n\n👉 Cotizá gratis con tus aportes: nexsal.com.ar\n🔗 El link está en nuestro perfil 👆\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#obrasocial #medicinaprepaga #salud #recibodesueldo #misiones",
+   "caption_fb": "Esto tu obra social no te lo va a contar 🤫\n\nSi trabajás en blanco, tus aportes pueden cubrir todo o gran parte de tu plan. Cotizá en NexSal: la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico.\n\n👉 Cotizá gratis con tus aportes: https://nexsal.com.ar/?modo=afiliacion&src=w-f261230055639\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#obrasocial #medicinaprepaga #salud #recibodesueldo #misiones",
+   "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r261230055639",
+   "ciudad": "Misiones",
+   "trial": false,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-c06-rc2"
+    ],
+    [
+     "gancho",
+     "k-c06"
+    ],
+    [
+     "cuerpo",
+     "k-rc2"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "cliente:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/sueldo/7.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/desde-casa/2.jpg"
+    ]
+   ],
+   "duracion_ig": 8.82,
+   "asset_ig": "20261230-055639-k-c06-ig.mp4",
+   "previa": "20261230-055639-k-c06-c251f593fb59.mp4",
+   "issue": 55,
+   "asset": "20261230-055639-k-c06.mp4"
+  },
+  "20261230-055902-k-e04": {
+   "id": "20261230-055902-k-e04",
+   "estado": "aprobado",
+   "creado": "2026-12-30T06:01:26-03:00",
+   "programado": "2026-12-30T16:30:00-03:00",
+   "hora": "16:30",
+   "publico": "embajador",
+   "estructura": "F:k-e04+k-re2",
+   "frases": [
+    "k-e04",
+    "k-re2"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-e04+k-re2",
+   "duracion": 10.03,
+   "voz": "hombre",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Tus compañeros tienen recibo de sueldo? Esto te conviene 👇\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: nexsal.com.ar/embajadores\n🔗 El link está en nuestro perfil 👆\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#ingresoextra #ganardinero #recomendaciones #prepaga #chaco",
+   "caption_fb": "¿Tus compañeros tienen recibo de sueldo? Esto te conviene 👇\n\nSin horarios, sin objetivos y sin dejar tu trabajo. Te registrás en un minuto, gratis.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261230055902\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#ingresoextra #ganardinero #recomendaciones #prepaga #chaco",
+   "link": "https://nexsal.com.ar/embajadores?src=w-r261230055902",
+   "ciudad": "Chaco",
+   "trial": false,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-e04-re2"
+    ],
+    [
+     "gancho",
+     "k-e04"
+    ],
+    [
+     "cuerpo",
+     "k-re2"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "16:30"
+    ],
+    [
+     "voz",
+     "embajador:hombre"
+    ],
+    [
+     "foto",
+     "img/escena/cobras/2.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/cobras/1.jpg"
+    ]
+   ],
+   "duracion_ig": 9.06,
+   "asset_ig": "20261230-055902-k-e04-ig.mp4",
+   "previa": "20261230-055902-k-e04-f2c63b462474.mp4",
+   "issue": 56,
+   "asset": "20261230-055902-k-e04.mp4"
   }
  },
  "brazos": {
@@ -9033,7 +9238,7 @@
    "12:30": {
     "ok": 6.726500000000001,
     "mal": 7.073500000000001,
-    "usos": 17
+    "usos": 18
    },
    "19:30": {
     "ok": 5.9431,
@@ -9043,12 +9248,12 @@
    "21:30": {
     "ok": 5.928300000000002,
     "mal": 4.471700000000001,
-    "usos": 16
+    "usos": 17
    },
    "16:30": {
     "ok": 0.2171,
     "mal": 0.1829,
-    "usos": 3
+    "usos": 4
    }
   },
   "gancho": {
@@ -9135,7 +9340,7 @@
    "k-e04": {
     "ok": 0.2162,
     "mal": 0.1838,
-    "usos": 2
+    "usos": 3
    },
    "k-v03": {
     "ok": 0.0,
@@ -9220,7 +9425,7 @@
    "k-c06": {
     "ok": 0.6134,
     "mal": 0.3866,
-    "usos": 1
+    "usos": 2
    },
    "k-v04": {
     "ok": 0.5766,
@@ -9439,7 +9644,7 @@
    "corto": {
     "ok": 8.612800000000002,
     "mal": 6.987200000000001,
-    "usos": 28
+    "usos": 31
    },
    "largo": {
     "ok": 1.4558999999999997,
@@ -9600,7 +9805,7 @@
    "cliente:mujer": {
     "ok": 2.7548999999999997,
     "mal": 2.2451000000000003,
-    "usos": 8
+    "usos": 9
    },
    "cliente:hombre": {
     "ok": 1.5410000000000001,
@@ -9610,12 +9815,12 @@
    "vendedor:hombre": {
     "ok": 2.9455,
     "mal": 3.0545000000000004,
-    "usos": 8
+    "usos": 9
    },
    "embajador:hombre": {
     "ok": 3.8330000000000006,
     "mal": 3.967,
-    "usos": 11
+    "usos": 12
    },
    "embajador:mujer": {
     "ok": 0.0,
@@ -9976,12 +10181,12 @@
    "foto": {
     "ok": 2.8278000000000003,
     "mal": 2.2722,
-    "usos": 22
+    "usos": 24
    },
    "avatar": {
     "ok": 0.44279999999999997,
     "mal": 0.2572,
-    "usos": 4
+    "usos": 5
    }
   },
   "cuerpo": {
@@ -10033,7 +10238,7 @@
    "k-rc2": {
     "ok": 0.5892,
     "mal": 0.4108,
-    "usos": 4
+    "usos": 5
    },
    "k-rv4": {
     "ok": 0.2883,
@@ -10053,7 +10258,7 @@
    "k-re2": {
     "ok": 0.2167,
     "mal": 0.1833,
-    "usos": 2
+    "usos": 3
    },
    "k-rv2": {
     "ok": 0.0,
@@ -10120,7 +10325,7 @@
    "web-en-pantalla": {
     "ok": 1.9778,
     "mal": 1.6222,
-    "usos": 15
+    "usos": 17
    },
    "k-v01": {
     "ok": 0.0,
@@ -10297,7 +10502,7 @@
    "img/escena/cobras/2.jpg": {
     "ok": 0.477,
     "mal": 0.423,
-    "usos": 5
+    "usos": 6
    },
    "img/escena/invitacion/2.jpg": {
     "ok": 0.27949999999999997,
@@ -10327,7 +10532,7 @@
    "img/escena/cobras/1.jpg": {
     "ok": 0.7565,
     "mal": 0.6435,
-    "usos": 4
+    "usos": 5
    },
    "img/escena/asesor/7.jpg": {
     "ok": 0.268,
@@ -10377,7 +10582,7 @@
    "img/escena/desde-casa/2.jpg": {
     "ok": 0.5892,
     "mal": 0.4108,
-    "usos": 4
+    "usos": 5
    },
    "img/escena/mayor/8.jpg": {
     "ok": 0.2883,
@@ -10440,6 +10645,11 @@
     "usos": 1
    },
    "img/escena/certificado/3.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/sueldo/7.jpg": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -10674,7 +10884,7 @@
    "K-C-c06-rc2": {
     "ok": 0.3067,
     "mal": 0.1933,
-    "usos": 1
+    "usos": 2
    },
    "K-C-v01-rv1": {
     "ok": 0.0,
@@ -10779,7 +10989,7 @@
    "K-C-e04-re2": {
     "ok": 0.1081,
     "mal": 0.0919,
-    "usos": 1
+    "usos": 2
    },
    "AV-07-sueldo-mujer": {
     "ok": 0.1133,
@@ -10787,6 +10997,11 @@
     "usos": 1
    },
    "AV-08-prepaga-asesora": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "AV-09-edad-hombre-60": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -10857,6 +11072,7 @@
  "avatares_usados": [
   "06-vacaciones-cafe",
   "07-sueldo-mujer",
-  "08-prepaga-asesora"
+  "08-prepaga-asesora",
+  "09-edad-hombre-60"
  ]
 }
