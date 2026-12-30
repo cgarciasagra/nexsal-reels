@@ -8317,7 +8317,7 @@
   },
   "20261228-213000-av-08-prepaga-asesora": {
    "id": "20261228-213000-av-08-prepaga-asesora",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-28T06:03:57-03:00",
    "programado": "2026-12-29T21:30:00-03:00",
    "hora": "21:30",
@@ -8365,7 +8365,14 @@
    "previa": "20261228-213000-av-08-prepaga-asesora-eb997159f1d8.mp4",
    "issue": 49,
    "asset": "20261228-213000-av-08-prepaga-asesora.mp4",
-   "nota_dueno": "28/12 23:15: el dueño pidió que salga recién mañana (hoy publicó su propio video)."
+   "nota_dueno": "28/12 23:15: el dueño pidió que salga recién mañana (hoy publicó su propio video).",
+   "publicado": "2026-12-29T22:37:44-03:00",
+   "media_id": "18125665942961526",
+   "permalink": "https://www.instagram.com/reel/DhjfPbVC03u/",
+   "etiqueta_ia": true,
+   "facebook_id": "1191143776642502",
+   "youtube_id": "-ik5BbU_qKg",
+   "youtube_publicado": "2026-12-29T22:37:56-03:00"
   },
   "20261228-060359-k-e04": {
    "id": "20261228-060359-k-e04",
