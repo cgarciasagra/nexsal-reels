@@ -1,31 +1,31 @@
 # Lo que aprendió el sistema
 
-_Actualizado: 29/12/2026 04:23_
+_Actualizado: 30/12/2026 04:10_
 
-**Reels publicados:** 40 · **Reels por día ahora:** 3
+**Reels publicados:** 43 · **Reels por día ahora:** 3
 
 ## Ganchos (primera frase)
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
 | as-01 | 5 | 2.8 | 2.2 | 54% |
+| k-c06 | 1 | 0.6 | 0.4 | 54% |
 | k-v04 | 1 | 0.6 | 0.4 | 53% |
 | k-c01 | 3 | 0.6 | 0.4 | 52% |
 | s4-plataforma | 2 | 1.1 | 0.9 | 52% |
-| k-c06 | 1 | 0.2 | 0.2 | 52% |
 | cl-04 | 2 | 1.1 | 0.9 | 52% |
 | k-c02 | 1 | 0.2 | 0.2 | 51% |
 | k-v09 | 1 | 0.5 | 0.5 | 51% |
 | k-e01 | 1 | 0.2 | 0.2 | 51% |
+| k-e02 | 1 | 0.5 | 0.5 | 51% |
+| k-e04 | 2 | 0.2 | 0.2 | 51% |
 | cl-01 | 1 | 0.5 | 0.5 | 50% |
-| k-e02 | 1 | 0.2 | 0.2 | 50% |
 | k-e03 | 1 | 0.5 | 0.5 | 50% |
-| k-e04 | 2 | 0.0 | 0.0 | 50% |
-| k-v03 | 1 | 0.0 | 0.0 | 50% |
+| k-v03 | 2 | 0.0 | 0.0 | 50% |
 | k-v01 | 0 | 0.0 | 0.0 | 50% |
 | k-v02 | 0 | 0.0 | 0.0 | 50% |
 | k-v05 | 0 | 0.0 | 0.0 | 50% |
-| k-v06 | 0 | 0.0 | 0.0 | 50% |
+| k-v06 | 1 | 0.0 | 0.0 | 50% |
 | k-v07 | 0 | 0.0 | 0.0 | 50% |
 | k-v10 | 0 | 0.0 | 0.0 | 50% |
 | k-v11 | 0 | 0.0 | 0.0 | 50% |
@@ -93,7 +93,7 @@ _Actualizado: 29/12/2026 04:23_
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| corto | 26 | 7.3 | 6.1 | 54% |
+| corto | 28 | 8.6 | 7.0 | 55% |
 | largo | 3 | 1.5 | 1.5 | 49% |
 | medio | 20 | 8.7 | 9.3 | 49% |
 
@@ -101,20 +101,20 @@ _Actualizado: 29/12/2026 04:23_
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| 21:30 | 16 | 5.5 | 4.3 | 55% |
-| 16:30 | 2 | 0.2 | 0.2 | 51% |
-| 19:30 | 15 | 5.6 | 5.8 | 49% |
-| 12:30 | 16 | 6.1 | 6.7 | 48% |
+| 21:30 | 16 | 5.9 | 4.5 | 56% |
+| 16:30 | 3 | 0.2 | 0.2 | 51% |
+| 19:30 | 15 | 5.9 | 6.1 | 50% |
+| 12:30 | 17 | 6.7 | 7.1 | 49% |
 
 ## Voz
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| cliente:mujer | 8 | 2.4 | 2.0 | 53% |
-| vendedor:mujer | 16 | 6.6 | 6.2 | 52% |
+| cliente:mujer | 8 | 2.8 | 2.2 | 54% |
+| vendedor:mujer | 17 | 7.0 | 6.4 | 52% |
 | embajador:mujer | 1 | 0.0 | 0.0 | 50% |
-| vendedor:hombre | 7 | 2.9 | 3.1 | 49% |
-| embajador:hombre | 11 | 3.3 | 3.5 | 49% |
+| vendedor:hombre | 8 | 2.9 | 3.1 | 49% |
+| embajador:hombre | 11 | 3.8 | 4.0 | 49% |
 | cliente:hombre | 5 | 1.5 | 1.9 | 47% |
 
 ## Colores
@@ -153,7 +153,7 @@ _Actualizado: 29/12/2026 04:23_
 ## Los 5 mejores reels
 
 - 20261205-204452-A1 · A1 · alcance 17 · compartidos 5 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/DglsD0btMfc/)
-- 20261226-213000-av-06-vacaciones-cafe · AV-06-vacaciones-cafe · alcance None · compartidos None · guardados None · conversiones 0 · [ver](https://www.instagram.com/reel/DhbwVo5SdzD/)
+- 20261226-213000-av-06-vacaciones-cafe · AV-06-vacaciones-cafe · alcance 336 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/DhbwVo5SdzD/)
+- 20261228-232500-yo-propio · PROPIO · alcance None · compartidos None · guardados None · conversiones 0 · [ver](https://www.instagram.com/reel/DhhAbo4R7NN/)
 - 20261212-062805-A13 · A13 · alcance 250 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/Dg3x8vBpgHs/)
-- 20261226-054655-k-c06 · F:k-c06+k-rc2 · alcance None · compartidos None · guardados None · conversiones 0 · [ver](https://www.instagram.com/reel/Dhaul06BX8v/)
-- 20261218-165412-as-03 · F:as-03+as-05+as-10 · alcance 263 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/DhHJqkSyM4z/)
+- 20261226-054655-k-c06 · F:k-c06+k-rc2 · alcance 24 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/Dhaul06BX8v/)

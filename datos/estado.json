@@ -6988,13 +6988,13 @@
     "reels_skip_rate": 100
    },
    "metricas_fb_hoy": {
-    "views": 17,
+    "views": 18,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2233,
+    "avg_ms": 2143,
     "_error": null
    },
    "metricas_7d": {
@@ -7575,8 +7575,42 @@
    "puntaje_24h": 0.6134,
    "puntaje": 0.6134,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 1,
+    "views": 24,
+    "reach": 24,
+    "ig_reels_avg_watch_time": 3871,
+    "reels_skip_rate": 66.7,
+    "ig": {
+     "reach": 3,
+     "views": 3,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 2373,
+     "reels_skip_rate": 66.7
+    },
+    "fb": {
+     "views": 21,
+     "reach": 0,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "avg_ms": 4085
+    },
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.6134
   },
   "20261226-054952-k-c01": {
    "id": "20261226-054952-k-c01",
@@ -7725,13 +7759,13 @@
     "reels_skip_rate": 56.4
    },
    "metricas_fb_hoy": {
-    "views": 240,
+    "views": 241,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 3483,
+    "avg_ms": 3478,
     "_error": null
    },
    "metricas_24h": {
@@ -7769,8 +7803,42 @@
    "puntaje_24h": 0.6591,
    "puntaje": 0.6591,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "views": 355,
+    "reach": 336,
+    "ig_reels_avg_watch_time": 3809,
+    "reels_skip_rate": 56.4,
+    "ig": {
+     "reach": 95,
+     "views": 114,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 4510,
+     "reels_skip_rate": 56.4
+    },
+    "fb": {
+     "views": 241,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "avg_ms": 3478
+    },
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.6591
   },
   "20261226-120520-k-e02": {
    "id": "20261226-120520-k-e02",
@@ -7915,8 +7983,42 @@
    "puntaje_24h": 0.5206,
    "puntaje": 0.5206,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "views": 212,
+    "reach": 212,
+    "ig_reels_avg_watch_time": 1794,
+    "reels_skip_rate": 100,
+    "ig": {
+     "reach": 1,
+     "views": 1,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 5248,
+     "reels_skip_rate": 100
+    },
+    "fb": {
+     "views": 211,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "avg_ms": 1778
+    },
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5206
   },
   "20261227-213000-av-07-sueldo-mujer": {
    "id": "20261227-213000-av-07-sueldo-mujer",
@@ -8372,7 +8474,29 @@
    "etiqueta_ia": true,
    "facebook_id": "1191143776642502",
    "youtube_id": "-ik5BbU_qKg",
-   "youtube_publicado": "2026-12-29T22:37:56-03:00"
+   "youtube_publicado": "2026-12-29T22:37:56-03:00",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 100,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 2687,
+    "_error": null
+   }
   },
   "20261228-060359-k-e04": {
    "id": "20261228-060359-k-e04",
@@ -8477,7 +8601,43 @@
     "saved": 0,
     "avg_ms": 2122,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 1,
+    "views": 205,
+    "reach": 205,
+    "ig_reels_avg_watch_time": 2122,
+    "ig": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 3216,
+     "reels_skip_rate": 0
+    },
+    "fb": {
+     "views": 205,
+     "reach": 0,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "avg_ms": 2122
+    },
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5406,
+   "puntaje": 0.5406,
+   "acreditado": [
+    "24h"
+   ]
   },
   "20261228-060626-k-c01": {
    "id": "20261228-060626-k-c01",
@@ -8591,26 +8751,63 @@
    "youtube_publicado": "2026-12-28T23:30:06-03:00",
    "conversiones": 0,
    "metricas_hoy": {
-    "reach": 112,
-    "views": 130,
+    "reach": 113,
+    "views": 131,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 14611,
-    "reels_skip_rate": 27.1
+    "ig_reels_avg_watch_time": 14547,
+    "reels_skip_rate": 26.9
    },
    "metricas_fb_hoy": {
-    "views": 155,
+    "views": 202,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 4456,
+    "avg_ms": 4265,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "views": 333,
+    "reach": 315,
+    "ig_reels_avg_watch_time": 8310,
+    "reels_skip_rate": 26.9,
+    "ig": {
+     "reach": 113,
+     "views": 131,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 14547,
+     "reels_skip_rate": 26.9
+    },
+    "fb": {
+     "views": 202,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "avg_ms": 4265
+    },
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.6383,
+   "puntaje": 0.6383,
+   "acreditado": [
+    "24h"
+   ]
   },
   "20261229-055823-k-v06": {
    "id": "20261229-055823-k-v06",
@@ -8697,7 +8894,29 @@
    "etiqueta_ia": true,
    "facebook_id": "1570365298286855",
    "youtube_id": "EbKW3cJRFz4",
-   "youtube_publicado": "2026-12-29T13:17:02-03:00"
+   "youtube_publicado": "2026-12-29T13:17:02-03:00",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4455,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 215,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 1743,
+    "_error": null
+   }
   },
   "20261229-060037-k-v03": {
    "id": "20261229-060037-k-v03",
@@ -8784,24 +9003,46 @@
    "etiqueta_ia": true,
    "facebook_id": "1240753105189699",
    "youtube_id": "yccpEda31lA",
-   "youtube_publicado": "2026-12-29T17:14:14-03:00"
+   "youtube_publicado": "2026-12-29T17:14:14-03:00",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 119,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 2403,
+    "_error": null
+   }
   }
  },
  "brazos": {
   "hora": {
    "12:30": {
-    "ok": 6.1423000000000005,
-    "mal": 6.657700000000001,
+    "ok": 6.726500000000001,
+    "mal": 7.073500000000001,
     "usos": 17
    },
    "19:30": {
-    "ok": 5.6307,
-    "mal": 5.7693,
+    "ok": 5.9431,
+    "mal": 6.056900000000001,
     "usos": 15
    },
    "21:30": {
-    "ok": 5.532800000000002,
-    "mal": 4.267200000000001,
+    "ok": 5.928300000000002,
+    "mal": 4.471700000000001,
     "usos": 16
    },
    "16:30": {
@@ -8882,8 +9123,8 @@
     "usos": 1
    },
    "k-e02": {
-    "ok": 0.2082,
-    "mal": 0.1918,
+    "ok": 0.5206,
+    "mal": 0.47940000000000005,
     "usos": 1
    },
    "k-e03": {
@@ -8892,8 +9133,8 @@
     "usos": 1
    },
    "k-e04": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2162,
+    "mal": 0.1838,
     "usos": 2
    },
    "k-v03": {
@@ -8977,8 +9218,8 @@
     "usos": 0
    },
    "k-c06": {
-    "ok": 0.2454,
-    "mal": 0.1546,
+    "ok": 0.6134,
+    "mal": 0.3866,
     "usos": 1
    },
    "k-v04": {
@@ -9196,8 +9437,8 @@
     "usos": 20
    },
    "corto": {
-    "ok": 7.3207,
-    "mal": 6.079300000000001,
+    "ok": 8.612800000000002,
+    "mal": 6.987200000000001,
     "usos": 28
    },
    "largo": {
@@ -9352,13 +9593,13 @@
   },
   "voz": {
    "vendedor:mujer": {
-    "ok": 6.645400000000001,
-    "mal": 6.1546,
+    "ok": 7.0409000000000015,
+    "mal": 6.359100000000001,
     "usos": 17
    },
    "cliente:mujer": {
-    "ok": 2.3869,
-    "mal": 2.0131,
+    "ok": 2.7548999999999997,
+    "mal": 2.2451000000000003,
     "usos": 8
    },
    "cliente:hombre": {
@@ -9372,8 +9613,8 @@
     "usos": 8
    },
    "embajador:hombre": {
-    "ok": 3.3044000000000002,
-    "mal": 3.4956,
+    "ok": 3.8330000000000006,
+    "mal": 3.967,
     "usos": 11
    },
    "embajador:mujer": {
@@ -9733,13 +9974,13 @@
   },
   "formato": {
    "foto": {
-    "ok": 2.3795,
-    "mal": 1.9205,
+    "ok": 2.8278000000000003,
+    "mal": 2.2722,
     "usos": 22
    },
    "avatar": {
-    "ok": 0.24509999999999998,
-    "mal": 0.15489999999999998,
+    "ok": 0.44279999999999997,
+    "mal": 0.2572,
     "usos": 4
    }
   },
@@ -9790,8 +10031,8 @@
     "usos": 1
    },
    "k-rc2": {
-    "ok": 0.4052,
-    "mal": 0.2948,
+    "ok": 0.5892,
+    "mal": 0.4108,
     "usos": 4
    },
    "k-rv4": {
@@ -9800,8 +10041,8 @@
     "usos": 1
    },
    "k-re1": {
-    "ok": 0.1041,
-    "mal": 0.0959,
+    "ok": 0.2603,
+    "mal": 0.23970000000000002,
     "usos": 1
    },
    "k-rc1": {
@@ -9810,8 +10051,8 @@
     "usos": 1
    },
    "k-re2": {
-    "ok": 0.1086,
-    "mal": 0.0914,
+    "ok": 0.2167,
+    "mal": 0.1833,
     "usos": 2
    },
    "k-rv2": {
@@ -9877,8 +10118,8 @@
     "usos": 0
    },
    "web-en-pantalla": {
-    "ok": 1.5295,
-    "mal": 1.2705,
+    "ok": 1.9778,
+    "mal": 1.6222,
     "usos": 15
    },
    "k-v01": {
@@ -10054,8 +10295,8 @@
     "usos": 1
    },
    "img/escena/cobras/2.jpg": {
-    "ok": 0.2127,
-    "mal": 0.1873,
+    "ok": 0.477,
+    "mal": 0.423,
     "usos": 5
    },
    "img/escena/invitacion/2.jpg": {
@@ -10084,8 +10325,8 @@
     "usos": 1
    },
    "img/escena/cobras/1.jpg": {
-    "ok": 0.49219999999999997,
-    "mal": 0.4078,
+    "ok": 0.7565,
+    "mal": 0.6435,
     "usos": 4
    },
    "img/escena/asesor/7.jpg": {
@@ -10134,8 +10375,8 @@
     "usos": 2
    },
    "img/escena/desde-casa/2.jpg": {
-    "ok": 0.4052,
-    "mal": 0.2948,
+    "ok": 0.5892,
+    "mal": 0.4108,
     "usos": 4
    },
    "img/escena/mayor/8.jpg": {
@@ -10154,8 +10395,8 @@
     "usos": 1
    },
    "img/escena/sueldo/1.jpg": {
-    "ok": 0.1227,
-    "mal": 0.0773,
+    "ok": 0.3067,
+    "mal": 0.1933,
     "usos": 1
    },
    "img/escena/caro/7.jpg": {
@@ -10164,8 +10405,8 @@
     "usos": 1
    },
    "img/escena/companero/4.jpg": {
-    "ok": 0.1041,
-    "mal": 0.0959,
+    "ok": 0.2603,
+    "mal": 0.23970000000000002,
     "usos": 1
    },
    "img/escena/obra-social/8.jpg": {
@@ -10431,8 +10672,8 @@
     "usos": 0
    },
    "K-C-c06-rc2": {
-    "ok": 0.1227,
-    "mal": 0.0773,
+    "ok": 0.3067,
+    "mal": 0.1933,
     "usos": 1
    },
    "K-C-v01-rv1": {
@@ -10521,8 +10762,8 @@
     "usos": 1
    },
    "AV-06-vacaciones-cafe": {
-    "ok": 0.1318,
-    "mal": 0.0682,
+    "ok": 0.3295,
+    "mal": 0.17049999999999998,
     "usos": 1
    },
    "K-C-e01-re2": {
@@ -10531,13 +10772,13 @@
     "usos": 1
    },
    "K-C-e02-re1": {
-    "ok": 0.1041,
-    "mal": 0.0959,
+    "ok": 0.2603,
+    "mal": 0.23970000000000002,
     "usos": 1
    },
    "K-C-e04-re2": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1081,
+    "mal": 0.0919,
     "usos": 1
    },
    "AV-07-sueldo-mujer": {
