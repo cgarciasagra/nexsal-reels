@@ -8464,7 +8464,6 @@
    ],
    "guion_avatar": "¿Tu prepaga es impagable? Cotizá con nosotros en un minuto y te afiliás en el acto.",
    "avatar": "08-prepaga-asesora",
-   "previa": "20261228-213000-av-08-prepaga-asesora-eb997159f1d8.mp4",
    "issue": 49,
    "asset": "20261228-213000-av-08-prepaga-asesora.mp4",
    "nota_dueno": "28/12 23:15: el dueño pidió que salga recién mañana (hoy publicó su propio video).",
@@ -9157,7 +9156,7 @@
   },
   "20261230-055902-k-e04": {
    "id": "20261230-055902-k-e04",
-   "estado": "aprobado",
+   "estado": "descartado",
    "creado": "2026-12-30T06:01:26-03:00",
    "programado": "2026-12-30T16:30:00-03:00",
    "hora": "16:30",
@@ -9228,9 +9227,9 @@
    ],
    "duracion_ig": 9.06,
    "asset_ig": "20261230-055902-k-e04-ig.mp4",
-   "previa": "20261230-055902-k-e04-f2c63b462474.mp4",
    "issue": 56,
-   "asset": "20261230-055902-k-e04.mp4"
+   "asset": "20261230-055902-k-e04.mp4",
+   "descartado_por": "repetido"
   }
  },
  "brazos": {
