@@ -6160,13 +6160,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 212,
+    "views": 213,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2206,
+    "avg_ms": 2200,
     "_error": null
    },
    "metricas_24h": {
@@ -7531,13 +7531,13 @@
     "reels_skip_rate": 66.7
    },
    "metricas_fb_hoy": {
-    "views": 21,
+    "views": 22,
     "reach": 0,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 4085,
+    "avg_ms": 3916,
     "_error": null
    },
    "metricas_24h": {
@@ -7759,13 +7759,13 @@
     "reels_skip_rate": 56.4
    },
    "metricas_fb_hoy": {
-    "views": 241,
+    "views": 242,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 3478,
+    "avg_ms": 3470,
     "_error": null
    },
    "metricas_24h": {
@@ -7939,13 +7939,13 @@
     "reels_skip_rate": 100
    },
    "metricas_fb_hoy": {
-    "views": 211,
+    "views": 212,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 1778,
+    "avg_ms": 1777,
     "_error": null
    },
    "metricas_24h": {
@@ -8089,13 +8089,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 17,
+    "views": 18,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 9163,
+    "avg_ms": 8810,
     "_error": null
    },
    "metricas_24h": {
@@ -8130,10 +8130,43 @@
     "conversiones": 0
    },
    "puntaje_24h": 0.5664,
-   "puntaje": 0.5664,
+   "puntaje": 0.5732,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "views": 18,
+    "reach": 18,
+    "ig_reels_avg_watch_time": 8810,
+    "ig": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 5167,
+     "reels_skip_rate": 0
+    },
+    "fb": {
+     "views": 18,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "avg_ms": 8810
+    },
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5732
   },
   "20261227-054736-k-c02": {
    "id": "20261227-054736-k-c02",
@@ -8230,13 +8263,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 245,
+    "views": 247,
     "reach": 0,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2156,
+    "avg_ms": 2144,
     "_error": null
    },
    "metricas_24h": {
@@ -8273,8 +8306,41 @@
    "puntaje_24h": 0.5583,
    "puntaje": 0.5583,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 1,
+    "views": 247,
+    "reach": 247,
+    "ig_reels_avg_watch_time": 2144,
+    "ig": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 1375,
+     "reels_skip_rate": 0
+    },
+    "fb": {
+     "views": 247,
+     "reach": 0,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "avg_ms": 2144
+    },
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5583
   },
   "20261227-055008-k-e01": {
    "id": "20261227-055008-k-e01",
@@ -8371,13 +8437,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 40,
+    "views": 41,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2625,
+    "avg_ms": 2589,
     "_error": null
    },
    "metricas_24h": {
@@ -8414,8 +8480,41 @@
    "puntaje_24h": 0.5428,
    "puntaje": 0.5428,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "views": 41,
+    "reach": 41,
+    "ig_reels_avg_watch_time": 2589,
+    "ig": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 577,
+     "reels_skip_rate": 0
+    },
+    "fb": {
+     "views": 41,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "avg_ms": 2589
+    },
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_72h": 0.5428
   },
   "20261228-213000-av-08-prepaga-asesora": {
    "id": "20261228-213000-av-08-prepaga-asesora",
@@ -8487,15 +8586,51 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 100,
+    "views": 104,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2687,
+    "avg_ms": 2642,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "views": 104,
+    "reach": 104,
+    "ig_reels_avg_watch_time": 2642,
+    "ig": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 0,
+     "reels_skip_rate": 0
+    },
+    "fb": {
+     "views": 104,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "avg_ms": 2642
+    },
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5526,
+   "puntaje": 0.5526,
+   "acreditado": [
+    "24h"
+   ]
   },
   "20261228-060359-k-e04": {
    "id": "20261228-060359-k-e04",
@@ -8592,13 +8727,13 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 205,
+    "views": 206,
     "reach": 0,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2122,
+    "avg_ms": 2120,
     "_error": null
    },
    "metricas_24h": {
@@ -8761,13 +8896,13 @@
     "reels_skip_rate": 26.9
    },
    "metricas_fb_hoy": {
-    "views": 202,
+    "views": 205,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 4265,
+    "avg_ms": 4290,
     "_error": null
    },
    "metricas_24h": {
@@ -8907,15 +9042,51 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 215,
+    "views": 216,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 1743,
+    "avg_ms": 1744,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "views": 216,
+    "reach": 216,
+    "ig_reels_avg_watch_time": 1744,
+    "ig": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 4455,
+     "reels_skip_rate": 0
+    },
+    "fb": {
+     "views": 216,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "avg_ms": 1744
+    },
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5344,
+   "puntaje": 0.5344,
+   "acreditado": [
+    "24h"
+   ]
   },
   "20261229-060037-k-v03": {
    "id": "20261229-060037-k-v03",
@@ -9016,15 +9187,51 @@
     "reels_skip_rate": 0
    },
    "metricas_fb_hoy": {
-    "views": 119,
+    "views": 121,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "avg_ms": 2403,
+    "avg_ms": 2379,
     "_error": null
-   }
+   },
+   "metricas_24h": {
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "views": 121,
+    "reach": 121,
+    "ig_reels_avg_watch_time": 2379,
+    "ig": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 0,
+     "reels_skip_rate": 0
+    },
+    "fb": {
+     "views": 121,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "avg_ms": 2379
+    },
+    "comentarios_clave": 0,
+    "conversiones": 0
+   },
+   "puntaje_24h": 0.5295,
+   "puntaje": 0.5295,
+   "acreditado": [
+    "24h"
+   ]
   },
   "20261230-213000-av-09-edad-hombre-60": {
    "id": "20261230-213000-av-09-edad-hombre-60",
@@ -9082,7 +9289,29 @@
    "etiqueta_ia": true,
    "facebook_id": "1695275148732141",
    "youtube_id": "NpzUFmoLh14",
-   "youtube_publicado": "2026-12-30T22:31:28-03:00"
+   "youtube_publicado": "2026-12-30T22:31:28-03:00",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 234,
+    "reach": 0,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 3774,
+    "_error": null
+   }
   },
   "20261230-055639-k-c06": {
    "id": "20261230-055639-k-c06",
@@ -9165,7 +9394,29 @@
    "etiqueta_ia": true,
    "facebook_id": "1431382032219752",
    "youtube_id": "Q1Y62JIVebI",
-   "youtube_publicado": "2026-12-30T13:17:20-03:00"
+   "youtube_publicado": "2026-12-30T13:17:20-03:00",
+   "conversiones": 0,
+   "metricas_hoy": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "metricas_fb_hoy": {
+    "views": 61,
+    "reach": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 3752,
+    "_error": null
+   }
   },
   "20261230-055902-k-e04": {
    "id": "20261230-055902-k-e04",
@@ -9248,8 +9499,8 @@
  "brazos": {
   "hora": {
    "12:30": {
-    "ok": 6.726500000000001,
-    "mal": 7.073500000000001,
+    "ok": 7.2753000000000005,
+    "mal": 7.524700000000001,
     "usos": 18
    },
    "19:30": {
@@ -9258,13 +9509,13 @@
     "usos": 15
    },
    "21:30": {
-    "ok": 5.928300000000002,
-    "mal": 4.471700000000001,
+    "ok": 6.493200000000002,
+    "mal": 4.906800000000001,
     "usos": 17
    },
    "16:30": {
-    "ok": 0.2171,
-    "mal": 0.1829,
+    "ok": 0.7545999999999999,
+    "mal": 0.6454,
     "usos": 4
    }
   },
@@ -9335,8 +9586,8 @@
     "usos": 2
    },
    "k-e01": {
-    "ok": 0.2171,
-    "mal": 0.1829,
+    "ok": 0.5428,
+    "mal": 0.4572,
     "usos": 1
    },
    "k-e02": {
@@ -9355,8 +9606,8 @@
     "usos": 3
    },
    "k-v03": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2118,
+    "mal": 0.1882,
     "usos": 2
    },
    "k-v01": {
@@ -9375,8 +9626,8 @@
     "usos": 0
    },
    "k-v06": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2138,
+    "mal": 0.1862,
     "usos": 1
    },
    "k-v07": {
@@ -9415,8 +9666,8 @@
     "usos": 3
    },
    "k-c02": {
-    "ok": 0.2233,
-    "mal": 0.1767,
+    "ok": 0.5583,
+    "mal": 0.4417,
     "usos": 1
    },
    "k-c03": {
@@ -9654,8 +9905,8 @@
     "usos": 20
    },
    "corto": {
-    "ok": 8.612800000000002,
-    "mal": 6.987200000000001,
+    "ok": 10.264000000000003,
+    "mal": 8.336000000000002,
     "usos": 31
    },
    "largo": {
@@ -9810,28 +10061,28 @@
   },
   "voz": {
    "vendedor:mujer": {
-    "ok": 7.0409000000000015,
-    "mal": 6.359100000000001,
+    "ok": 7.598600000000001,
+    "mal": 6.801400000000001,
     "usos": 17
    },
    "cliente:mujer": {
-    "ok": 2.7548999999999997,
-    "mal": 2.2451000000000003,
+    "ok": 2.9758999999999998,
+    "mal": 2.4241,
     "usos": 9
    },
    "cliente:hombre": {
-    "ok": 1.5410000000000001,
-    "mal": 1.8590000000000002,
+    "ok": 1.8760000000000001,
+    "mal": 2.124,
     "usos": 5
    },
    "vendedor:hombre": {
-    "ok": 2.9455,
-    "mal": 3.0545000000000004,
+    "ok": 3.1573,
+    "mal": 3.2427000000000006,
     "usos": 9
    },
    "embajador:hombre": {
-    "ok": 3.8330000000000006,
-    "mal": 3.967,
+    "ok": 4.1587000000000005,
+    "mal": 4.2413,
     "usos": 12
    },
    "embajador:mujer": {
@@ -10191,13 +10442,13 @@
   },
   "formato": {
    "foto": {
-    "ok": 2.8278000000000003,
-    "mal": 2.2722,
+    "ok": 3.3709000000000002,
+    "mal": 2.7291000000000003,
     "usos": 24
    },
    "avatar": {
-    "ok": 0.44279999999999997,
-    "mal": 0.2572,
+    "ok": 0.7253000000000001,
+    "mal": 0.4747,
     "usos": 5
    }
   },
@@ -10263,23 +10514,23 @@
     "usos": 1
    },
    "k-rc1": {
-    "ok": 0.1117,
-    "mal": 0.0883,
+    "ok": 0.2792,
+    "mal": 0.2208,
     "usos": 1
    },
    "k-re2": {
-    "ok": 0.2167,
-    "mal": 0.1833,
+    "ok": 0.3795,
+    "mal": 0.3205,
     "usos": 3
    },
    "k-rv2": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1069,
+    "mal": 0.0931,
     "usos": 1
    },
    "k-rv3": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1059,
+    "mal": 0.0941,
     "usos": 1
    }
   },
@@ -10335,8 +10586,8 @@
     "usos": 0
    },
    "web-en-pantalla": {
-    "ok": 1.9778,
-    "mal": 1.6222,
+    "ok": 2.5209,
+    "mal": 2.0791,
     "usos": 17
    },
    "k-v01": {
@@ -10512,8 +10763,8 @@
     "usos": 1
    },
    "img/escena/cobras/2.jpg": {
-    "ok": 0.477,
-    "mal": 0.423,
+    "ok": 0.6397999999999999,
+    "mal": 0.5602,
     "usos": 6
    },
    "img/escena/invitacion/2.jpg": {
@@ -10542,8 +10793,8 @@
     "usos": 1
    },
    "img/escena/cobras/1.jpg": {
-    "ok": 0.7565,
-    "mal": 0.6435,
+    "ok": 0.9193,
+    "mal": 0.7807,
     "usos": 5
    },
    "img/escena/asesor/7.jpg": {
@@ -10552,8 +10803,8 @@
     "usos": 1
    },
    "img/escena/certificado/1.jpg": {
-    "ok": 0.268,
-    "mal": 0.23199999999999998,
+    "ok": 0.3739,
+    "mal": 0.3261,
     "usos": 2
    },
    "img/escena/comisiones/4.jpg": {
@@ -10627,38 +10878,38 @@
     "usos": 1
    },
    "img/escena/obra-social/8.jpg": {
-    "ok": 0.1117,
-    "mal": 0.0883,
+    "ok": 0.2792,
+    "mal": 0.2208,
     "usos": 1
    },
    "img/escena/en-blanco/2.jpg": {
-    "ok": 0.1117,
-    "mal": 0.0883,
+    "ok": 0.2792,
+    "mal": 0.2208,
     "usos": 1
    },
    "img/escena/busca-trabajo/1.jpg": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1069,
+    "mal": 0.0931,
     "usos": 1
    },
    "img/escena/formacion/6.jpg": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1069,
+    "mal": 0.0931,
     "usos": 1
    },
    "img/escena/formacion/8.jpg": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1069,
+    "mal": 0.0931,
     "usos": 1
    },
    "img/escena/experiencia/2.jpg": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1059,
+    "mal": 0.0941,
     "usos": 1
    },
    "img/escena/certificado/3.jpg": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1059,
+    "mal": 0.0941,
     "usos": 1
    },
    "img/escena/sueldo/7.jpg": {
@@ -10874,8 +11125,8 @@
     "usos": 3
    },
    "K-C-c02-rc1": {
-    "ok": 0.1117,
-    "mal": 0.0883,
+    "ok": 0.2792,
+    "mal": 0.2208,
     "usos": 1
    },
    "K-C-c03-rc1": {
@@ -10919,8 +11170,8 @@
     "usos": 0
    },
    "K-C-v03-rv3": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1059,
+    "mal": 0.0941,
     "usos": 1
    },
    "K-C-v04-rv4": {
@@ -10939,8 +11190,8 @@
     "usos": 0
    },
    "K-C-v06-rv2": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1069,
+    "mal": 0.0931,
     "usos": 1
    },
    "K-C-v06-rv3": {
@@ -10989,8 +11240,8 @@
     "usos": 1
    },
    "K-C-e01-re2": {
-    "ok": 0.1086,
-    "mal": 0.0914,
+    "ok": 0.2714,
+    "mal": 0.22859999999999997,
     "usos": 1
    },
    "K-C-e02-re1": {
@@ -11004,13 +11255,13 @@
     "usos": 2
    },
    "AV-07-sueldo-mujer": {
-    "ok": 0.1133,
-    "mal": 0.0867,
+    "ok": 0.2853,
+    "mal": 0.2147,
     "usos": 1
    },
    "AV-08-prepaga-asesora": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.1105,
+    "mal": 0.0895,
     "usos": 1
    },
    "AV-09-edad-hombre-60": {
