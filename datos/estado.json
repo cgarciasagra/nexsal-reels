@@ -9028,7 +9028,7 @@
   },
   "20261230-213000-av-09-edad-hombre-60": {
    "id": "20261230-213000-av-09-edad-hombre-60",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-30T05:56:37-03:00",
    "programado": "2026-12-30T21:30:00-03:00",
    "hora": "21:30",
@@ -9075,7 +9075,14 @@
    "avatar": "09-edad-hombre-60",
    "previa": "20261230-213000-av-09-edad-hombre-60-0a88ae269a88.mp4",
    "issue": 54,
-   "asset": "20261230-213000-av-09-edad-hombre-60.mp4"
+   "asset": "20261230-213000-av-09-edad-hombre-60.mp4",
+   "publicado": "2026-12-30T22:31:18-03:00",
+   "media_id": "18118350770525609",
+   "permalink": "https://www.instagram.com/reel/DhmDUB4yQfa/",
+   "etiqueta_ia": true,
+   "facebook_id": "1695275148732141",
+   "youtube_id": "NpzUFmoLh14",
+   "youtube_publicado": "2026-12-30T22:31:28-03:00"
   },
   "20261230-055639-k-c06": {
    "id": "20261230-055639-k-c06",
