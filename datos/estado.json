@@ -9494,6 +9494,215 @@
    "issue": 56,
    "asset": "20261230-055902-k-e04.mp4",
    "descartado_por": "repetido"
+  },
+  "20261231-213000-av-02-horarios-laura-au": {
+   "id": "20261231-213000-av-02-horarios-laura-au",
+   "estado": "aprobado",
+   "creado": "2026-12-31T05:54:49-03:00",
+   "programado": "2026-12-31T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "vendedor",
+   "estructura": "AV-02-horarios-laura-auto",
+   "frases": [],
+   "variantes": [],
+   "combinacion": "AV-02-horarios-laura-auto",
+   "duracion": 15.5,
+   "voz": "mujer",
+   "formato": "avatar",
+   "estilo": {
+    "formato": "avatar"
+   },
+   "caption": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#empleo #argentina #trabajo #busquedalaboral",
+   "caption_fb": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261231213000\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#empleo #argentina #trabajo #busquedalaboral",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261231213000",
+   "ciudad": null,
+   "trial": false,
+   "musica": null,
+   "brazos": [
+    [
+     "formato",
+     "avatar"
+    ],
+    [
+     "guion",
+     "AV-02-horarios-laura-auto"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ]
+   ],
+   "guion_avatar": "¿Necesitás trabajar, pero no podés cumplir un horario fijo? Con nosotros no hace falta. En NexSal vendés prepagas en los horarios que vos elegís, te capacitamos gratis y cobrás por cada afiliación. Entrá a nexsal.com.ar/sumate.",
+   "avatar": "02-horarios-laura-auto",
+   "previa": "20261231-213000-av-02-horarios-laura-au-1e337ed1eeea.mp4",
+   "issue": 57,
+   "asset": "20261231-213000-av-02-horarios-laura-au.mp4"
+  },
+  "20261231-055450-k-e01": {
+   "id": "20261231-055450-k-e01",
+   "estado": "aprobado",
+   "creado": "2026-12-31T05:56:49-03:00",
+   "programado": "2026-12-31T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "embajador",
+   "estructura": "F:k-e01+k-re2",
+   "frases": [
+    "k-e01",
+    "k-re2"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-e01+k-re2",
+   "duracion": 10.42,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Tus compañeros tienen recibo de sueldo? Esto te conviene 👇\n\nTus compañeros pueden pasarse a una prepaga con los aportes de su recibo. Vos compartís tu enlace y cobrás un pago único por cada alta aprobada, según su sueldo.\n\n👉 Creá tu panel de Embajador: nexsal.com.ar/embajadores\n🔗 El link está en nuestro perfil 👆\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#ganardinero #prepaga #recomendaciones #trabajo #laplata",
+   "caption_fb": "¿Tus compañeros tienen recibo de sueldo? Esto te conviene 👇\n\nTus compañeros pueden pasarse a una prepaga con los aportes de su recibo. Vos compartís tu enlace y cobrás un pago único por cada alta aprobada, según su sueldo.\n\n👉 Creá tu panel de Embajador: https://nexsal.com.ar/embajadores?src=w-f261231055450\n\nParticipación voluntaria y gratuita · Ver bases y condiciones\n🤖 Imágenes y voz creadas con IA.\n\n#ganardinero #prepaga #recomendaciones #trabajo #laplata",
+   "link": "https://nexsal.com.ar/embajadores?src=w-r261231055450",
+   "ciudad": "La Plata",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-e01-re2"
+    ],
+    [
+     "gancho",
+     "k-e01"
+    ],
+    [
+     "cuerpo",
+     "k-re2"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "embajador:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/cobras/1.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/cobras/2.jpg"
+    ]
+   ],
+   "duracion_ig": 9.42,
+   "asset_ig": "20261231-055450-k-e01-ig.mp4",
+   "previa": "20261231-055450-k-e01-7d10000b204d.mp4",
+   "issue": 58,
+   "asset": "20261231-055450-k-e01.mp4"
+  },
+  "20261231-055651-k-v06": {
+   "id": "20261231-055651-k-v06",
+   "estado": "aprobado",
+   "creado": "2026-12-31T05:58:53-03:00",
+   "programado": "2026-12-31T16:30:00-03:00",
+   "hora": "16:30",
+   "publico": "vendedor",
+   "estructura": "F:k-v06+k-rv3",
+   "frases": [
+    "k-v06",
+    "k-rv3"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-v06+k-rv3",
+   "duracion": 10.14,
+   "voz": "hombre",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#busquedalaboral #ingresoextra #empleo #trabajo #santiagodelestero",
+   "caption_fb": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f261231055651\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#busquedalaboral #ingresoextra #empleo #trabajo #santiagodelestero",
+   "link": "https://nexsal.com.ar/sumate?src=w-r261231055651",
+   "ciudad": "Santiago del Estero",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-v06-rv3"
+    ],
+    [
+     "gancho",
+     "k-v06"
+    ],
+    [
+     "cuerpo",
+     "k-rv3"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "16:30"
+    ],
+    [
+     "voz",
+     "vendedor:hombre"
+    ],
+    [
+     "foto",
+     "img/escena/busca-trabajo/5.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/certificado/1.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/certificado/3.jpg"
+    ]
+   ],
+   "duracion_ig": 9.16,
+   "asset_ig": "20261231-055651-k-v06-ig.mp4",
+   "previa": "20261231-055651-k-v06-ccbc1fef8acc.mp4",
+   "issue": 59,
+   "asset": "20261231-055651-k-v06.mp4"
   }
  },
  "brazos": {
@@ -9501,7 +9710,7 @@
    "12:30": {
     "ok": 7.2753000000000005,
     "mal": 7.524700000000001,
-    "usos": 18
+    "usos": 19
    },
    "19:30": {
     "ok": 5.9431,
@@ -9511,12 +9720,12 @@
    "21:30": {
     "ok": 6.493200000000002,
     "mal": 4.906800000000001,
-    "usos": 17
+    "usos": 18
    },
    "16:30": {
     "ok": 0.7545999999999999,
     "mal": 0.6454,
-    "usos": 4
+    "usos": 5
    }
   },
   "gancho": {
@@ -9588,7 +9797,7 @@
    "k-e01": {
     "ok": 0.5428,
     "mal": 0.4572,
-    "usos": 1
+    "usos": 2
    },
    "k-e02": {
     "ok": 0.5206,
@@ -9628,7 +9837,7 @@
    "k-v06": {
     "ok": 0.2138,
     "mal": 0.1862,
-    "usos": 1
+    "usos": 2
    },
    "k-v07": {
     "ok": 0.0,
@@ -9902,12 +10111,12 @@
    "medio": {
     "ok": 8.7463,
     "mal": 9.253699999999997,
-    "usos": 20
+    "usos": 21
    },
    "corto": {
     "ok": 10.264000000000003,
     "mal": 8.336000000000002,
-    "usos": 31
+    "usos": 33
    },
    "largo": {
     "ok": 1.4558999999999997,
@@ -10063,7 +10272,7 @@
    "vendedor:mujer": {
     "ok": 7.598600000000001,
     "mal": 6.801400000000001,
-    "usos": 17
+    "usos": 18
    },
    "cliente:mujer": {
     "ok": 2.9758999999999998,
@@ -10078,7 +10287,7 @@
    "vendedor:hombre": {
     "ok": 3.1573,
     "mal": 3.2427000000000006,
-    "usos": 9
+    "usos": 10
    },
    "embajador:hombre": {
     "ok": 4.1587000000000005,
@@ -10088,7 +10297,7 @@
    "embajador:mujer": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "variante:as-04": {
@@ -10444,12 +10653,12 @@
    "foto": {
     "ok": 3.3709000000000002,
     "mal": 2.7291000000000003,
-    "usos": 24
+    "usos": 26
    },
    "avatar": {
     "ok": 0.7253000000000001,
     "mal": 0.4747,
-    "usos": 5
+    "usos": 6
    }
   },
   "cuerpo": {
@@ -10521,7 +10730,7 @@
    "k-re2": {
     "ok": 0.3795,
     "mal": 0.3205,
-    "usos": 3
+    "usos": 4
    },
    "k-rv2": {
     "ok": 0.1069,
@@ -10531,7 +10740,7 @@
    "k-rv3": {
     "ok": 0.1059,
     "mal": 0.0941,
-    "usos": 1
+    "usos": 2
    }
   },
   "cierre": {
@@ -10588,7 +10797,7 @@
    "web-en-pantalla": {
     "ok": 2.5209,
     "mal": 2.0791,
-    "usos": 17
+    "usos": 19
    },
    "k-v01": {
     "ok": 0.0,
@@ -10765,7 +10974,7 @@
    "img/escena/cobras/2.jpg": {
     "ok": 0.6397999999999999,
     "mal": 0.5602,
-    "usos": 6
+    "usos": 7
    },
    "img/escena/invitacion/2.jpg": {
     "ok": 0.27949999999999997,
@@ -10795,7 +11004,7 @@
    "img/escena/cobras/1.jpg": {
     "ok": 0.9193,
     "mal": 0.7807,
-    "usos": 5
+    "usos": 6
    },
    "img/escena/asesor/7.jpg": {
     "ok": 0.268,
@@ -10805,7 +11014,7 @@
    "img/escena/certificado/1.jpg": {
     "ok": 0.3739,
     "mal": 0.3261,
-    "usos": 2
+    "usos": 3
    },
    "img/escena/comisiones/4.jpg": {
     "ok": 0.268,
@@ -10910,9 +11119,14 @@
    "img/escena/certificado/3.jpg": {
     "ok": 0.1059,
     "mal": 0.0941,
-    "usos": 1
+    "usos": 2
    },
    "img/escena/sueldo/7.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/busca-trabajo/5.jpg": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -11197,7 +11411,7 @@
    "K-C-v06-rv3": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "K-C-v07-rv5": {
     "ok": 0.0,
@@ -11242,7 +11456,7 @@
    "K-C-e01-re2": {
     "ok": 0.2714,
     "mal": 0.22859999999999997,
-    "usos": 1
+    "usos": 2
    },
    "K-C-e02-re1": {
     "ok": 0.2603,
@@ -11265,6 +11479,11 @@
     "usos": 1
    },
    "AV-09-edad-hombre-60": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "AV-02-horarios-laura-auto": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -11336,6 +11555,7 @@
   "06-vacaciones-cafe",
   "07-sueldo-mujer",
   "08-prepaga-asesora",
-  "09-edad-hombre-60"
+  "09-edad-hombre-60",
+  "02-horarios-laura-auto"
  ]
 }
