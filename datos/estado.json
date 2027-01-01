@@ -9926,6 +9926,211 @@
     "avg_ms": 1317,
     "_error": null
    }
+  },
+  "20270101-213000-av-03-sueldo-sueter-gri": {
+   "id": "20270101-213000-av-03-sueldo-sueter-gri",
+   "estado": "aprobado",
+   "creado": "2027-01-01T05:53:59-03:00",
+   "programado": "2027-01-01T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "vendedor",
+   "estructura": "AV-03-sueldo-sueter-gris",
+   "frases": [],
+   "variantes": [],
+   "combinacion": "AV-03-sueldo-sueter-gris",
+   "duracion": 14.6,
+   "voz": "hombre",
+   "formato": "avatar",
+   "estilo": {
+    "formato": "avatar"
+   },
+   "caption": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#trabajo #asesorcomercial #ingresoextra #empleo",
+   "caption_fb": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f270101213000\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#trabajo #asesorcomercial #ingresoextra #empleo",
+   "link": "https://nexsal.com.ar/sumate?src=w-r270101213000",
+   "ciudad": null,
+   "trial": false,
+   "musica": null,
+   "brazos": [
+    [
+     "formato",
+     "avatar"
+    ],
+    [
+     "guion",
+     "AV-03-sueldo-sueter-gris"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "vendedor:hombre"
+    ]
+   ],
+   "guion_avatar": "¿El sueldo no te alcanza? A mí tampoco me alcanzaba. Por eso empecé a vender prepagas con NexSal, sin dejar mi trabajo. Te capacitan gratis, manejás tus horarios y cobrás por cada persona que afiliás.",
+   "avatar": "03-sueldo-sueter-gris",
+   "previa": "20270101-213000-av-03-sueldo-sueter-gri-be50d2663115.mp4",
+   "issue": 60,
+   "asset": "20270101-213000-av-03-sueldo-sueter-gri.mp4"
+  },
+  "20270101-055401-k-c04": {
+   "id": "20270101-055401-k-c04",
+   "estado": "aprobado",
+   "creado": "2027-01-01T05:56:38-03:00",
+   "programado": "2027-01-01T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "cliente",
+   "estructura": "F:k-c04+k-rc3",
+   "frases": [
+    "k-c04",
+    "k-rc3"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-c04+k-rc3",
+   "duracion": 10.5,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Te cansaste de tu obra social? 😮‍💨\n\nCon NexSal accedés a la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n👉 Cotizá gratis con tus aportes: nexsal.com.ar\n🔗 El link está en nuestro perfil 👆\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#argentina #recibodesueldo #obrasocial #aportes #caba",
+   "caption_fb": "¿Te cansaste de tu obra social? 😮‍💨\n\nCon NexSal accedés a la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico. Cotizás gratis en un minuto y, si te conviene, te afiliás desde tu casa.\n\n👉 Cotizá gratis con tus aportes: https://nexsal.com.ar/?modo=afiliacion&src=w-f270101055401\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#argentina #recibodesueldo #obrasocial #aportes #caba",
+   "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r270101055401",
+   "ciudad": "CABA",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-c04-rc3"
+    ],
+    [
+     "gancho",
+     "k-c04"
+    ],
+    [
+     "cuerpo",
+     "k-rc3"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "cliente:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/en-blanco/2.jpg"
+    ]
+   ],
+   "duracion_ig": 9.49,
+   "asset_ig": "20270101-055401-k-c04-ig.mp4",
+   "previa": "20270101-055401-k-c04-f3cc78a4c5bc.mp4",
+   "issue": 61,
+   "asset": "20270101-055401-k-c04.mp4"
+  },
+  "20270101-055640-k-v01": {
+   "id": "20270101-055640-k-v01",
+   "estado": "aprobado",
+   "creado": "2027-01-01T05:59:10-03:00",
+   "programado": "2027-01-01T16:30:00-03:00",
+   "hora": "16:30",
+   "publico": "vendedor",
+   "estructura": "F:k-v01+k-rv2",
+   "frases": [
+    "k-v01",
+    "k-rv2"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-v01+k-rv2",
+   "duracion": 9.32,
+   "voz": "hombre",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#busquedalaboral #trabajodesdecasa #argentina #ingresoextra #jujuy",
+   "caption_fb": "¿Conocés gente que trabaja en blanco? Esto es para vos 👇\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f270101055640\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#busquedalaboral #trabajodesdecasa #argentina #ingresoextra #jujuy",
+   "link": "https://nexsal.com.ar/sumate?src=w-r270101055640",
+   "ciudad": "Jujuy",
+   "trial": false,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-v01-rv2"
+    ],
+    [
+     "gancho",
+     "k-v01"
+    ],
+    [
+     "cuerpo",
+     "k-rv2"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "16:30"
+    ],
+    [
+     "voz",
+     "vendedor:hombre"
+    ],
+    [
+     "foto",
+     "img/escena/busca-trabajo/7.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/formacion/5.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/formacion/3.jpg"
+    ]
+   ],
+   "duracion_ig": 8.42,
+   "asset_ig": "20270101-055640-k-v01-ig.mp4",
+   "previa": "20270101-055640-k-v01-858b6dc762d1.mp4",
+   "issue": 62,
+   "asset": "20270101-055640-k-v01.mp4"
   }
  },
  "brazos": {
@@ -9933,7 +10138,7 @@
    "12:30": {
     "ok": 7.8295,
     "mal": 7.970500000000001,
-    "usos": 19
+    "usos": 20
    },
    "19:30": {
     "ok": 5.9431,
@@ -9943,12 +10148,12 @@
    "21:30": {
     "ok": 6.7421000000000015,
     "mal": 5.057900000000002,
-    "usos": 18
+    "usos": 19
    },
    "16:30": {
     "ok": 0.7545999999999999,
     "mal": 0.6454,
-    "usos": 5
+    "usos": 6
    }
   },
   "gancho": {
@@ -10045,7 +10250,7 @@
    "k-v01": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "k-v02": {
     "ok": 0.0,
@@ -10110,7 +10315,7 @@
    "k-c04": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "k-c05": {
     "ok": 0.0,
@@ -10334,12 +10539,12 @@
    "medio": {
     "ok": 8.7463,
     "mal": 9.253699999999997,
-    "usos": 21
+    "usos": 22
    },
    "corto": {
     "ok": 11.067100000000005,
     "mal": 8.932900000000002,
-    "usos": 33
+    "usos": 35
    },
    "largo": {
     "ok": 1.4558999999999997,
@@ -10500,7 +10705,7 @@
    "cliente:mujer": {
     "ok": 3.2056999999999998,
     "mal": 2.5943,
-    "usos": 9
+    "usos": 10
    },
    "cliente:hombre": {
     "ok": 1.8760000000000001,
@@ -10510,7 +10715,7 @@
    "vendedor:hombre": {
     "ok": 3.4062,
     "mal": 3.3938000000000006,
-    "usos": 10
+    "usos": 12
    },
    "embajador:hombre": {
     "ok": 4.4831,
@@ -10876,12 +11081,12 @@
    "foto": {
     "ok": 3.648,
     "mal": 2.9520000000000004,
-    "usos": 26
+    "usos": 28
    },
    "avatar": {
     "ok": 0.8497,
     "mal": 0.5503,
-    "usos": 6
+    "usos": 7
    }
   },
   "cuerpo": {
@@ -10958,12 +11163,17 @@
    "k-rv2": {
     "ok": 0.1069,
     "mal": 0.0931,
-    "usos": 1
+    "usos": 2
    },
    "k-rv3": {
     "ok": 0.1059,
     "mal": 0.0941,
     "usos": 2
+   },
+   "k-rc3": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "cierre": {
@@ -11020,7 +11230,7 @@
    "web-en-pantalla": {
     "ok": 2.798,
     "mal": 2.302,
-    "usos": 19
+    "usos": 21
    },
    "k-v01": {
     "ok": 0.0,
@@ -11317,7 +11527,7 @@
    "img/escena/en-blanco/2.jpg": {
     "ok": 0.2792,
     "mal": 0.2208,
-    "usos": 1
+    "usos": 2
    },
    "img/escena/busca-trabajo/1.jpg": {
     "ok": 0.1069,
@@ -11350,6 +11560,21 @@
     "usos": 1
    },
    "img/escena/busca-trabajo/5.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/busca-trabajo/7.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/formacion/5.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/formacion/3.jpg": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -11574,7 +11799,7 @@
    "K-C-c04-rc3": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "K-C-c05-rc1": {
     "ok": 0.0,
@@ -11594,7 +11819,7 @@
    "K-C-v01-rv2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "K-C-v02-rv6": {
     "ok": 0.0,
@@ -11710,6 +11935,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "AV-03-sueldo-sueter-gris": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   }
  },
@@ -11779,6 +12009,7 @@
   "07-sueldo-mujer",
   "08-prepaga-asesora",
   "09-edad-hombre-60",
-  "02-horarios-laura-auto"
+  "02-horarios-laura-auto",
+  "03-sueldo-sueter-gris"
  ]
 }
