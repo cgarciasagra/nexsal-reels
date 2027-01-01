@@ -9496,7 +9496,7 @@
   },
   "20261231-213000-av-02-horarios-laura-au": {
    "id": "20261231-213000-av-02-horarios-laura-au",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-31T05:54:49-03:00",
    "programado": "2026-12-31T21:30:00-03:00",
    "hora": "21:30",
@@ -9543,7 +9543,14 @@
    "avatar": "02-horarios-laura-auto",
    "previa": "20261231-213000-av-02-horarios-laura-au-1e337ed1eeea.mp4",
    "issue": 57,
-   "asset": "20261231-213000-av-02-horarios-laura-au.mp4"
+   "asset": "20261231-213000-av-02-horarios-laura-au.mp4",
+   "publicado": "2026-12-31T22:42:50-03:00",
+   "media_id": "18121525778131292",
+   "permalink": "https://www.instagram.com/reel/Dhopb9JhUbz/",
+   "etiqueta_ia": true,
+   "facebook_id": "4255526484744968",
+   "youtube_id": "vmIDLX4Qc9w",
+   "youtube_publicado": "2026-12-31T22:43:01-03:00"
   },
   "20261231-055450-k-e01": {
    "id": "20261231-055450-k-e01",
