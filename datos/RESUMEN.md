@@ -1,25 +1,25 @@
 # Lo que aprendió el sistema
 
-_Actualizado: 31/12/2026 04:13_
+_Actualizado: 01/01/2027 04:15_
 
-**Reels publicados:** 45 · **Reels por día ahora:** 3
+**Reels publicados:** 48 · **Reels por día ahora:** 3
 
 ## Ganchos (primera frase)
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
+| k-c06 | 2 | 0.8 | 0.6 | 54% |
 | as-01 | 5 | 2.8 | 2.2 | 54% |
-| k-c06 | 2 | 0.6 | 0.4 | 54% |
 | k-v04 | 1 | 0.6 | 0.4 | 53% |
 | k-c01 | 3 | 0.6 | 0.4 | 52% |
 | s4-plataforma | 2 | 1.1 | 0.9 | 52% |
 | k-c02 | 1 | 0.6 | 0.4 | 52% |
 | cl-04 | 2 | 1.1 | 0.9 | 52% |
-| k-e01 | 1 | 0.5 | 0.5 | 51% |
+| k-e01 | 2 | 0.5 | 0.5 | 51% |
+| k-e04 | 3 | 0.5 | 0.5 | 51% |
 | k-v09 | 1 | 0.5 | 0.5 | 51% |
 | k-e02 | 1 | 0.5 | 0.5 | 51% |
-| k-e04 | 3 | 0.2 | 0.2 | 51% |
-| k-v06 | 1 | 0.2 | 0.2 | 51% |
+| k-v06 | 2 | 0.2 | 0.2 | 51% |
 | k-v03 | 2 | 0.2 | 0.2 | 50% |
 | cl-01 | 1 | 0.5 | 0.5 | 50% |
 | k-e03 | 1 | 0.5 | 0.5 | 50% |
@@ -93,28 +93,28 @@ _Actualizado: 31/12/2026 04:13_
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| corto | 31 | 10.3 | 8.3 | 55% |
+| corto | 33 | 11.1 | 8.9 | 55% |
 | largo | 3 | 1.5 | 1.5 | 49% |
-| medio | 20 | 8.7 | 9.3 | 49% |
+| medio | 21 | 8.7 | 9.3 | 49% |
 
 ## Horarios
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| 21:30 | 17 | 6.5 | 4.9 | 56% |
-| 16:30 | 4 | 0.8 | 0.6 | 52% |
+| 21:30 | 18 | 6.7 | 5.1 | 56% |
+| 16:30 | 5 | 0.8 | 0.6 | 52% |
+| 12:30 | 19 | 7.8 | 8.0 | 50% |
 | 19:30 | 15 | 5.9 | 6.1 | 50% |
-| 12:30 | 18 | 7.3 | 7.5 | 49% |
 
 ## Voz
 
 | Opción | Usos | Bien | Mal | Tasa |
 |---|---|---|---|---|
-| cliente:mujer | 9 | 3.0 | 2.4 | 54% |
-| vendedor:mujer | 17 | 7.6 | 6.8 | 52% |
-| embajador:mujer | 1 | 0.0 | 0.0 | 50% |
-| embajador:hombre | 12 | 4.2 | 4.2 | 50% |
-| vendedor:hombre | 9 | 3.2 | 3.2 | 49% |
+| cliente:mujer | 9 | 3.2 | 2.6 | 54% |
+| vendedor:mujer | 18 | 7.6 | 6.8 | 52% |
+| vendedor:hombre | 10 | 3.4 | 3.4 | 50% |
+| embajador:mujer | 2 | 0.0 | 0.0 | 50% |
+| embajador:hombre | 12 | 4.5 | 4.5 | 50% |
 | cliente:hombre | 5 | 1.9 | 2.1 | 48% |
 
 ## Colores
@@ -154,6 +154,6 @@ _Actualizado: 31/12/2026 04:13_
 
 - 20261205-204452-A1 · A1 · alcance 17 · compartidos 5 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/DglsD0btMfc/)
 - 20261226-213000-av-06-vacaciones-cafe · AV-06-vacaciones-cafe · alcance 336 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/DhbwVo5SdzD/)
-- 20261228-232500-yo-propio · PROPIO · alcance None · compartidos None · guardados None · conversiones 0 · [ver](https://www.instagram.com/reel/DhhAbo4R7NN/)
+- 20261228-232500-yo-propio · PROPIO · alcance 319 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/DhhAbo4R7NN/)
 - 20261212-062805-A13 · A13 · alcance 250 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/Dg3x8vBpgHs/)
-- 20261226-054655-k-c06 · F:k-c06+k-rc2 · alcance 24 · compartidos 0 · guardados 0 · conversiones 0 · [ver](https://www.instagram.com/reel/Dhaul06BX8v/)
+- 20261230-213000-av-09-edad-hombre-60 · AV-09-edad-hombre-60 · alcance None · compartidos None · guardados None · conversiones 0 · [ver](https://www.instagram.com/reel/DhmDUB4yQfa/)
