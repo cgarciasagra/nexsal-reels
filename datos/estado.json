@@ -9928,7 +9928,7 @@
   },
   "20270101-213000-av-03-sueldo-sueter-gri": {
    "id": "20270101-213000-av-03-sueldo-sueter-gri",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2027-01-01T05:53:59-03:00",
    "programado": "2027-01-01T21:30:00-03:00",
    "hora": "21:30",
@@ -9975,7 +9975,14 @@
    "avatar": "03-sueldo-sueter-gris",
    "previa": "20270101-213000-av-03-sueldo-sueter-gri-be50d2663115.mp4",
    "issue": 60,
-   "asset": "20270101-213000-av-03-sueldo-sueter-gri.mp4"
+   "asset": "20270101-213000-av-03-sueldo-sueter-gri.mp4",
+   "publicado": "2027-01-01T22:31:27-03:00",
+   "media_id": "18441687271148608",
+   "permalink": "https://www.instagram.com/reel/DhrM7lTOEoC/",
+   "etiqueta_ia": true,
+   "facebook_id": "1054036150402874",
+   "youtube_id": "EwVFK6Rt_0E",
+   "youtube_publicado": "2027-01-01T22:31:37-03:00"
   },
   "20270101-055401-k-c04": {
    "id": "20270101-055401-k-c04",
