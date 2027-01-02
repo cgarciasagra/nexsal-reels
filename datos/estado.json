@@ -10486,6 +10486,219 @@
     "avg_ms": 2473,
     "_error": null
    }
+  },
+  "20270102-213000-av-04-obra-social-saco": {
+   "id": "20270102-213000-av-04-obra-social-saco",
+   "estado": "aprobado",
+   "creado": "2027-01-02T05:46:25-03:00",
+   "programado": "2027-01-02T21:30:00-03:00",
+   "hora": "21:30",
+   "publico": "cliente",
+   "estructura": "AV-04-obra-social-saco",
+   "frases": [],
+   "variantes": [],
+   "combinacion": "AV-04-obra-social-saco",
+   "duracion": 12.6,
+   "voz": "hombre",
+   "formato": "avatar",
+   "estilo": {
+    "formato": "avatar"
+   },
+   "caption": "Esto tu obra social no te lo va a contar 🤫\n\nSi trabajás en blanco, tus aportes pueden cubrir todo o gran parte de tu plan. Cotizá en NexSal: la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico.\n\n👉 Cotizá gratis con tus aportes: nexsal.com.ar\n🔗 El link está en nuestro perfil 👆\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#prepaga #argentina #salud #obrasocial",
+   "caption_fb": "Esto tu obra social no te lo va a contar 🤫\n\nSi trabajás en blanco, tus aportes pueden cubrir todo o gran parte de tu plan. Cotizá en NexSal: la mejor prepaga, los mejores sanatorios, descuentos en farmacia y atención por colegio médico.\n\n👉 Cotizá gratis con tus aportes: https://nexsal.com.ar/?modo=afiliacion&src=w-f270102213000\n\nSin cargo y sin compromiso · Con recibo de sueldo\n🤖 Imágenes y voz creadas con IA.\n\n#prepaga #argentina #salud #obrasocial",
+   "link": "https://nexsal.com.ar/?modo=afiliacion&src=w-r270102213000",
+   "ciudad": null,
+   "trial": false,
+   "musica": null,
+   "brazos": [
+    [
+     "formato",
+     "avatar"
+    ],
+    [
+     "guion",
+     "AV-04-obra-social-saco"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "cliente:hombre"
+    ]
+   ],
+   "guion_avatar": "¿Seguís en una obra social que no te atiende? Tus aportes pueden pagar una prepaga. En NexSal cotizás gratis y te afiliás online, en pocos minutos y sin papeleo.",
+   "avatar": "04-obra-social-saco",
+   "previa": "20270102-213000-av-04-obra-social-saco-b378c0544083.mp4",
+   "issue": 63,
+   "asset": "20270102-213000-av-04-obra-social-saco.mp4"
+  },
+  "20270102-054627-k-v04": {
+   "id": "20270102-054627-k-v04",
+   "estado": "aprobado",
+   "creado": "2027-01-02T05:48:11-03:00",
+   "programado": "2027-01-02T12:30:00-03:00",
+   "hora": "12:30",
+   "publico": "vendedor",
+   "estructura": "F:k-v04+k-rv4",
+   "frases": [
+    "k-v04",
+    "k-rv4"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-v04+k-rv4",
+   "duracion": 9.17,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#argentina #empleo #trabajodesdecasa #ingresoextra #catamarca",
+   "caption_fb": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEmpezás con tu propia gente: familia, amigos y compañeros que trabajan en blanco.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f270102054627\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#argentina #empleo #trabajodesdecasa #ingresoextra #catamarca",
+   "link": "https://nexsal.com.ar/sumate?src=w-r270102054627",
+   "ciudad": "Catamarca",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-v04-rv4"
+    ],
+    [
+     "gancho",
+     "k-v04"
+    ],
+    [
+     "cuerpo",
+     "k-rv4"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "12:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/mayor/6.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/mayor/1.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/mayor/5.jpg"
+    ]
+   ],
+   "duracion_ig": 8.28,
+   "asset_ig": "20270102-054627-k-v04-ig.mp4",
+   "previa": "20270102-054627-k-v04-c3e23aee844c.mp4",
+   "issue": 64,
+   "asset": "20270102-054627-k-v04.mp4"
+  },
+  "20270102-054813-k-v10": {
+   "id": "20270102-054813-k-v10",
+   "estado": "aprobado",
+   "creado": "2027-01-02T05:49:56-03:00",
+   "programado": "2027-01-02T16:30:00-03:00",
+   "hora": "16:30",
+   "publico": "vendedor",
+   "estructura": "F:k-v10+k-rv5",
+   "frases": [
+    "k-v10",
+    "k-rv5"
+   ],
+   "variantes": [
+    0,
+    0
+   ],
+   "combinacion": "F:k-v10+k-rv5",
+   "duracion": 8.98,
+   "voz": "mujer",
+   "formato": "foto",
+   "estilo": {
+    "formato": "foto"
+   },
+   "caption": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: nexsal.com.ar/sumate\n🔗 El link está en nuestro perfil 👆\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#ingresoextra #empleo #trabajodesdecasa #busquedalaboral #mardelplata",
+   "caption_fb": "¿Buscás trabajo y en todos lados te piden experiencia? 👀\n\nEn NexSal te capacitamos gratis desde el celular, con certificado al terminar. No hace falta experiencia.\n\n👉 Creá tu cuenta de asesor: https://nexsal.com.ar/sumate?src=w-f270102054813\n\nActividad independiente, por comisión · Mayores de 18\n🤖 Imágenes y voz creadas con IA.\n\n#ingresoextra #empleo #trabajodesdecasa #busquedalaboral #mardelplata",
+   "link": "https://nexsal.com.ar/sumate?src=w-r270102054813",
+   "ciudad": "Mar del Plata",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "formato",
+     "foto"
+    ],
+    [
+     "guion",
+     "K-C-v10-rv5"
+    ],
+    [
+     "gancho",
+     "k-v10"
+    ],
+    [
+     "cuerpo",
+     "k-rv5"
+    ],
+    [
+     "cierre",
+     "web-en-pantalla"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "16:30"
+    ],
+    [
+     "voz",
+     "vendedor:mujer"
+    ],
+    [
+     "foto",
+     "img/escena/libertad/2.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/horario/3.jpg"
+    ],
+    [
+     "foto",
+     "img/escena/horario/2.jpg"
+    ]
+   ],
+   "duracion_ig": 8.11,
+   "asset_ig": "20270102-054813-k-v10-ig.mp4",
+   "previa": "20270102-054813-k-v10-f00abaf7fdb7.mp4",
+   "issue": 65,
+   "asset": "20270102-054813-k-v10.mp4"
   }
  },
  "brazos": {
@@ -10493,7 +10706,7 @@
    "12:30": {
     "ok": 8.3393,
     "mal": 8.460700000000003,
-    "usos": 20
+    "usos": 21
    },
    "19:30": {
     "ok": 5.9431,
@@ -10503,12 +10716,12 @@
    "21:30": {
     "ok": 7.264800000000001,
     "mal": 5.5352000000000015,
-    "usos": 19
+    "usos": 20
    },
    "16:30": {
     "ok": 1.2711999999999999,
     "mal": 1.1288,
-    "usos": 6
+    "usos": 7
    }
   },
   "gancho": {
@@ -10635,7 +10848,7 @@
    "k-v10": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "k-v11": {
     "ok": 0.0,
@@ -10685,7 +10898,7 @@
    "k-v04": {
     "ok": 0.5766,
     "mal": 0.4234,
-    "usos": 1
+    "usos": 2
    },
    "k-v08": {
     "ok": 0.0,
@@ -10899,7 +11112,7 @@
    "corto": {
     "ok": 12.425100000000006,
     "mal": 10.174900000000003,
-    "usos": 35
+    "usos": 38
    },
    "largo": {
     "ok": 1.4558999999999997,
@@ -11055,7 +11268,7 @@
    "vendedor:mujer": {
     "ok": 8.1103,
     "mal": 7.289700000000001,
-    "usos": 18
+    "usos": 20
    },
    "cliente:mujer": {
     "ok": 3.5372999999999997,
@@ -11065,7 +11278,7 @@
    "cliente:hombre": {
     "ok": 1.8760000000000001,
     "mal": 2.124,
-    "usos": 5
+    "usos": 6
    },
    "vendedor:hombre": {
     "ok": 3.9228,
@@ -11436,12 +11649,12 @@
    "foto": {
     "ok": 4.1612,
     "mal": 3.4387,
-    "usos": 28
+    "usos": 30
    },
    "avatar": {
     "ok": 1.1111,
     "mal": 0.7889,
-    "usos": 7
+    "usos": 8
    }
   },
   "cuerpo": {
@@ -11498,7 +11711,7 @@
    "k-rv4": {
     "ok": 0.2883,
     "mal": 0.2117,
-    "usos": 1
+    "usos": 2
    },
    "k-re1": {
     "ok": 0.2603,
@@ -11526,6 +11739,11 @@
     "usos": 2
    },
    "k-rc3": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "k-rv5": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -11585,7 +11803,7 @@
    "web-en-pantalla": {
     "ok": 3.3111999999999995,
     "mal": 2.7886999999999995,
-    "usos": 21
+    "usos": 23
    },
    "k-v01": {
     "ok": 0.0,
@@ -11852,7 +12070,7 @@
    "img/escena/mayor/1.jpg": {
     "ok": 0.2883,
     "mal": 0.2117,
-    "usos": 1
+    "usos": 2
    },
    "img/escena/mayor/7.jpg": {
     "ok": 0.2883,
@@ -11930,6 +12148,31 @@
     "usos": 1
    },
    "img/escena/formacion/3.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/mayor/6.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/mayor/5.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/libertad/2.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/horario/3.jpg": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "img/escena/horario/2.jpg": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -12194,7 +12437,7 @@
    "K-C-v04-rv4": {
     "ok": 0.2883,
     "mal": 0.2117,
-    "usos": 1
+    "usos": 2
    },
    "K-C-v05-rv6": {
     "ok": 0.0,
@@ -12234,7 +12477,7 @@
    "K-C-v10-rv5": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "K-C-v12-rv5": {
     "ok": 0.0,
@@ -12292,6 +12535,11 @@
     "usos": 1
    },
    "AV-03-sueldo-sueter-gris": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "AV-04-obra-social-saco": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -12365,6 +12613,7 @@
   "08-prepaga-asesora",
   "09-edad-hombre-60",
   "02-horarios-laura-auto",
-  "03-sueldo-sueter-gris"
+  "03-sueldo-sueter-gris",
+  "04-obra-social-saco"
  ]
 }
